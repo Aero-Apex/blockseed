@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "vastores:tin_ingot",
+   "required": false
+  },
+  {
+   "id": "vastores:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "vastores:zinc_ingot",
+   "required": false
+  },
+  {
+   "id": "vastores:aluminum_ingot",
+   "required": false
+  },
+  {
+   "id": "vastores:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "vastores:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "energizedpower:tin_ingot",
+   "required": false
+  }
+ ]
+}

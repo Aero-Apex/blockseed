@@ -1,0 +1,24 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:stone"
+  },
+  "title": {
+   "translate": "blockseed.goal.quarry"
+  },
+  "description": {
+   "translate": "blockseed.goal.quarry.text"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "blockseed:phase/grove",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "rewards": {
+  "experience": 40
+ }
+}

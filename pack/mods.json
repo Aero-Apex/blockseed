@@ -1,0 +1,92 @@
+[
+ {
+  "id": "energizedpower",
+  "version": "0.3.1",
+  "sha256": "92c015a8fa67ec33ab0e06a37cf7bede5108cb71f59a2721b42b3737ebaca3b1"
+ },
+ {
+  "id": "refined_storage_horizon",
+  "version": "2.1.9",
+  "sha256": "c9c813cb985800a0c646ff717458e7e3066d55a867ef338c2f1e26bc862edfcd"
+ },
+ {
+  "id": "extendedcrafting",
+  "version": "0.1.2",
+  "sha256": "2196b40c35e3f1a150297b06c74a6d4a1eb437c7bfd0634fe928cceba69bf45c"
+ },
+ {
+  "id": "villagers_in_a_box",
+  "version": "0.20.4",
+  "sha256": "22c2dd98d7a2a5db9a76c11c4e83d58e6ba8cc032e9e6d76f1f09dbddadeef1d"
+ },
+ {
+  "id": "silentgems",
+  "version": "5.2.0",
+  "sha256": "cd47ec932c984e81ce5b9450a65eeec8ac3b3c48206cc468a63d9979eee0343b"
+ },
+ {
+  "id": "vastores",
+  "version": "0.4.1",
+  "sha256": "d50a6839ce8f52d0961ba5887431e194a6f7e9756c7958562e2e6d615af36af4"
+ },
+ {
+  "id": "vastcompressed",
+  "version": "0.1.1",
+  "sha256": "827bacfddf297e32480eb5fce18904dc1724b4470debf5f667f0b6ad67c15cdf"
+ },
+ {
+  "id": "vastunify",
+  "version": "0.1.0",
+  "sha256": "ddd150ec10aacc2b07fc2230056f187999cccf30dcdd746accaf018afce6c411"
+ },
+ {
+  "id": "simplylight",
+  "version": "0.2.3",
+  "sha256": "c86a2de6af650d1a1cabf17ace2e27bc697247938717561067b8e1bef4de43a2"
+ },
+ {
+  "id": "mcwfences",
+  "version": "1.0.1",
+  "sha256": "2613024a492f3a566eedd94c5218876271ded4506871e97a5f4474cf7932ee4b"
+ },
+ {
+  "id": "mcwpaths",
+  "version": "0.1.0",
+  "sha256": "9f4800ee7ed2be45446afc477fcb83b6d8f250b991897d502314e1ed465eefa0"
+ },
+ {
+  "id": "jei_horizon",
+  "version": "0.5.0",
+  "sha256": "588612bdddc31559874a7185d1e8307321382437adbe104dd18fa4c557dd306b"
+ },
+ {
+  "id": "appleskin_plus",
+  "version": "2.0.1",
+  "sha256": "cd1d5bc41d320e9494b0274a0fdfdf5e24d76985eafa7d42527ebabc08d1ba67"
+ },
+ {
+  "id": "gearbox_waila",
+  "version": "0.1.2",
+  "sha256": "ad998b0afea03431dbd790be7f36f410114f1e8811b587e3cd27ab7afc790c17"
+ },
+ {
+  "id": "item_scroller",
+  "version": "0.5.1",
+  "sha256": "997fbf4f3165ff218d791ff7f6fa9821e51d7aa98e668c2e54b28cb89908facb"
+ },
+ {
+  "id": "chunkmap",
+  "version": "0.3.0",
+  "sha256": "6742347f25ee2a6e34dfbfc1f8c9b1054f675a56ebc1a969ffad61fd52f4b4f0"
+ },
+ {
+  "id": "right_click_crops",
+  "version": "2.0.1",
+  "sha256": "e6b741f6d45f0d498eaf8fddbef5a517955befbedacca0093a4a5b3e64d8b1a1"
+ },
+ {
+  "id": "clumps",
+  "version": "26.3.2",
+  "sha256": "43af825f42673998c648483b5d8b74984f60c7f0b84f4df23b332aafe09f7929"
+ }
+]

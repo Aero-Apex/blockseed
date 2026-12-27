@@ -1,0 +1,24 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:moss_block"
+  },
+  "title": {
+   "translate": "blockseed.goal.wildseed"
+  },
+  "description": {
+   "translate": "blockseed.goal.wildseed.text"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "blockseed:phase/starforge",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "rewards": {
+  "experience": 200
+ }
+}

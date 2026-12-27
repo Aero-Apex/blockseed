@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "extendedcrafting:basic_table",
+   "required": false
+  },
+  {
+   "id": "extendedcrafting:advanced_table",
+   "required": false
+  },
+  {
+   "id": "extendedcrafting:elite_table",
+   "required": false
+  },
+  {
+   "id": "extendedcrafting:ultimate_table",
+   "required": false
+  }
+ ]
+}

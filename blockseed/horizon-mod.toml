@@ -1,0 +1,9 @@
+id = "blockseed"
+name = "Blockseed"
+version = "1.0.0"
+description = "A one-block world type: an empty sky and a single block that grows back as something new, through eleven phases."
+authors = ["Aero-Apex"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]

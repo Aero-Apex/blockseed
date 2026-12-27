@@ -1,0 +1,11 @@
+execute if score #phase bs matches 0.. run advancement grant @s only blockseed:phase/meadow
+execute if score #phase bs matches 1.. run advancement grant @s only blockseed:phase/grove
+execute if score #phase bs matches 2.. run advancement grant @s only blockseed:phase/quarry
+execute if score #phase bs matches 3.. run advancement grant @s only blockseed:phase/foundry
+execute if score #phase bs matches 4.. run advancement grant @s only blockseed:phase/tides
+execute if score #phase bs matches 5.. run advancement grant @s only blockseed:phase/frostline
+execute if score #phase bs matches 6.. run advancement grant @s only blockseed:phase/geode
+execute if score #phase bs matches 7.. run advancement grant @s only blockseed:phase/ember
+execute if score #phase bs matches 8.. run advancement grant @s only blockseed:phase/hollow
+execute if score #phase bs matches 9.. run advancement grant @s only blockseed:phase/starforge
+execute if score #phase bs matches 10.. run advancement grant @s only blockseed:phase/wildseed

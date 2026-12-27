@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:feather"
+  },
+  "title": {
+   "translate": "blockseed.goal.caught"
+  },
+  "description": {
+   "translate": "blockseed.goal.caught.text"
+  },
+  "frame": "task",
+  "hidden": true
+ },
+ "parent": "blockseed:phase/meadow",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

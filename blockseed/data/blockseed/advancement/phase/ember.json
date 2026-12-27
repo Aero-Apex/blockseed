@@ -1,0 +1,24 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:magma_block"
+  },
+  "title": {
+   "translate": "blockseed.goal.ember"
+  },
+  "description": {
+   "translate": "blockseed.goal.ember.text"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "blockseed:phase/geode",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "rewards": {
+  "experience": 140
+ }
+}
