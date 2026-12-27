@@ -1,0 +1,18 @@
+{
+ "itemGroup.metapower": "MetaPower",
+ "metapower.holds": "%s of %s FE, +%s FE per tick",
+ "metapower.stored": "%s of %s FE, %s full",
+ "metapower.endless": "Endless power",
+ "block.metapower.generator_1": "Meta Generator I",
+ "metapower.about.generator_1": "Makes 60 FE every tick without fuel",
+ "block.metapower.generator_2": "Meta Generator II",
+ "metapower.about.generator_2": "Makes 500 FE every tick without fuel",
+ "block.metapower.generator_3": "Meta Generator III",
+ "metapower.about.generator_3": "Makes 4,000 FE every tick without fuel",
+ "block.metapower.generator_4": "Meta Generator IV",
+ "metapower.about.generator_4": "Makes 32,000 FE every tick without fuel",
+ "block.metapower.battery": "Meta Battery",
+ "metapower.about.battery": "Holds 2 billion FE and passes it on",
+ "block.metapower.creative_power": "Creative Power",
+ "metapower.about.creative_power": "Fills everything beside it. Never runs dry"
+}

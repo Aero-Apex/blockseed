@@ -1,0 +1,24 @@
+{
+ "rewards": {
+  "experience": 260
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:breeze_rod"
+  },
+  "title": {
+   "translate": "blockseed.phase.chamber"
+  },
+  "description": {
+   "translate": "blockseed.line.chamber"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/hollow"
+}

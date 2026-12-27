@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FAF",
+  "ADA",
+  "FAF"
+ ],
+ "key": {
+  "F": "ae2:fluix_crystal",
+  "A": "minecraft:amethyst_shard",
+  "D": "minecraft:diamond"
+ },
+ "result": {
+  "id": "metaae2:meta_crystal",
+  "count": 4
+ }
+}

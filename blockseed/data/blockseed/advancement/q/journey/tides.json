@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:prismarine_shard"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.tides"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.tides.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/journey/foundry"
+}

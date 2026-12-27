@@ -1,0 +1,39 @@
+{
+ "criteria": {
+  "rail": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:rail"
+     }
+    ]
+   }
+  },
+  "minecart": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:minecart"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:rail"
+  },
+  "title": {
+   "translate": "blockseed.q.metal.rail"
+  },
+  "description": {
+   "translate": "blockseed.q.metal.rail.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metal/iron"
+}

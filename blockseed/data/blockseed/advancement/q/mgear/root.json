@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metagear"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metagear:meta_chestplate"
+  },
+  "title": {
+   "translate": "blockseed.ch.mgear"
+  },
+  "description": {
+   "translate": "blockseed.ch.mgear.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/purple_concrete",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

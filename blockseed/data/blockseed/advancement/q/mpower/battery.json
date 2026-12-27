@@ -1,0 +1,45 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metapower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "metapower:battery"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metapower:battery"
+  },
+  "title": {
+   "translate": "blockseed.q.mpower.battery"
+  },
+  "description": {
+   "translate": "blockseed.q.mpower.battery.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mpower/g1"
+}

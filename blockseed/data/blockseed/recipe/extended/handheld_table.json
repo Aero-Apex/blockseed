@@ -1,0 +1,23 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "  C",
+  " S ",
+  "S  "
+ ],
+ "key": {
+  "C": "minecraft:crafting_table",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "extendedcrafting:handheld_table",
+  "count": 1
+ }
+}

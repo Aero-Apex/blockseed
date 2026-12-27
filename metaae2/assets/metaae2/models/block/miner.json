@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/orientable_with_bottom",
+ "textures": {
+  "front": "metaae2:block/miner_front",
+  "side": "metaae2:block/miner_side",
+  "top": "metaae2:block/miner_side",
+  "bottom": "metaae2:block/miner_side"
+ }
+}

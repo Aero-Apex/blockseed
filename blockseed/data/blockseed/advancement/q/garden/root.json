@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:golden_carrot"
+  },
+  "title": {
+   "translate": "blockseed.ch.garden"
+  },
+  "description": {
+   "translate": "blockseed.ch.garden.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/hay_block",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

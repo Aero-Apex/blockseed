@@ -1,0 +1,37 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:elite_machine_frame"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:elite_machine_frame"
+  },
+  "title": {
+   "translate": "blockseed.q.heavy.elite"
+  },
+  "description": {
+   "translate": "blockseed.q.heavy.elite.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/heavy/crystal"
+}

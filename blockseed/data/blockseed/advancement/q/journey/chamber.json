@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:breeze_rod"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.chamber"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.chamber.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/journey/hollow"
+}

@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:end_stone"
-  },
-  "title": {
-   "translate": "blockseed.goal.hollow"
-  },
-  "description": {
-   "translate": "blockseed.goal.hollow.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 240
  },
- "parent": "blockseed:phase/ember",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 160
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:end_stone"
+  },
+  "title": {
+   "translate": "blockseed.phase.hollow"
+  },
+  "description": {
+   "translate": "blockseed.line.hollow"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/hush"
 }

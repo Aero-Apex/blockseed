@@ -1,0 +1,37 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:metal_press"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:metal_press"
+  },
+  "title": {
+   "translate": "blockseed.q.power.press"
+  },
+  "description": {
+   "translate": "blockseed.q.power.press.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/power/dust"
+}

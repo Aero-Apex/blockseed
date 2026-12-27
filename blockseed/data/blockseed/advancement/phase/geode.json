@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:amethyst_cluster"
-  },
-  "title": {
-   "translate": "blockseed.goal.geode"
-  },
-  "description": {
-   "translate": "blockseed.goal.geode.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 160
  },
- "parent": "blockseed:phase/frostline",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 120
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:amethyst_cluster"
+  },
+  "title": {
+   "translate": "blockseed.phase.geode"
+  },
+  "description": {
+   "translate": "blockseed.line.geode"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/lush"
 }

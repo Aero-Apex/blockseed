@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "BKB",
+  "IEI"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "metaae2:meta_crystal",
+  "B": "minecraft:bone_block",
+  "K": "metaae2:core_1",
+  "E": "ae2:growth_accelerator"
+ },
+ "result": {
+  "id": "metaae2:grower",
+  "count": 1
+ }
+}

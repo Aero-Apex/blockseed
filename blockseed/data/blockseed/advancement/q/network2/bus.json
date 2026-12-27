@@ -1,0 +1,45 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  }
+ ],
+ "criteria": {
+  "import_bus": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:import_bus"
+     }
+    ]
+   }
+  },
+  "export_bus": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:export_bus"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "ae2:import_bus"
+  },
+  "title": {
+   "translate": "blockseed.q.network2.bus"
+  },
+  "description": {
+   "translate": "blockseed.q.network2.bus.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/network2/grow"
+}

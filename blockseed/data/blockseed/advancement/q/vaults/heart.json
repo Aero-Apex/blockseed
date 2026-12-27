@@ -1,0 +1,44 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  }
+ ],
+ "rewards": {
+  "function": "blockseed:book/heart"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "metaae2:creative_core"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaae2:creative_core"
+  },
+  "title": {
+   "translate": "blockseed.q.vaults.heart"
+  },
+  "description": {
+   "translate": "blockseed.q.vaults.heart.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/vaults/vault4"
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaae2:block/collector"
+  },
+  "facing=east": {
+   "model": "metaae2:block/collector",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaae2:block/collector",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaae2:block/collector",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "metaae2:vault_4"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaae2:vault_4"
+  },
+  "title": {
+   "translate": "blockseed.q.vaults.vault4"
+  },
+  "description": {
+   "translate": "blockseed.q.vaults.vault4.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/vaults/vault3"
+}

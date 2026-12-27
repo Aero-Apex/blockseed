@@ -1,4 +1,4 @@
-"""What Blockseed holds: its phases, gifts, visitors and goals. build.py turns this into the mod's data files."""
+"""What the block holds: its phases, gifts and visitors. build.py turns this into the mod's data files; quests.py has the quest book."""
 
 # One entry per phase. pool: block -> weight. visitors: what may hop onto the block. gift: (item, least, most, weight or None = always)
 def P(id, name, need, color, line, pool, visitors, gift, half=()):
@@ -30,11 +30,21 @@ PHASES = [
    ["turtle", "drowned", "camel", "husk", "axolotl"],
    [("fishing_rod", 1, 1, None), ("water_bucket", 1, 1, None), ("kelp", 3, 6, None), ("cactus", 1, 3, None), ("seagrass", 2, 4, 1), ("sea_pickle", 2, 4, 1), ("cooked_cod", 5, 8, None), ("ink_sac", 3, 6, None), ("lily_pad", 2, 4, 1)],
    [("oak_boat", 1, 1, None), ("nautilus_shell", 8, 8, None), ("heart_of_the_sea", 1, 1, None), ("sponge", 1, 2, None), ("trident", 1, 1, 1), ("turtle_scute", 2, 5, 2)]),
+ P("dunes", "Dunes", 70, "yellow", "Hot sand and buried things",
+   {"sand": 4, "red_sand": 3, "sandstone": 3, "red_sandstone": 2, "terracotta": 2, "orange_terracotta": 1, "yellow_terracotta": 1, "acacia_log": 2, "bone_block": 2, "gold_ore": 4, "copper_ore": 3, "chiseled_sandstone": 1, "redstone_ore": 2, "raw_gold_block": 1},
+   ["camel", "husk", "rabbit", "armadillo", "spider"],
+   [("cactus", 3, 6, None), ("gold_ingot", 4, 8, None), ("tnt", 3, 5, None), ("brush", 1, 1, None), ("sand", 24, 32, None), ("dead_bush", 1, 3, 1), ("rabbit_hide", 2, 4, 1), ("arrow", 12, 20, None)],
+   [("gold_block", 1, 1, None), ("bone", 8, 14, None), ("string", 6, 10, None), ("emerald", 3, 6, None), ("golden_apple", 1, 1, 2), ("armadillo_scute", 6, 6, 1)]),
  P("frostline", "Frostline", 80, "white", "Cold wind, blue ice",
    {"snow_block": 6, "ice": 3, "packed_ice": 5, "blue_ice": 2, "spruce_log": 3, "stone": 3, "emerald_ore": 2, "coal_ore": 2, "iron_ore": 3, "gold_ore": 2, "calcite": 1, "cobblestone": 2},
    ["polar_bear", "goat", "stray", "snow_golem", "fox"],
    [("leather_boots", 1, 1, None), ("powder_snow_bucket", 1, 1, None), ("emerald", 4, 8, None), ("rabbit_stew", 1, 1, None), ("campfire", 1, 2, None), ("lead", 1, 2, 1), ("goat_horn", 1, 1, 1)],
    [("villager_spawn_egg", 2, 2, None), ("white_bed", 2, 2, None), ("bell", 1, 1, None), ("emerald", 6, 12, None), ("bread", 8, 12, None), ("lectern", 1, 1, None)]),
+ P("lush", "Lushlight", 80, "green", "Warm light under heavy leaves",
+   {"moss_block": 5, "clay": 4, "rooted_dirt": 2, "azalea_leaves": 1, "flowering_azalea_leaves": 1, "oak_log": 2, "mossy_cobblestone": 2, "mossy_stone_bricks": 1, "iron_ore": 4, "copper_ore": 3, "lapis_ore": 2, "emerald_ore": 1, "glowstone": 1, "ochre_froglight": 1, "verdant_froglight": 1, "pearlescent_froglight": 1, "honeycomb_block": 1},
+   ["axolotl", "frog", "bee", "panda", "ocelot", "bogged"],
+   [("glow_berries", 6, 12, None), ("big_dripleaf", 2, 4, None), ("spore_blossom", 1, 2, None), ("azalea", 1, 3, None), ("clay_ball", 16, 28, None), ("honey_bottle", 2, 4, 1), ("slime_ball", 4, 8, 2)],
+   [("axolotl_bucket", 1, 1, None), ("lantern", 3, 6, None), ("beehive", 1, 1, None), ("golden_carrot", 3, 6, None), ("lapis_lazuli", 8, 14, None), ("torchflower_seeds", 1, 2, 1), ("pitcher_pod", 1, 2, 1)]),
  P("geode", "Geode", 110, "pink", "Everything here shines",
    {"amethyst_block": 5, "calcite": 3, "smooth_basalt": 2, "lapis_ore": 3, "deepslate_lapis_ore": 2, "emerald_ore": 3, "diamond_ore": 3, "deepslate_diamond_ore": 3, "redstone_ore": 3, "gold_ore": 3, "tinted_glass": 1, "stone": 2, "deepslate": 2},
    ["cave_spider", "witch", "allay", "skeleton", "armadillo"],
@@ -45,16 +55,41 @@ PHASES = [
    ["zombified_piglin", "magma_cube", "blaze", "strider", "wither_skeleton", "hoglin"],
    [("obsidian", 10, 12, None), ("flint_and_steel", 1, 1, None), ("nether_wart", 3, 6, None), ("lava_bucket", 1, 1, None), ("crimson_fungus", 1, 3, None), ("warped_fungus", 1, 3, None), ("blaze_rod", 2, 4, None), ("ghast_tear", 1, 2, 1)],
    [("brewing_stand", 1, 1, None), ("golden_carrot", 6, 10, None), ("netherite_scrap", 1, 2, None), ("magma_cream", 3, 6, None), ("crying_obsidian", 2, 4, 1), ("respawn_anchor", 1, 1, 1)]),
+ P("starfall", "Starfall", 100, "blue", "Dark stone that didn't grow here",
+   {"tuff": 3, "calcite": 3, "deepslate": 3, "polished_tuff": 1, "obsidian": 1, "nether_quartz_ore": 5, "quartz_block": 2, "deepslate_redstone_ore": 4, "deepslate_lapis_ore": 2, "deepslate_diamond_ore": 2, "amethyst_block": 2, "raw_iron_block": 2, "raw_copper_block": 1},
+   ["phantom", "skeleton", "allay", "breeze", "creeper"],
+   [("quartz", 16, 28, None), ("redstone", 16, 28, None), ("iron_ingot", 10, 16, None), ("spyglass", 1, 1, 1), ("glowstone_dust", 8, 16, None), ("wind_charge", 4, 8, None)],
+   [("diamond", 3, 5, None), ("ender_pearl", 4, 6, None), ("sticky_piston", 2, 4, None), ("comparator", 2, 3, None), ("experience_bottle", 8, 14, None)]),
+ P("hush", "Hush", 100, "purple", "Listen. No, listen more quietly",
+   {"sculk": 8, "deepslate": 4, "cobbled_deepslate": 2, "sculk_catalyst": 1, "reinforced_deepslate": 1, "deepslate_bricks": 2, "chiseled_deepslate": 1, "deepslate_diamond_ore": 3, "deepslate_gold_ore": 3, "deepslate_emerald_ore": 2, "soul_sand": 1, "polished_deepslate": 1},
+   ["zombie", "skeleton", "cave_spider", "creeper", "allay"],
+   [("echo_shard", 3, 6, None), ("sculk_sensor", 1, 2, None), ("soul_torch", 6, 12, None), ("candle", 2, 5, 1), ("experience_bottle", 12, 20, None), ("golden_carrot", 5, 9, None)],
+   [("recovery_compass", 1, 1, None), ("calibrated_sculk_sensor", 1, 1, 1), ("diamond_chestplate", 1, 1, None), ("disc_fragment_5", 2, 5, 1), ("enchanted_golden_apple", 1, 1, 1), ("ward_armor_trim_smithing_template", 1, 1, 2)]),
  P("hollow", "Hollow", 120, "purple", "Quiet, pale and very far away",
    {"end_stone": 8, "end_stone_bricks": 2, "purpur_block": 3, "purpur_pillar": 2, "obsidian": 3, "crying_obsidian": 2, "deepslate_diamond_ore": 3, "deepslate_emerald_ore": 2, "sculk": 2, "sculk_catalyst": 1, "white_concrete": 1, "black_concrete": 1},
    ["enderman", "endermite", "shulker", "phantom", "breeze"],
    [("end_portal_frame", 12, 12, None), ("ender_eye", 12, 12, None), ("chorus_flower", 1, 3, None), ("ender_pearl", 4, 8, None), ("arrow", 32, 48, None), ("golden_apple", 2, 3, None)],
    [("shulker_shell", 2, 4, None), ("ender_chest", 1, 1, None), ("echo_shard", 2, 5, 1), ("disc_fragment_5", 1, 3, 1), ("diamond", 4, 7, None), ("end_rod", 4, 8, None)]),
+ P("chamber", "Chambers", 110, "yellow", "Copper rooms, and wind behind the doors",
+   {"tuff_bricks": 5, "chiseled_tuff": 2, "polished_tuff": 3, "waxed_copper_block": 2, "waxed_oxidized_copper": 2, "waxed_oxidized_cut_copper": 2, "deepslate_copper_ore": 4, "deepslate_iron_ore": 4, "deepslate_gold_ore": 3, "deepslate_diamond_ore": 3, "deepslate_redstone_ore": 3, "raw_copper_block": 2, "emerald_block": 1, "bone_block": 1},
+   ["breeze", "breeze", "bogged", "stray", "cave_spider", "slime"],
+   [("breeze_rod", 4, 8, None), ("copper_block", 4, 8, None), ("wind_charge", 12, 20, None), ("golden_apple", 1, 2, None), ("crafter", 1, 2, None), ("trial_key", 1, 2, 1)],
+   [("heavy_core", 1, 1, None), ("ominous_bottle", 1, 2, 1), ("diamond", 4, 8, None), ("emerald_block", 1, 3, None), ("music_disc_creator", 1, 1, 1), ("experience_bottle", 12, 20, None)]),
  P("starforge", "Starforge", 120, "yellow", "The rarest metals there are",
    {"ancient_debris": 2, "raw_gold_block": 2, "raw_iron_block": 3, "raw_copper_block": 2, "deepslate_diamond_ore": 4, "redstone_block": 1, "lapis_block": 1, "deepslate": 3, "crying_obsidian": 2, "deepslate_gold_ore": 3, "deepslate_redstone_ore": 3, "copper_block": 1, "glowstone": 1},
    ["creeper", "witch", "vindicator", "wither_skeleton", "blaze"],
    [("netherite_ingot", 1, 1, None), ("netherite_upgrade_smithing_template", 1, 1, None), ("diamond_block", 1, 2, None), ("wither_skeleton_skull", 1, 1, None), ("soul_sand", 4, 4, None), ("experience_bottle", 16, 24, None)],
    [("enchanted_golden_apple", 1, 1, None), ("totem_of_undying", 1, 1, None), ("nether_star", 1, 1, None), ("breeze_rod", 2, 5, 1), ("heavy_core", 1, 1, 1)]),
+ P("abyss", "Abyss", 130, "red", "Bring your best pickaxe",
+   {"blackstone": 3, "end_stone": 2, "deepslate": 3, "ancient_debris": 3, "crying_obsidian": 2, "diamond_block": 1, "deepslate_diamond_ore": 4, "deepslate_emerald_ore": 3, "gilded_blackstone": 1, "raw_gold_block": 2, "netherrack": 1},
+   ["wither_skeleton", "vindicator", "piglin_brute", "witch", "enderman"],
+   [("netherite_ingot", 1, 2, None), ("diamond", 6, 10, None), ("ender_pearl", 6, 10, None), ("golden_apple", 3, 5, None), ("blaze_rod", 6, 10, None)],
+   [("nether_star", 1, 1, None), ("netherite_ingot", 1, 2, None), ("totem_of_undying", 1, 1, None), ("diamond_block", 2, 3, None), ("end_crystal", 2, 4, None)]),
+ P("prism", "Prism", 130, "pink", "Light that decided to stay",
+   {"amethyst_block": 4, "budding_amethyst": 1, "diamond_block": 2, "emerald_block": 2, "lapis_block": 2, "redstone_block": 2, "gold_block": 2, "quartz_block": 2, "pink_stained_glass": 1, "purple_stained_glass": 1, "light_blue_stained_glass": 1, "crying_obsidian": 2, "ancient_debris": 2, "sea_lantern": 1, "pearlescent_froglight": 1, "deepslate_diamond_ore": 4},
+   ["allay", "enderman", "breeze", "shulker", "blaze"],
+   [("diamond_block", 2, 4, None), ("nether_star", 1, 1, None), ("netherite_ingot", 2, 3, None), ("amethyst_shard", 32, 48, None), ("experience_bottle", 24, 40, None), ("enchanted_golden_apple", 1, 1, 1)],
+   [("nether_star", 1, 2, None), ("netherite_block", 1, 1, None), ("ender_pearl", 8, 16, None), ("beacon", 1, 1, None), ("totem_of_undying", 1, 2, None)]),
  P("wildseed", "Wildseed", 100, "green", "Everything, forever",
    {}, [],
    [("diamond", 3, 6, None), ("emerald", 5, 12, None), ("golden_carrot", 8, 16, None), ("netherite_scrap", 1, 2, 2), ("experience_bottle", 8, 16, None), ("shulker_shell", 1, 2, 1), ("golden_apple", 1, 3, 2), ("ender_pearl", 3, 6, 1), ("nether_star", 1, 1, 1)]),
@@ -63,16 +98,20 @@ PHASES = [
 # A small cache may turn up in any phase.
 CACHE = [("bread", 2, 4, 4), ("iron_nugget", 6, 14, 4), ("torch", 4, 8, 4), ("bone_meal", 3, 6, 4), ("coal", 3, 6, 3), ("string", 2, 4, 2), ("paper", 3, 6, 2), ("leather", 2, 4, 2), ("gold_nugget", 6, 14, 2), ("egg", 2, 4, 2), ("glass_bottle", 1, 3, 1), ("emerald", 1, 2, 1), ("feather", 2, 4, 2), ("arrow", 6, 12, 2)]
 
-# Blocks and gifts that join in when a mod is installed. probe: a block only that mod has.
-V = "vastores:"; S = "silentgems:"; E = "energizedpower:"; R = "refined_storage_horizon:"; X = "extendedcrafting:"
+# What falls from the sky in a shower of gifts
+SHOWER = [("iron_ingot", 1, 3, 8), ("gold_ingot", 1, 2, 6), ("diamond", 1, 1, 3), ("emerald", 1, 2, 5), ("experience_bottle", 1, 3, 6), ("lapis_lazuli", 2, 5, 5), ("redstone", 2, 6, 5), ("golden_carrot", 1, 2, 4), ("ender_pearl", 1, 1, 3), ("amethyst_shard", 1, 4, 4), ("golden_apple", 1, 1, 1), ("cookie", 2, 4, 3), ("firework_rocket", 1, 3, 3), ("name_tag", 1, 1, 1)]
+
+# Blocks and gifts that join in when a mod is installed. probe: a block only that mod has. visits: nothing.
+V = "vastores:"; S = "silentgems:"; E = "energizedpower:"; R = "refined_storage_horizon:"; X = "extendedcrafting:"; A = "ae2:"; D = "vastdepths:"
 def ores(ns, names, w=1): return {ns + n: w for n in names}
 MODS = {
  "vastores": dict(probe=V + "tin_ore", pool={
-     "quarry": ores(V, ["tin_ore", "lead_ore", "zinc_ore", "aluminum_ore"]),
+     "quarry": ores(V, ["tin_ore", "lead_ore", "zinc_ore", "aluminum_ore"], 2),
+     "dunes": ores(V, ["silver_ore", "nickel_ore", "lead_ore"], 2),
      "foundry": ores(V, ["deepslate_tin_ore", "deepslate_lead_ore", "deepslate_zinc_ore", "deepslate_aluminum_ore", "deepslate_nickel_ore", "deepslate_silver_ore"], 2),
      "geode": ores(V, ["ruby_ore", "sapphire_ore", "peridot_ore"], 2),
      "starforge": ores(V, ["deepslate_platinum_ore", "deepslate_osmium_ore", "deepslate_iridium_ore", "deepslate_uranium_ore"], 3) | ores(V, ["raw_nickel_block", "raw_silver_block"])},
-     gift={"foundry": ["steel_ingot 4", "bronze_ingot 6"], "starforge": ["iridium_ingot 1", "platinum_ingot 2"]}),
+     gift={"quarry": ["ore_hammer 1"], "foundry": ["steel_ingot 4", "bronze_ingot 6"], "starforge": ["iridium_ingot 1", "platinum_ingot 2"]}),
  "silentgems": dict(probe=S + "ruby_ore", pool={
      "geode": ores(S, ["alexandrite_ore", "aquamarine_ore", "heliodor_ore", "turquoise_ore", "garnet_ore", "iolite_ore", "opal_ore", "topaz_ore", "ruby_ore", "sapphire_ore", "peridot_ore"]),
      "ember": ores(S, ["nether_citrine_ore", "nether_moldavite_ore", "nether_carnelian_ore", "nether_black_diamond_ore", "nether_tanzanite_ore"]),
@@ -85,28 +124,22 @@ MODS = {
      gift={"frostline": ["black_iron_ingot 4"], "geode": ["basic_component 1"], "hollow": ["ender_ingot 3"], "starforge": ["advanced_component 1"]}),
  "villagers_in_a_box": dict(probe="villagers_in_a_box:trading_post", pool={}, gift={"frostline": ["villager_box 1", "trading_post 1"]}),
  "simplylight": dict(probe="simplylight:illuminant_block", pool={}, gift={"grove": ["illuminant_panel 4"], "quarry": ["rodlamp 4"], "hollow": ["illuminant_block 8"]}),
+ "ae2_horizon": dict(probe=A + "sky_stone_block", ns="ae2", pool={
+     "geode": {A + "quartz_block": 2}, "starfall": {A + "sky_stone_block": 9, A + "quartz_block": 5, A + "damaged_budding_quartz": 1, A + "chipped_budding_quartz": 1}},
+     gift={"starfall": ["mysterious_cube 1", "certus_quartz_crystal 12", "charger 1", "flawed_budding_quartz 1"], "hollow": ["fluix_crystal 8"]}),
+ "infinity_nexus_core": dict(probe="infinity_nexus_miner:wood_structure", pool={}, gift={"foundry": ["redstone_component 1"], "starfall": ["basic_component 1"], "abyss": ["advanced_component 1"]}),
+ "vastdepths": dict(probe=D + "stellarite_ore", pool={"abyss": {D + "stellarite_ore": 8, D + "infernium_ore": 5, D + "voidium_ore": 3}}, gift={"abyss": ["stellarite_ingot 3"]}),
+ "metaae2": dict(probe="metaae2:vault_1", pool={}, gift={"starfall": ["meta_crystal 4"], "hollow": ["core_1 1"], "starforge": ["speed_card 2"], "abyss": ["core_2 1"], "prism": ["core_3 1", "meta_crystal 16"]}),
+ "metapower": dict(probe="metapower:battery", pool={}, gift={"hush": ["generator_1 1"], "prism": ["generator_2 1"]}),
+ "xtonesreworked": dict(probe="xtonesreworked:agon_block_0", pool={}, gift={"dunes": ["azur_block_0 16"]}),
+ "additional_lights": dict(probe="additional_lights:al_lamp_stone", pool={}, gift={}),
 }
 
-# Goals after the one for joining and one per phase: id, icon, title, text, parent, what completes it
-GOALS = [
- ("cobble", "cobblestone", "Endless Stone", "Let water and lava meet, then mine what they make", "phase/meadow", ["cobblestone"]),
- ("bread", "bread", "Grown, Not Found", "Bake bread", "phase/meadow", ["bread"]),
- ("bed", "white_bed", "Somewhere to Sleep", "Have a bed on your island", "phase/meadow", ["#minecraft:beds"]),
- ("iron", "iron_ingot", "First Metal", "Smelt or find iron", "phase/quarry", ["iron_ingot"]),
- ("bucket", "water_bucket", "Carry the Sea", "Fill a bucket with water", "goal/iron", ["water_bucket"]),
- ("diamond", "diamond", "Worth the Wait", "Get a diamond", "phase/geode", ["diamond"]),
- ("elytra", "elytra", "No Longer Falling", "Find an elytra", "phase/hollow", ["elytra"]),
- ("netherite", "netherite_ingot", "Forged by One Block", "Get a netherite ingot", "phase/ember", ["netherite_ingot"]),
-]
-# Goals that only appear once done, because they need another mod
-MOD_GOALS = [
- ("metals", "raw_copper", "New Metals", "Get a metal the plain game doesn't have", "phase/quarry", [V + i + "_ingot" for i in ("tin", "lead", "zinc", "aluminum", "nickel", "silver")] + [E + "tin_ingot"]),
- ("machine", "redstone_lamp", "It Hums", "Build your first powered machine", "phase/foundry", [E + i for i in ("crusher", "pulverizer", "powered_furnace", "sawmill", "compressor", "charger", "assembling_machine", "auto_crafter", "metal_press")]),
- ("sun", "daylight_detector", "Free Light, Free Power", "Get a solar panel", "goal/machine", [E + f"solar_panel_{i}" for i in range(1, 8)]),
- ("network", "chest", "One Block, One Network", "Build the controller of a storage network", "phase/geode", [R + "controlador_red"]),
- ("bigtable", "crafting_table", "Room to Craft", "Build a crafting table bigger than 3x3", "phase/frostline", [X + i for i in ("basic_table", "advanced_table", "elite_table", "ultimate_table")]),
- ("ultimate", "nether_star", "Nothing Left to Craft", "Make the Ultimate Ingot", "goal/bigtable", [X + "the_ultimate_ingot"]),
- ("gems", "amethyst_shard", "Every Colour", "Get a gem the plain game doesn't have", "phase/geode", [S + i for i in ("alexandrite", "aquamarine", "heliodor", "turquoise", "garnet", "iolite", "opal", "topaz", "ruby", "sapphire", "peridot", "citrine", "moldavite", "carnelian", "black_diamond", "tanzanite", "kyanite", "rose_quartz", "pearl", "white_diamond", "ammolite")] + [V + i for i in ("ruby", "sapphire", "peridot")]),
- ("boxed", "emerald", "Neighbour to Go", "Carry a villager in a box", "phase/frostline", ["villagers_in_a_box:villager_box"]),
-]
+# What the block gives while an ore bloom lasts, where the phase has no ores of its own
+RICH = {"meadow": ["oak_log", "birch_log", "pumpkin", "melon", "hay_block"], "grove": ["cherry_log", "bee_nest", "pale_oak_log", "mangrove_log", "bamboo_block"], "tides": ["sea_lantern", "wet_sponge", "lapis_ore", "prismarine"]}
+
 COUNTS = [(100, "One Hundred Times", "stone_pickaxe"), (500, "Five Hundred Times", "iron_pickaxe"), (1000, "A Thousand Times", "golden_pickaxe"), (2500, "Still the Same Block", "diamond_pickaxe"), (5000, "It Knows Your Name", "netherite_pickaxe")]
+
+# the picture of each phase
+PHASE_ICONS = dict(meadow="oak_sapling", grove="cherry_sapling", quarry="stone", foundry="blast_furnace", tides="prismarine_shard", dunes="cactus", frostline="blue_ice", lush="glow_berries", geode="amethyst_cluster", ember="magma_block",
+  starfall="spyglass", hush="sculk_shrieker", hollow="end_stone", chamber="breeze_rod", prism="amethyst_shard", starforge="netherite_scrap", abyss="crying_obsidian", wildseed="moss_block")

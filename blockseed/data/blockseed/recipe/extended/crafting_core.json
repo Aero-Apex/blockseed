@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "IcI",
+  "pFp",
+  "IBI"
+ ],
+ "key": {
+  "I": "extendedcrafting:black_iron_ingot",
+  "c": "extendedcrafting:elite_catalyst",
+  "p": "extendedcrafting:elite_component",
+  "F": "extendedcrafting:frame",
+  "B": "extendedcrafting:black_iron_block"
+ },
+ "result": {
+  "id": "extendedcrafting:crafting_core",
+  "count": 1
+ }
+}

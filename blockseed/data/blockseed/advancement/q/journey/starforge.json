@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_scrap"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.starforge"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.starforge.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/journey/chamber"
+}

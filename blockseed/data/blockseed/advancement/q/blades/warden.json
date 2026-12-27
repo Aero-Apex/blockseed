@@ -1,0 +1,36 @@
+{
+ "criteria": {
+  "warden": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "minecraft:warden"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "warden"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:sculk_catalyst"
+  },
+  "title": {
+   "translate": "blockseed.q.blades.warden"
+  },
+  "description": {
+   "translate": "blockseed.q.blades.warden.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/blades/mace"
+}

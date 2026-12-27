@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:mace"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:mace"
+  },
+  "title": {
+   "translate": "blockseed.q.blades.mace"
+  },
+  "description": {
+   "translate": "blockseed.q.blades.mace.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/blades/breeze"
+}

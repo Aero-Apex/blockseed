@@ -1,0 +1,37 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:alloy_furnace"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:alloy_furnace"
+  },
+  "title": {
+   "translate": "blockseed.q.heavy.alloy"
+  },
+  "description": {
+   "translate": "blockseed.q.heavy.alloy.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/heavy/crush"
+}

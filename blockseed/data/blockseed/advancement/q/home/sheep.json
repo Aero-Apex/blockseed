@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:shears"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:shears"
+  },
+  "title": {
+   "translate": "blockseed.q.home.sheep"
+  },
+  "description": {
+   "translate": "blockseed.q.home.sheep.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/sleep"
+}

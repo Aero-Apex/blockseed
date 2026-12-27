@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_ingot"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_ingot"
+  },
+  "title": {
+   "translate": "blockseed.q.metal.iron"
+  },
+  "description": {
+   "translate": "blockseed.q.metal.iron.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metal/root"
+}

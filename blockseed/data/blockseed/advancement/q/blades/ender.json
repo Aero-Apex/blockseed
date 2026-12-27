@@ -1,0 +1,36 @@
+{
+ "criteria": {
+  "enderman": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "minecraft:enderman"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "enderman"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:ender_pearl"
+  },
+  "title": {
+   "translate": "blockseed.q.blades.ender"
+  },
+  "description": {
+   "translate": "blockseed.q.blades.ender.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/blades/witch"
+}

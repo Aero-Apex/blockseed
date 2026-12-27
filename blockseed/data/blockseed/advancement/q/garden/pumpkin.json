@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:pumpkin_pie"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:pumpkin_pie"
+  },
+  "title": {
+   "translate": "blockseed.q.garden.pumpkin"
+  },
+  "description": {
+   "translate": "blockseed.q.garden.pumpkin.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/garden/water"
+}

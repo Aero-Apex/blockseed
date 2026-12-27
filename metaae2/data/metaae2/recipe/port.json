@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "HKH",
+  "IEI"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "metaae2:meta_crystal",
+  "H": "minecraft:hopper",
+  "K": "metaae2:core_1",
+  "E": "ae2:storage_bus"
+ },
+ "result": {
+  "id": "metaae2:port",
+  "count": 1
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "refined_storage_horizon"
+  }
+ ],
+ "criteria": {
+  "constructor_red": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "refined_storage_horizon:constructor_red"
+     }
+    ]
+   }
+  },
+  "destructor_red": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "refined_storage_horizon:destructor_red"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "refined_storage_horizon:constructor_red"
+  },
+  "title": {
+   "translate": "blockseed.q.storage.build"
+  },
+  "description": {
+   "translate": "blockseed.q.storage.build.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/storage/inout"
+}

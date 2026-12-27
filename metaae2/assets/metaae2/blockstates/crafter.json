@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaae2:block/crafter"
+  },
+  "facing=east": {
+   "model": "metaae2:block/crafter",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaae2:block/crafter",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaae2:block/crafter",
+   "y": 270
+  }
+ }
+}

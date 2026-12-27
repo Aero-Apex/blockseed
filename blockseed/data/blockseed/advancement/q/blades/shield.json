@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:shield"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:shield"
+  },
+  "title": {
+   "translate": "blockseed.q.blades.shield"
+  },
+  "description": {
+   "translate": "blockseed.q.blades.shield.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/blades/zombie"
+}

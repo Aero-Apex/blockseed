@@ -1,0 +1,33 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:torch",
+       "minecraft:lantern",
+       "minecraft:soul_torch"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:torch"
+  },
+  "title": {
+   "translate": "blockseed.q.roots.light"
+  },
+  "description": {
+   "translate": "blockseed.q.roots.light.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/roots/cobble"
+}

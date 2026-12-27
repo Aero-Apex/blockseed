@@ -1,0 +1,37 @@
+{
+ "criteria": {
+  "bricks": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:bricks",
+      "count": {
+       "min": 16
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "bricks"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:bricks"
+  },
+  "title": {
+   "translate": "blockseed.q.build.bricks"
+  },
+  "description": {
+   "translate": "blockseed.q.build.bricks.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/wide"
+}

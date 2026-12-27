@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaae2:block/creative_items"
+  },
+  "facing=east": {
+   "model": "metaae2:block/creative_items",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaae2:block/creative_items",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaae2:block/creative_items",
+   "y": 270
+  }
+ }
+}

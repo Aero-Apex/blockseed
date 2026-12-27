@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:bred_animals"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:wheat"
+  },
+  "title": {
+   "translate": "blockseed.q.home.breed"
+  },
+  "description": {
+   "translate": "blockseed.q.home.breed.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/sleep"
+}

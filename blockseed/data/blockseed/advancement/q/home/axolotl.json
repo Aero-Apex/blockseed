@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:axolotl_bucket"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:axolotl_bucket"
+  },
+  "title": {
+   "translate": "blockseed.q.home.axolotl"
+  },
+  "description": {
+   "translate": "blockseed.q.home.axolotl.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/fish"
+}

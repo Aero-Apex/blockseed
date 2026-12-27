@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:prismarine_shard"
-  },
-  "title": {
-   "translate": "blockseed.goal.tides"
-  },
-  "description": {
-   "translate": "blockseed.goal.tides.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 80
  },
- "parent": "blockseed:phase/foundry",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 80
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:prismarine_shard"
+  },
+  "title": {
+   "translate": "blockseed.phase.tides"
+  },
+  "description": {
+   "translate": "blockseed.line.tides"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/foundry"
 }

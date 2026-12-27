@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:diamond_pickaxe"
+  },
+  "title": {
+   "translate": "blockseed.q.seed.count_2500"
+  },
+  "description": {
+   "translate": "blockseed.q.seed.count_2500.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/seed/wild"
+}

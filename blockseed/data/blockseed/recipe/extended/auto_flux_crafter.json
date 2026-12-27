@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "rHr",
+  "RXR",
+  "rLr"
+ ],
+ "key": {
+  "r": "extendedcrafting:redstone_ingot",
+  "H": "minecraft:hopper",
+  "R": "minecraft:redstone_block",
+  "X": "extendedcrafting:flux_crafter",
+  "L": "extendedcrafting:black_iron_slate"
+ },
+ "result": {
+  "id": "extendedcrafting:auto_flux_crafter",
+  "count": 1
+ }
+}

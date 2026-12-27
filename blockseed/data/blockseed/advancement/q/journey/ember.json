@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:magma_block"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.ember"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.ember.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/journey/geode"
+}

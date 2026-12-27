@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "TKT",
+  "IEI"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "metaae2:meta_crystal",
+  "T": "minecraft:crafting_table",
+  "K": "metaae2:core_1",
+  "E": "ae2:molecular_assembler"
+ },
+ "result": {
+  "id": "metaae2:crafter",
+  "count": 1
+ }
+}

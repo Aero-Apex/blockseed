@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:glow_berries"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.lush"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.lush.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/journey/frostline"
+}

@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "mHm",
+  "RtR",
+  "mLm"
+ ],
+ "key": {
+  "m": "extendedcrafting:elite_component",
+  "H": "minecraft:hopper",
+  "R": "minecraft:redstone_block",
+  "t": "extendedcrafting:elite_table",
+  "L": "extendedcrafting:black_iron_slate"
+ },
+ "result": {
+  "id": "extendedcrafting:elite_auto_table",
+  "count": 1
+ }
+}

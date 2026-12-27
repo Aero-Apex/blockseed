@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "refined_storage_horizon"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "refined_storage_horizon:disco_1k",
+       "refined_storage_horizon:disco_4k",
+       "refined_storage_horizon:disco_16k",
+       "refined_storage_horizon:disco_64k"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "refined_storage_horizon:disco_1k"
+  },
+  "title": {
+   "translate": "blockseed.q.storage.disk"
+  },
+  "description": {
+   "translate": "blockseed.q.storage.disk.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/storage/drive"
+}

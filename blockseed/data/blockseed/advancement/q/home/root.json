@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:white_bed"
+  },
+  "title": {
+   "translate": "blockseed.ch.home"
+  },
+  "description": {
+   "translate": "blockseed.ch.home.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/oak_planks",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

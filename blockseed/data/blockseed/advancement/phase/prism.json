@@ -1,0 +1,24 @@
+{
+ "rewards": {
+  "experience": 320
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:amethyst_shard"
+  },
+  "title": {
+   "translate": "blockseed.phase.prism"
+  },
+  "description": {
+   "translate": "blockseed.line.prism"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/abyss"
+}

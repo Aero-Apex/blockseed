@@ -1,0 +1,34 @@
+{
+ "rewards": {
+  "function": "blockseed:book/heart"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "blockseed:heart"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "blockseed:heart"
+  },
+  "title": {
+   "translate": "blockseed.q.seed.heart"
+  },
+  "description": {
+   "translate": "blockseed.q.seed.heart.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/seed/wild"
+}

@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "extendedcrafting:basic_auto_table",
+       "extendedcrafting:advanced_auto_table",
+       "extendedcrafting:elite_auto_table",
+       "extendedcrafting:ultimate_auto_table"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "extendedcrafting:basic_auto_table"
+  },
+  "title": {
+   "translate": "blockseed.q.tables.auto"
+  },
+  "description": {
+   "translate": "blockseed.q.tables.auto.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/tables/advanced"
+}

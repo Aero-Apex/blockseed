@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:construct_beacon"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:beacon"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.beacon"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.beacon.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/beyond/wither"
+}

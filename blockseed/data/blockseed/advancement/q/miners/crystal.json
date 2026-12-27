@@ -1,0 +1,52 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_core"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_miner"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_cables"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "infinity_nexus_miner:amber_crystal",
+       "infinity_nexus_miner:marine_crystal",
+       "infinity_nexus_miner:citrium_crystal",
+       "infinity_nexus_miner:rubium_crystal",
+       "infinity_nexus_miner:demetrium_crystal",
+       "infinity_nexus_miner:agate_crystal",
+       "infinity_nexus_miner:darium_crystal",
+       "infinity_nexus_miner:termurium_crystal"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "infinity_nexus_miner:amber_crystal"
+  },
+  "title": {
+   "translate": "blockseed.q.miners.crystal"
+  },
+  "description": {
+   "translate": "blockseed.q.miners.crystal.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/miners/miner"
+}

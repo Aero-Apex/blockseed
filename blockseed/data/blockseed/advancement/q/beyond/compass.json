@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "papillon_compass"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:compass",
+      "predicates": {
+       "minecraft:custom_data": {
+        "papillon_compass": {}
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:compass"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.compass"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.compass.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/beyond/nether"
+}

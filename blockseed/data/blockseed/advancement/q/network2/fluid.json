@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "ae2:fluid_storage_cell_1k",
+       "ae2:fluid_storage_cell_4k",
+       "ae2:fluid_storage_cell_16k",
+       "ae2:fluid_storage_cell_64k",
+       "ae2:fluid_storage_cell_256k"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "ae2:fluid_storage_cell_1k"
+  },
+  "title": {
+   "translate": "blockseed.q.network2.fluid"
+  },
+  "description": {
+   "translate": "blockseed.q.network2.fluid.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/network2/storage"
+}

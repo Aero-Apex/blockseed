@@ -1,0 +1,45 @@
+{
+ "template": "minecraft:netherite_boots",
+ "rarity": "epic",
+ "max_stack_size": 1,
+ "components": {
+  "!minecraft:max_damage": {},
+  "!minecraft:damage": {},
+  "!minecraft:repairable": {},
+  "minecraft:equippable": {
+   "slot": "feet",
+   "asset_id": "metagear:meta",
+   "equip_sound": "minecraft:item.armor.equip_netherite"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.boots",
+    "amount": 6,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.boots",
+    "amount": 5.0,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:knockback_resistance",
+    "id": "minecraft:armor.boots",
+    "amount": 0.2,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:max_health",
+    "id": "minecraft:armor.boots",
+    "amount": 4.0,
+    "operation": "add_value",
+    "slot": "feet"
+   }
+  ]
+ }
+}

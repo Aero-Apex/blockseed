@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "metaae2:block/vault_2_side",
+  "side": "metaae2:block/vault_2_front"
+ }
+}

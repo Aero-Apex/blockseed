@@ -1,0 +1,65 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastdepths"
+  }
+ ],
+ "criteria": {
+  "voidium_helmet": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "vastdepths:voidium_helmet"
+     }
+    ]
+   }
+  },
+  "voidium_chestplate": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "vastdepths:voidium_chestplate"
+     }
+    ]
+   }
+  },
+  "voidium_leggings": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "vastdepths:voidium_leggings"
+     }
+    ]
+   }
+  },
+  "voidium_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "vastdepths:voidium_boots"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "vastdepths:voidium_chestplate"
+  },
+  "title": {
+   "translate": "blockseed.q.deep.armor"
+  },
+  "description": {
+   "translate": "blockseed.q.deep.armor.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/deep/voidium"
+}

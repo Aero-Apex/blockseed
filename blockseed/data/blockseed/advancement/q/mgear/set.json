@@ -1,0 +1,73 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metagear"
+  }
+ ],
+ "criteria": {
+  "meta_helmet": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metagear:meta_helmet"
+     }
+    ]
+   }
+  },
+  "meta_chestplate": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metagear:meta_chestplate"
+     }
+    ]
+   }
+  },
+  "meta_leggings": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metagear:meta_leggings"
+     }
+    ]
+   }
+  },
+  "meta_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metagear:meta_boots"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metagear:meta_helmet"
+  },
+  "title": {
+   "translate": "blockseed.q.mgear.set"
+  },
+  "description": {
+   "translate": "blockseed.q.mgear.set.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/mgear/chest"
+}

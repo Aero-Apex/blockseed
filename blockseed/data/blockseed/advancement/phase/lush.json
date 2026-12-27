@@ -1,0 +1,24 @@
+{
+ "rewards": {
+  "experience": 140
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:glow_berries"
+  },
+  "title": {
+   "translate": "blockseed.phase.lush"
+  },
+  "description": {
+   "translate": "blockseed.line.lush"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/frostline"
+}

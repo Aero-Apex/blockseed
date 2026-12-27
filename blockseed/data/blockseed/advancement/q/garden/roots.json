@@ -1,0 +1,39 @@
+{
+ "criteria": {
+  "carrot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:carrot"
+     }
+    ]
+   }
+  },
+  "potato": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:potato"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:carrot"
+  },
+  "title": {
+   "translate": "blockseed.q.garden.roots"
+  },
+  "description": {
+   "translate": "blockseed.q.garden.roots.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/garden/water"
+}

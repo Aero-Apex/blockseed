@@ -1,0 +1,65 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  }
+ ],
+ "criteria": {
+  "logic_processor_press": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:logic_processor_press"
+     }
+    ]
+   }
+  },
+  "calculation_processor_press": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:calculation_processor_press"
+     }
+    ]
+   }
+  },
+  "engineering_processor_press": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:engineering_processor_press"
+     }
+    ]
+   }
+  },
+  "silicon_press": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:silicon_press"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "ae2:logic_processor_press"
+  },
+  "title": {
+   "translate": "blockseed.q.network.press"
+  },
+  "description": {
+   "translate": "blockseed.q.network.press.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/network/certus"
+}

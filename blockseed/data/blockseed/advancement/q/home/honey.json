@@ -1,0 +1,32 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:honey_bottle",
+       "minecraft:honeycomb"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:honeycomb"
+  },
+  "title": {
+   "translate": "blockseed.q.home.honey"
+  },
+  "description": {
+   "translate": "blockseed.q.home.honey.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/friend"
+}

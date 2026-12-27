@@ -1,0 +1,24 @@
+{
+ "rewards": {
+  "experience": 200
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:spyglass"
+  },
+  "title": {
+   "translate": "blockseed.phase.starfall"
+  },
+  "description": {
+   "translate": "blockseed.line.starfall"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/ember"
+}

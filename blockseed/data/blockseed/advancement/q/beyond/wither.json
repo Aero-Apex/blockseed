@@ -1,0 +1,36 @@
+{
+ "criteria": {
+  "wither": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "minecraft:wither"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "wither"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:nether_star"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.wither"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.wither.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/beyond/skull"
+}

@@ -1,0 +1,79 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  }
+ ],
+ "criteria": {
+  "miner": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:miner"
+     }
+    ]
+   }
+  },
+  "crafter": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:crafter"
+     }
+    ]
+   }
+  },
+  "grower": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:grower"
+     }
+    ]
+   }
+  },
+  "collector": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:collector"
+     }
+    ]
+   }
+  },
+  "port": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:port"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaae2:crafter"
+  },
+  "title": {
+   "translate": "blockseed.q.works.all"
+  },
+  "description": {
+   "translate": "blockseed.q.works.all.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/works/crafter"
+}

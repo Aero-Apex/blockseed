@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "simplylight"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "simplylight:illuminant_block",
+       "simplylight:illuminant_panel",
+       "simplylight:rodlamp",
+       "simplylight:illuminant_slab"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "simplylight:illuminant_block"
+  },
+  "title": {
+   "translate": "blockseed.q.home.lamp"
+  },
+  "description": {
+   "translate": "blockseed.q.home.lamp.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/sleep"
+}

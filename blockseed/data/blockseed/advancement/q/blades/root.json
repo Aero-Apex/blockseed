@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:diamond_sword"
+  },
+  "title": {
+   "translate": "blockseed.ch.blades"
+  },
+  "description": {
+   "translate": "blockseed.ch.blades.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/red_nether_bricks",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

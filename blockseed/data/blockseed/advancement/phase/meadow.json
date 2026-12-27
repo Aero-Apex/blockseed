@@ -1,21 +1,21 @@
 {
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
  "display": {
   "icon": {
    "id": "minecraft:oak_sapling"
   },
   "title": {
-   "translate": "blockseed.goal.meadow"
+   "translate": "blockseed.phase.meadow"
   },
   "description": {
-   "translate": "blockseed.goal.meadow.text"
+   "translate": "blockseed.line.meadow"
   },
   "frame": "goal",
-  "hidden": false
+  "show_toast": false
  },
- "parent": "blockseed:root",
- "criteria": {
-  "done": {
-   "trigger": "minecraft:impossible"
-  }
- }
+ "parent": "blockseed:root"
 }

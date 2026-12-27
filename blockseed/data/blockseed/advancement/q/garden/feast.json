@@ -1,0 +1,59 @@
+{
+ "criteria": {
+  "cake": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:cake"
+     }
+    ]
+   }
+  },
+  "pumpkin_pie": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:pumpkin_pie"
+     }
+    ]
+   }
+  },
+  "bread": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:bread"
+     }
+    ]
+   }
+  },
+  "golden_carrot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:golden_carrot"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:cake"
+  },
+  "title": {
+   "translate": "blockseed.q.garden.feast"
+  },
+  "description": {
+   "translate": "blockseed.q.garden.feast.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/garden/golden"
+}

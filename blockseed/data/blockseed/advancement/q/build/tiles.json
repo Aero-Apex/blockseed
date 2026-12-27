@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "xtonesreworked"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "xtonesreworked:agon_block_0",
+       "xtonesreworked:azur_block_0",
+       "xtonesreworked:bitt_block_0",
+       "xtonesreworked:cray_block_0",
+       "xtonesreworked:fort_block_0"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "xtonesreworked:agon_block_0"
+  },
+  "title": {
+   "translate": "blockseed.q.build.tiles"
+  },
+  "description": {
+   "translate": "blockseed.q.build.tiles.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/cutter"
+}

@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:stone"
-  },
-  "title": {
-   "translate": "blockseed.goal.quarry"
-  },
-  "description": {
-   "translate": "blockseed.goal.quarry.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 40
  },
- "parent": "blockseed:phase/grove",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 40
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:stone"
+  },
+  "title": {
+   "translate": "blockseed.phase.quarry"
+  },
+  "description": {
+   "translate": "blockseed.line.quarry"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/grove"
 }

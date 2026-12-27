@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:blast_furnace"
-  },
-  "title": {
-   "translate": "blockseed.goal.foundry"
-  },
-  "description": {
-   "translate": "blockseed.goal.foundry.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 60
  },
- "parent": "blockseed:phase/quarry",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 60
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:blast_furnace"
+  },
+  "title": {
+   "translate": "blockseed.phase.foundry"
+  },
+  "description": {
+   "translate": "blockseed.line.foundry"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/quarry"
 }

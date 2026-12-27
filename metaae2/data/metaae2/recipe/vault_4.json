@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "IGI",
+  "GKG",
+  "IGI"
+ ],
+ "key": {
+  "I": "metaae2:meta_crystal",
+  "G": "ae2:quartz_glass",
+  "K": "metaae2:core_4"
+ },
+ "result": {
+  "id": "metaae2:vault_4",
+  "count": 1
+ }
+}

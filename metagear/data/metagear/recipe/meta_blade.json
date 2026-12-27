@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MKM",
+  " S "
+ ],
+ "key": {
+  "M": "metaae2:meta_crystal",
+  "K": "metaae2:core_2",
+  "S": "minecraft:netherite_sword"
+ },
+ "result": {
+  "id": "metagear:meta_blade",
+  "count": 1
+ }
+}

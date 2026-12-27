@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_core"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_miner"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_cables"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "infinity_nexus_miner:miner"
+  },
+  "title": {
+   "translate": "blockseed.ch.miners"
+  },
+  "description": {
+   "translate": "blockseed.ch.miners.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/polished_deepslate",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

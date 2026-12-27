@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:moss_block"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.wildseed"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.wildseed.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/journey/prism"
+}

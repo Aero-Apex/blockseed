@@ -1,0 +1,44 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:speed_upgrade_module_1",
+       "energizedpower:speed_upgrade_module_2",
+       "energizedpower:speed_upgrade_module_3",
+       "energizedpower:speed_upgrade_module_4",
+       "energizedpower:speed_upgrade_module_5",
+       "energizedpower:speed_upgrade_module_6",
+       "energizedpower:speed_upgrade_module_7",
+       "energizedpower:speed_upgrade_module_8"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:speed_upgrade_module_1"
+  },
+  "title": {
+   "translate": "blockseed.q.heavy.upgrade"
+  },
+  "description": {
+   "translate": "blockseed.q.heavy.upgrade.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/heavy/autocraft"
+}

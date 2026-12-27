@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_pickaxe"
+  },
+  "title": {
+   "translate": "blockseed.q.seed.count_500"
+  },
+  "description": {
+   "translate": "blockseed.q.seed.count_500.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/seed/upgrade"
+}

@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:slept_in_bed"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:red_bed"
+  },
+  "title": {
+   "translate": "blockseed.q.home.sleep"
+  },
+  "description": {
+   "translate": "blockseed.q.home.sleep.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/root"
+}

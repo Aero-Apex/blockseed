@@ -1,0 +1,113 @@
+{
+ "criteria": {
+  "oak_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:oak_sapling"
+    }
+   }
+  },
+  "birch_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:birch_sapling"
+    }
+   }
+  },
+  "spruce_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:spruce_sapling"
+    }
+   }
+  },
+  "jungle_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:jungle_sapling"
+    }
+   }
+  },
+  "acacia_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:acacia_sapling"
+    }
+   }
+  },
+  "cherry_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:cherry_sapling"
+    }
+   }
+  },
+  "dark_oak_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:dark_oak_sapling"
+    }
+   }
+  },
+  "mangrove_propagule": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:mangrove_propagule"
+    }
+   }
+  },
+  "pale_oak_sapling": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": {
+     "type": "minecraft:match_block",
+     "blocks": "minecraft:pale_oak_sapling"
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "oak_sapling",
+   "birch_sapling",
+   "spruce_sapling",
+   "jungle_sapling",
+   "acacia_sapling",
+   "cherry_sapling",
+   "dark_oak_sapling",
+   "mangrove_propagule",
+   "pale_oak_sapling"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:birch_sapling"
+  },
+  "title": {
+   "translate": "blockseed.q.roots.tree"
+  },
+  "description": {
+   "translate": "blockseed.q.roots.tree.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/roots/table"
+}

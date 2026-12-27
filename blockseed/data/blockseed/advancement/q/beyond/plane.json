@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "papillon_aircraft"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:minecart",
+      "predicates": {
+       "minecraft:custom_data": {
+        "papillon_aircraft": {}
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:minecart"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.plane"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.plane.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/beyond/nether"
+}

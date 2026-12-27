@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "yyy",
+  "eCe",
+  "eLe"
+ ],
+ "key": {
+  "y": "minecraft:ender_eye",
+  "e": "extendedcrafting:ender_ingot",
+  "C": "minecraft:crafting_table",
+  "L": "extendedcrafting:black_iron_slate"
+ },
+ "result": {
+  "id": "extendedcrafting:ender_crafter",
+  "count": 1
+ }
+}

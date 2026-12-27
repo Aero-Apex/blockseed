@@ -1,0 +1,45 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "refined_storage_horizon"
+  }
+ ],
+ "criteria": {
+  "importador": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "refined_storage_horizon:importador"
+     }
+    ]
+   }
+  },
+  "exportador": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "refined_storage_horizon:exportador"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "refined_storage_horizon:importador"
+  },
+  "title": {
+   "translate": "blockseed.q.storage.inout"
+  },
+  "description": {
+   "translate": "blockseed.q.storage.inout.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/storage/grid"
+}

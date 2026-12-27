@@ -1,0 +1,24 @@
+{
+ "rewards": {
+  "experience": 300
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:crying_obsidian"
+  },
+  "title": {
+   "translate": "blockseed.phase.abyss"
+  },
+  "description": {
+   "translate": "blockseed.line.abyss"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/starforge"
+}

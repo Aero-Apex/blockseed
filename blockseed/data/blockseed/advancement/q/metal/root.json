@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_pickaxe"
+  },
+  "title": {
+   "translate": "blockseed.ch.metal"
+  },
+  "description": {
+   "translate": "blockseed.ch.metal.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/stone",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

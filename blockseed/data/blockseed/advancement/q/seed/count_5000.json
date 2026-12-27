@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_pickaxe"
+  },
+  "title": {
+   "translate": "blockseed.q.seed.count_5000"
+  },
+  "description": {
+   "translate": "blockseed.q.seed.count_5000.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/seed/count_2500"
+}

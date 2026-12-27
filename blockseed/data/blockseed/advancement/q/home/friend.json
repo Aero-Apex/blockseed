@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:tame_animal"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:bone"
+  },
+  "title": {
+   "translate": "blockseed.q.home.friend"
+  },
+  "description": {
+   "translate": "blockseed.q.home.friend.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/breed"
+}

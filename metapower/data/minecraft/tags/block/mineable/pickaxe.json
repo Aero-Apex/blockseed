@@ -1,0 +1,10 @@
+{
+ "values": [
+  "metapower:generator_1",
+  "metapower:generator_2",
+  "metapower:generator_3",
+  "metapower:generator_4",
+  "metapower:battery",
+  "metapower:creative_power"
+ ]
+}

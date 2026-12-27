@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_axe"
+  },
+  "title": {
+   "translate": "blockseed.q.trials.t2"
+  },
+  "description": {
+   "translate": "blockseed.q.trials.t2.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/trials/t1"
+}

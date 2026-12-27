@@ -1,0 +1,42 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastores"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "vastores:tin_ingot",
+       "vastores:lead_ingot",
+       "vastores:zinc_ingot",
+       "vastores:aluminum_ingot",
+       "vastores:nickel_ingot",
+       "vastores:silver_ingot"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "vastores:tin_ingot"
+  },
+  "title": {
+   "translate": "blockseed.q.metal.metals"
+  },
+  "description": {
+   "translate": "blockseed.q.metal.metals.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metal/hammer"
+}

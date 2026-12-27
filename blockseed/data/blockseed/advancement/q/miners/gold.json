@@ -1,0 +1,45 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_core"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_miner"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_cables"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "infinity_nexus_miner:gold_structure"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "infinity_nexus_miner:gold_structure"
+  },
+  "title": {
+   "translate": "blockseed.q.miners.gold"
+  },
+  "description": {
+   "translate": "blockseed.q.miners.gold.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/miners/speed"
+}

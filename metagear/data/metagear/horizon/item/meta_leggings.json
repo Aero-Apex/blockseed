@@ -1,0 +1,45 @@
+{
+ "template": "minecraft:netherite_leggings",
+ "rarity": "epic",
+ "max_stack_size": 1,
+ "components": {
+  "!minecraft:max_damage": {},
+  "!minecraft:damage": {},
+  "!minecraft:repairable": {},
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "metagear:meta",
+   "equip_sound": "minecraft:item.armor.equip_netherite"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.leggings",
+    "amount": 9,
+    "operation": "add_value",
+    "slot": "legs"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.leggings",
+    "amount": 5.0,
+    "operation": "add_value",
+    "slot": "legs"
+   },
+   {
+    "type": "minecraft:knockback_resistance",
+    "id": "minecraft:armor.leggings",
+    "amount": 0.2,
+    "operation": "add_value",
+    "slot": "legs"
+   },
+   {
+    "type": "minecraft:max_health",
+    "id": "minecraft:armor.leggings",
+    "amount": 4.0,
+    "operation": "add_value",
+    "slot": "legs"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:campfire",
+       "minecraft:soul_campfire"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:campfire"
+  },
+  "title": {
+   "translate": "blockseed.q.home.map"
+  },
+  "description": {
+   "translate": "blockseed.q.home.map.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/sleep"
+}

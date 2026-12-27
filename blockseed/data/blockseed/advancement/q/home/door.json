@@ -1,0 +1,29 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "#minecraft:doors"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:oak_door"
+  },
+  "title": {
+   "translate": "blockseed.q.home.door"
+  },
+  "description": {
+   "translate": "blockseed.q.home.door.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/home/sleep"
+}

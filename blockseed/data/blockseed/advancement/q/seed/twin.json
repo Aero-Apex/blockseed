@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:grass_block"
+  },
+  "title": {
+   "translate": "blockseed.q.seed.twin"
+  },
+  "description": {
+   "translate": "blockseed.q.seed.twin.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/seed/upgrade"
+}

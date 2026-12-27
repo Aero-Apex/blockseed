@@ -1,23 +1,22 @@
 {
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
  "display": {
   "icon": {
    "id": "minecraft:grass_block"
   },
   "title": {
-   "translate": "blockseed.goal.root"
+   "translate": "blockseed.root"
   },
   "description": {
-   "translate": "blockseed.goal.root.text"
+   "translate": "blockseed.root.text"
   },
   "frame": "task",
-  "hidden": false,
   "background": "minecraft:block/moss_block",
   "show_toast": false,
   "announce_to_chat": false
- },
- "criteria": {
-  "done": {
-   "trigger": "minecraft:impossible"
-  }
  }
 }

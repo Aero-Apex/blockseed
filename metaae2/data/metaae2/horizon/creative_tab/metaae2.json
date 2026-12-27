@@ -1,0 +1,24 @@
+{
+ "title": "itemGroup.metaae2",
+ "icon": "metaae2:creative_items",
+ "items": [
+  "metaae2:vault_1",
+  "metaae2:vault_2",
+  "metaae2:vault_3",
+  "metaae2:vault_4",
+  "metaae2:creative_items",
+  "metaae2:miner",
+  "metaae2:crafter",
+  "metaae2:grower",
+  "metaae2:collector",
+  "metaae2:port",
+  "metaae2:meta_crystal",
+  "metaae2:core_1",
+  "metaae2:core_2",
+  "metaae2:core_3",
+  "metaae2:core_4",
+  "metaae2:creative_core",
+  "metaae2:speed_card",
+  "metaae2:remote"
+ ]
+}

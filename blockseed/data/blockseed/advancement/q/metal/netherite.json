@@ -1,0 +1,31 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:netherite_ingot"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_ingot"
+  },
+  "title": {
+   "translate": "blockseed.q.metal.netherite"
+  },
+  "description": {
+   "translate": "blockseed.q.metal.netherite.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metal/diamond"
+}

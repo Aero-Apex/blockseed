@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GBG",
+  "NKN",
+  "GBG"
+ ],
+ "key": {
+  "G": "metapower:generator_4",
+  "B": "metapower:battery",
+  "N": "minecraft:nether_star",
+  "K": "metaae2:creative_core"
+ },
+ "result": {
+  "id": "metapower:creative_power",
+  "count": 1
+ }
+}

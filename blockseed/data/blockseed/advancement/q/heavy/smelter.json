@@ -1,0 +1,37 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:induction_smelter"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:induction_smelter"
+  },
+  "title": {
+   "translate": "blockseed.q.heavy.smelter"
+  },
+  "description": {
+   "translate": "blockseed.q.heavy.smelter.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/heavy/autocraft"
+}

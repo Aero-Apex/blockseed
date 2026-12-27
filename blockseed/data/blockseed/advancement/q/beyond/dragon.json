@@ -1,0 +1,36 @@
+{
+ "criteria": {
+  "ender_dragon": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "minecraft:ender_dragon"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "ender_dragon"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:dragon_head"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.dragon"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.dragon.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/beyond/end"
+}

@@ -1,0 +1,93 @@
+{
+ "criteria": {
+  "cobblestone_slab": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:cobblestone_slab",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  },
+  "smooth_stone_slab": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:smooth_stone_slab",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  },
+  "oak_slab": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:oak_slab",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  },
+  "birch_slab": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:birch_slab",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  },
+  "stone_slab": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:stone_slab",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "cobblestone_slab",
+   "smooth_stone_slab",
+   "oak_slab",
+   "birch_slab",
+   "stone_slab"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:cobblestone_slab"
+  },
+  "title": {
+   "translate": "blockseed.q.roots.room"
+  },
+  "description": {
+   "translate": "blockseed.q.roots.room.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/roots/cobble"
+}

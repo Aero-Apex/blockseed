@@ -1,0 +1,40 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastcompressed"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "vastcompressed:cobblestone_1",
+       "vastcompressed:dirt_1",
+       "vastcompressed:oak_log_1",
+       "vastcompressed:stone_1"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "vastcompressed:cobblestone_1"
+  },
+  "title": {
+   "translate": "blockseed.q.build.packed"
+  },
+  "description": {
+   "translate": "blockseed.q.build.packed.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/cutter"
+}

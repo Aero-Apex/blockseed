@@ -1,0 +1,42 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "additional_lights"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "additional_lights:al_lamp_stone",
+       "additional_lights:al_lamp_cobblestone",
+       "additional_lights:al_lamp_oak_planks",
+       "additional_lights:al_torch_oak_planks",
+       "additional_lights:al_torch_birch_planks",
+       "additional_lights:al_torch_cobblestone"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "additional_lights:al_lamp_stone"
+  },
+  "title": {
+   "translate": "blockseed.q.build.torches"
+  },
+  "description": {
+   "translate": "blockseed.q.build.torches.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/lamps"
+}

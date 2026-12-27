@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:trial_key"
+  },
+  "title": {
+   "translate": "blockseed.ch.trials"
+  },
+  "description": {
+   "translate": "blockseed.ch.trials.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/deepslate_tiles",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

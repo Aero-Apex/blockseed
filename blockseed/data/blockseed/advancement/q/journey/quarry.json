@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:stone"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.quarry"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.quarry.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/journey/grove"
+}

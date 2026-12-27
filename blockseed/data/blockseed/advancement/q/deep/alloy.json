@@ -1,0 +1,39 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastdepths"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "vastdepths:infernium_stellarite_alloy_ingot",
+       "vastdepths:voidium_infernium_alloy_ingot",
+       "vastdepths:voidium_stellarite_alloy_ingot"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "vastdepths:voidium_stellarite_alloy_ingot"
+  },
+  "title": {
+   "translate": "blockseed.q.deep.alloy"
+  },
+  "description": {
+   "translate": "blockseed.q.deep.alloy.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/deep/voidium"
+}

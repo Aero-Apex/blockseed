@@ -1,0 +1,24 @@
+{
+ "rewards": {
+  "experience": 100
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:cactus"
+  },
+  "title": {
+   "translate": "blockseed.phase.dunes"
+  },
+  "description": {
+   "translate": "blockseed.line.dunes"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/tides"
+}

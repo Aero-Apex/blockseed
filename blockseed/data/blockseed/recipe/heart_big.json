@@ -1,0 +1,72 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "refined_storage_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "transmuta"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastdepths"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "infinity_nexus_core"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgems"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastores"
+  }
+ ],
+ "type": "extendedcrafting:shaped_table",
+ "pattern": [
+  "GSVMUMVSG",
+  "SEAURUAES",
+  "VAIFBFIAV",
+  "MUFWDWFUM",
+  "URBDNDBRU",
+  "MUFWDWFUM",
+  "VAIFBFIAV",
+  "SEAURUAES",
+  "GSVMUMVSG"
+ ],
+ "key": {
+  "G": "minecraft:grass_block",
+  "S": "silentgems:white_diamond",
+  "V": "vastdepths:voidium_ingot",
+  "M": "energizedpower:energized_crystal_matrix",
+  "U": "extendedcrafting:the_ultimate_nugget",
+  "E": "ae2:cell_component_64k",
+  "A": "vastores:iridium_ingot",
+  "R": "refined_storage_horizon:pieza_almacen_16k",
+  "I": "extendedcrafting:crystaltine_ingot",
+  "F": "transmuta:dark_matter",
+  "B": "minecraft:netherite_block",
+  "W": "vastdepths:voidium_stellarite_alloy_ingot",
+  "D": "transmuta:red_matter",
+  "N": "infinity_nexus_core:infinity_component"
+ },
+ "result": {
+  "id": "blockseed:heart",
+  "count": 1
+ }
+}

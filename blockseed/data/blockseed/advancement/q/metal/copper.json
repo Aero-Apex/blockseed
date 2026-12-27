@@ -1,0 +1,37 @@
+{
+ "criteria": {
+  "copper_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:copper_ingot",
+      "count": {
+       "min": 64
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "copper_ingot"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:copper_ingot"
+  },
+  "title": {
+   "translate": "blockseed.q.metal.copper"
+  },
+  "description": {
+   "translate": "blockseed.q.metal.copper.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metal/iron"
+}

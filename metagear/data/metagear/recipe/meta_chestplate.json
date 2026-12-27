@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MKM",
+  "MNM",
+  "MEM"
+ ],
+ "key": {
+  "M": "metaae2:meta_crystal",
+  "K": "metaae2:core_4",
+  "N": "minecraft:netherite_chestplate",
+  "E": "minecraft:elytra"
+ },
+ "result": {
+  "id": "metagear:meta_chestplate",
+  "count": 1
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:chest_minecart"
+  },
+  "title": {
+   "translate": "blockseed.ch.orders"
+  },
+  "description": {
+   "translate": "blockseed.ch.orders.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/barrel_top",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

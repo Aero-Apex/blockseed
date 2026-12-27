@@ -1,0 +1,17 @@
+scoreboard players set #ver bs 3
+scoreboard players set #rush bs 0
+scoreboard players set #rain bs 0
+scoreboard players set #trial bs 0
+scoreboard players set #wave bs 0
+scoreboard players set #wait bs 0
+scoreboard players set #hall bs 0
+scoreboard players set #hall_wait bs 0
+scoreboard players set #calm bs 0
+scoreboard players set #still bs 0
+scoreboard players set #heart bs 0
+scoreboard players set #rich bs 0
+scoreboard players set #cache bs 0
+scoreboard players set #soft bs 0
+scoreboard players set #bloom bs 0
+scoreboard players set #twins bs 0
+scoreboard players set #tune bs -1

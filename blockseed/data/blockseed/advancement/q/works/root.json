@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaae2:crafter"
+  },
+  "title": {
+   "translate": "blockseed.ch.works"
+  },
+  "description": {
+   "translate": "blockseed.ch.works.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/cyan_concrete",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

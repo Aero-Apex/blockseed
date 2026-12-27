@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "R L",
+  "MKM",
+  "IMI"
+ ],
+ "key": {
+  "R": "minecraft:redstone_block",
+  "L": "minecraft:lapis_block",
+  "M": "metaae2:meta_crystal",
+  "K": "metaae2:core_1",
+  "I": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "metagear:meta_magnet",
+  "count": 1
+ }
+}

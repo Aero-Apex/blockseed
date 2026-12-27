@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SKS",
+  "KNK",
+  "SKS"
+ ],
+ "key": {
+  "S": "ae2:singularity",
+  "K": "metaae2:core_4",
+  "N": "minecraft:nether_star"
+ },
+ "result": {
+  "id": "metaae2:creative_core",
+  "count": 1
+ }
+}

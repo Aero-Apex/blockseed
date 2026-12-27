@@ -1,0 +1,48 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mcwtrpdoors"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "mcwtrpdoors:oak_barn_trapdoor",
+       "mcwtrpdoors:oak_beach_trapdoor",
+       "mcwtrpdoors:oak_barrel_trapdoor",
+       "mcwtrpdoors:oak_glass_trapdoor",
+       "mcwtrpdoors:birch_barn_trapdoor",
+       "mcwtrpdoors:birch_beach_trapdoor",
+       "mcwtrpdoors:birch_barrel_trapdoor",
+       "mcwtrpdoors:birch_glass_trapdoor",
+       "mcwtrpdoors:spruce_barn_trapdoor",
+       "mcwtrpdoors:spruce_beach_trapdoor",
+       "mcwtrpdoors:spruce_barrel_trapdoor",
+       "mcwtrpdoors:spruce_glass_trapdoor"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "mcwtrpdoors:oak_barn_trapdoor"
+  },
+  "title": {
+   "translate": "blockseed.q.build.hatch"
+  },
+  "description": {
+   "translate": "blockseed.q.build.hatch.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/door"
+}

@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "blockseed:heart"
+  },
+  "title": {
+   "translate": "blockseed.ch.seed"
+  },
+  "description": {
+   "translate": "blockseed.ch.seed.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/mossy_stone_bricks",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

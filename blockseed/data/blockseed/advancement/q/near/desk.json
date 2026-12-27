@@ -1,0 +1,39 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:lectern",
+       "minecraft:composter",
+       "minecraft:fletching_table",
+       "minecraft:smithing_table",
+       "minecraft:cartography_table",
+       "minecraft:barrel",
+       "minecraft:loom",
+       "minecraft:stonecutter",
+       "minecraft:grindstone"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:lectern"
+  },
+  "title": {
+   "translate": "blockseed.q.near.desk"
+  },
+  "description": {
+   "translate": "blockseed.q.near.desk.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/near/root"
+}

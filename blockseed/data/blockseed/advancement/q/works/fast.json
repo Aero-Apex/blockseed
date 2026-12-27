@@ -1,0 +1,47 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  }
+ ],
+ "criteria": {
+  "metaae2:speed_card": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:speed_card",
+      "count": {
+       "min": 16
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "metaae2:speed_card"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "metaae2:speed_card"
+  },
+  "title": {
+   "translate": "blockseed.q.works.fast"
+  },
+  "description": {
+   "translate": "blockseed.q.works.fast.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/works/collector"
+}

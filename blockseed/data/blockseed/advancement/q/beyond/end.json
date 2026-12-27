@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:changed_dimension",
+   "conditions": {
+    "to": "minecraft:the_end"
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:end_portal_frame"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.end"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.end.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/beyond/blaze"
+}

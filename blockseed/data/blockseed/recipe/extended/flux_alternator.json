@@ -1,0 +1,23 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " g ",
+  " r ",
+  "rrr"
+ ],
+ "key": {
+  "g": "minecraft:gold_ingot",
+  "r": "extendedcrafting:redstone_ingot"
+ },
+ "result": {
+  "id": "extendedcrafting:flux_alternator",
+  "count": 2
+ }
+}

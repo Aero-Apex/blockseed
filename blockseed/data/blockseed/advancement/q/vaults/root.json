@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaae2:creative_items"
+  },
+  "title": {
+   "translate": "blockseed.ch.vaults"
+  },
+  "description": {
+   "translate": "blockseed.ch.vaults.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/purple_glazed_terracotta",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

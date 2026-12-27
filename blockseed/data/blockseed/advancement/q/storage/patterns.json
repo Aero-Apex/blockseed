@@ -1,0 +1,37 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "refined_storage_horizon"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "refined_storage_horizon:panel_patrones"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "refined_storage_horizon:panel_patrones"
+  },
+  "title": {
+   "translate": "blockseed.q.storage.patterns"
+  },
+  "description": {
+   "translate": "blockseed.q.storage.patterns.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/storage/craft"
+}

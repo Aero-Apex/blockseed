@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "PKP",
+  "IEI"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "metaae2:meta_crystal",
+  "P": "minecraft:diamond_pickaxe",
+  "K": "metaae2:core_1",
+  "E": "ae2:annihilation_core"
+ },
+ "result": {
+  "id": "metaae2:miner",
+  "count": 1
+ }
+}

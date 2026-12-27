@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:item_silo_tiny",
+       "energizedpower:item_silo_small",
+       "energizedpower:item_silo_medium",
+       "energizedpower:item_silo_large",
+       "energizedpower:item_silo_giant"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:item_silo_tiny"
+  },
+  "title": {
+   "translate": "blockseed.q.heavy.silo"
+  },
+  "description": {
+   "translate": "blockseed.q.heavy.silo.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/heavy/belt"
+}

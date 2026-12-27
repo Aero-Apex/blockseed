@@ -1,0 +1,39 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:fluid_tank_small",
+       "energizedpower:fluid_tank_medium",
+       "energizedpower:fluid_tank_large"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:fluid_tank_small"
+  },
+  "title": {
+   "translate": "blockseed.q.heavy.tank"
+  },
+  "description": {
+   "translate": "blockseed.q.heavy.tank.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/heavy/pump"
+}

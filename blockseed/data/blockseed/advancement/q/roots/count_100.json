@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:stone_pickaxe"
+  },
+  "title": {
+   "translate": "blockseed.q.roots.count_100"
+  },
+  "description": {
+   "translate": "blockseed.q.roots.count_100.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/roots/gift"
+}

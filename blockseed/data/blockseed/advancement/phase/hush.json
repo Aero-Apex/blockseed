@@ -1,0 +1,24 @@
+{
+ "rewards": {
+  "experience": 220
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:sculk_shrieker"
+  },
+  "title": {
+   "translate": "blockseed.phase.hush"
+  },
+  "description": {
+   "translate": "blockseed.line.hush"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/starfall"
+}

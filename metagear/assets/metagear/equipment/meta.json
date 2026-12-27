@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "metagear:meta"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "metagear:meta"
+   }
+  ]
+ }
+}

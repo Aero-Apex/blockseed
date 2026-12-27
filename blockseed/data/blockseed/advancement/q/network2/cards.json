@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "ae2:speed_card",
+       "ae2:capacity_card",
+       "ae2:fuzzy_card",
+       "ae2:redstone_card",
+       "ae2:crafting_card"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "ae2:speed_card"
+  },
+  "title": {
+   "translate": "blockseed.q.network2.cards"
+  },
+  "description": {
+   "translate": "blockseed.q.network2.cards.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/network2/bus"
+}

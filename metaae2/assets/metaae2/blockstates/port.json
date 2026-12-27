@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaae2:block/port"
+  },
+  "facing=east": {
+   "model": "metaae2:block/port",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaae2:block/port",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaae2:block/port",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "metaae2:block/port",
+   "x": 270
+  },
+  "facing=down": {
+   "model": "metaae2:block/port",
+   "x": 90
+  }
+ }
+}

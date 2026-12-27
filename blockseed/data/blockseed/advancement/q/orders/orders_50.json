@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:chest_minecart"
+  },
+  "title": {
+   "translate": "blockseed.q.orders.orders_50"
+  },
+  "description": {
+   "translate": "blockseed.q.orders.orders_50.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/orders/orders_25"
+}

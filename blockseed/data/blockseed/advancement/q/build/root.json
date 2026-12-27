@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:bricks"
+  },
+  "title": {
+   "translate": "blockseed.ch.build"
+  },
+  "description": {
+   "translate": "blockseed.ch.build.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/bricks",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

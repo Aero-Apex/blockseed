@@ -1,0 +1,39 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastores"
+  }
+ ],
+ "type": "extendedcrafting:shaped_table",
+ "pattern": [
+  "ICGTLZANS",
+  "ICGTLZANS",
+  "ICGTLZANS",
+  "ICGTLZANS",
+  "ICGTLZANS",
+  "ICGTLZANS",
+  "ICGTLZANS",
+  "ICGTLZANS",
+  "ICGTLZANS"
+ ],
+ "key": {
+  "I": "#c:ingots/iron",
+  "C": "#c:ingots/copper",
+  "G": "#c:ingots/gold",
+  "T": "#c:ingots/tin",
+  "L": "#c:ingots/lead",
+  "Z": "#c:ingots/zinc",
+  "A": "#c:ingots/aluminum",
+  "N": "#c:ingots/nickel",
+  "S": "#c:ingots/silver"
+ },
+ "result": {
+  "id": "extendedcrafting:the_ultimate_ingot",
+  "count": 1
+ }
+}

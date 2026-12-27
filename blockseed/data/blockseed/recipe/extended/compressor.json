@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BcB",
+  "pFp",
+  "BLB"
+ ],
+ "key": {
+  "B": "extendedcrafting:black_iron_block",
+  "c": "extendedcrafting:elite_catalyst",
+  "p": "extendedcrafting:elite_component",
+  "F": "extendedcrafting:frame",
+  "L": "extendedcrafting:black_iron_slate"
+ },
+ "result": {
+  "id": "extendedcrafting:compressor",
+  "count": 1
+ }
+}

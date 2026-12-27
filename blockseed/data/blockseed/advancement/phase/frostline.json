@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:blue_ice"
-  },
-  "title": {
-   "translate": "blockseed.goal.frostline"
-  },
-  "description": {
-   "translate": "blockseed.goal.frostline.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 120
  },
- "parent": "blockseed:phase/tides",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 100
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:blue_ice"
+  },
+  "title": {
+   "translate": "blockseed.phase.frostline"
+  },
+  "description": {
+   "translate": "blockseed.line.frostline"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/dunes"
 }

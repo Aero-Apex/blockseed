@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "metapower:block/creative_power_side",
+  "side": "metapower:block/creative_power_front"
+ }
+}

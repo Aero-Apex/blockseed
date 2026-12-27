@@ -1,0 +1,42 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "energizedpower"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "energizedpower:solar_panel_1",
+       "energizedpower:solar_panel_2",
+       "energizedpower:solar_panel_3",
+       "energizedpower:solar_panel_4",
+       "energizedpower:solar_panel_5",
+       "energizedpower:solar_panel_6"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "energizedpower:solar_panel_1"
+  },
+  "title": {
+   "translate": "blockseed.q.power.sun"
+  },
+  "description": {
+   "translate": "blockseed.q.power.sun.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/power/coal"
+}

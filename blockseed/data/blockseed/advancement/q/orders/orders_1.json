@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:paper"
+  },
+  "title": {
+   "translate": "blockseed.q.orders.orders_1"
+  },
+  "description": {
+   "translate": "blockseed.q.orders.orders_1.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/orders/root"
+}

@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:amethyst_cluster"
+  },
+  "title": {
+   "translate": "blockseed.q.journey.geode"
+  },
+  "description": {
+   "translate": "blockseed.q.journey.geode.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/journey/lush"
+}

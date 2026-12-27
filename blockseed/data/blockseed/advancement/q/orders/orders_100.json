@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:ender_chest"
+  },
+  "title": {
+   "translate": "blockseed.q.orders.orders_100"
+  },
+  "description": {
+   "translate": "blockseed.q.orders.orders_100.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/orders/orders_50"
+}

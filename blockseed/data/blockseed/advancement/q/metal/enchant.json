@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:enchanted_item"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:enchanting_table"
+  },
+  "title": {
+   "translate": "blockseed.q.metal.enchant"
+  },
+  "description": {
+   "translate": "blockseed.q.metal.enchant.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metal/diamond"
+}

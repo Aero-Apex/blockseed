@@ -1,0 +1,36 @@
+{
+ "criteria": {
+  "breeze": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "minecraft:breeze"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "breeze"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:breeze_rod"
+  },
+  "title": {
+   "translate": "blockseed.q.blades.breeze"
+  },
+  "description": {
+   "translate": "blockseed.q.blades.breeze.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/blades/ender"
+}

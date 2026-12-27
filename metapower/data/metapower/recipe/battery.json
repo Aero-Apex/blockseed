@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "EKE",
+  "ICI"
+ ],
+ "key": {
+  "I": "minecraft:copper_block",
+  "C": "metaae2:meta_crystal",
+  "E": "ae2:dense_energy_cell",
+  "K": "metaae2:core_2"
+ },
+ "result": {
+  "id": "metapower:battery",
+  "count": 1
+ }
+}

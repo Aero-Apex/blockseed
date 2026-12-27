@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GCG",
+  "CKC",
+  "GCG"
+ ],
+ "key": {
+  "G": "metapower:generator_1",
+  "C": "metaae2:meta_crystal",
+  "K": "metaae2:core_2"
+ },
+ "result": {
+  "id": "metapower:generator_2",
+  "count": 1
+ }
+}

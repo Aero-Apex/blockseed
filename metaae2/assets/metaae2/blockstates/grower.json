@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaae2:block/grower"
+  },
+  "facing=east": {
+   "model": "metaae2:block/grower",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaae2:block/grower",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaae2:block/grower",
+   "y": 270
+  }
+ }
+}

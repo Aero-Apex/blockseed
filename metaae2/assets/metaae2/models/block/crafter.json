@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/orientable",
+ "textures": {
+  "front": "metaae2:block/crafter_front",
+  "side": "metaae2:block/crafter_side",
+  "top": "metaae2:block/crafter_side"
+ }
+}

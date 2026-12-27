@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CLC",
+  "KGK",
+  "CKC"
+ ],
+ "key": {
+  "C": "metaae2:meta_crystal",
+  "L": "ae2:engineering_processor",
+  "K": "metaae2:core_3",
+  "G": "ae2:cell_component_64k"
+ },
+ "result": {
+  "id": "metaae2:core_4",
+  "count": 1
+ }
+}

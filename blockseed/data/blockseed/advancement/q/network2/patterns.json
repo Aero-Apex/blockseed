@@ -1,0 +1,45 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  }
+ ],
+ "criteria": {
+  "pattern_encoding_terminal": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:pattern_encoding_terminal"
+     }
+    ]
+   }
+  },
+  "crafting_pattern": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ae2:crafting_pattern"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "ae2:pattern_encoding_terminal"
+  },
+  "title": {
+   "translate": "blockseed.q.network2.patterns"
+  },
+  "description": {
+   "translate": "blockseed.q.network2.patterns.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/network2/cpu"
+}

@@ -1,0 +1,42 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mcwpaths"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "mcwpaths:stone_flagstone",
+       "mcwpaths:cobblestone_square_paving",
+       "mcwpaths:andesite_flagstone",
+       "mcwpaths:blackstone_basket_weave_paving",
+       "mcwpaths:andesite_basket_weave_paving",
+       "mcwpaths:andesite_clover_paving"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "mcwpaths:stone_flagstone"
+  },
+  "title": {
+   "translate": "blockseed.q.build.path"
+  },
+  "description": {
+   "translate": "blockseed.q.build.path.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/fence"
+}

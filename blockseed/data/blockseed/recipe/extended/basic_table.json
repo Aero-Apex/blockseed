@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "mLm",
+  "aCa",
+  "mLm"
+ ],
+ "key": {
+  "m": "extendedcrafting:basic_component",
+  "L": "extendedcrafting:black_iron_slate",
+  "a": "extendedcrafting:basic_catalyst",
+  "C": "minecraft:crafting_table"
+ },
+ "result": {
+  "id": "extendedcrafting:basic_table",
+  "count": 1
+ }
+}

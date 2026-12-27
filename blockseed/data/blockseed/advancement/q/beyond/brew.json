@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:brewed_potion"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:brewing_stand"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.brew"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.brew.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/beyond/blaze"
+}

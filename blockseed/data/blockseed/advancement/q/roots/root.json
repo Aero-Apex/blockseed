@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:oak_sapling"
+  },
+  "title": {
+   "translate": "blockseed.ch.roots"
+  },
+  "description": {
+   "translate": "blockseed.ch.roots.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/moss_block",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

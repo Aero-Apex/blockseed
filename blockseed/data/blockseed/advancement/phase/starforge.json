@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:netherite_scrap"
-  },
-  "title": {
-   "translate": "blockseed.goal.starforge"
-  },
-  "description": {
-   "translate": "blockseed.goal.starforge.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 280
  },
- "parent": "blockseed:phase/hollow",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 180
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_scrap"
+  },
+  "title": {
+   "translate": "blockseed.phase.starforge"
+  },
+  "description": {
+   "translate": "blockseed.line.starforge"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/chamber"
 }

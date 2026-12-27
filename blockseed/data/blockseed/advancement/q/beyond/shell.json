@@ -1,0 +1,29 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "#minecraft:shulker_boxes"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:shulker_box"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.shell"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.shell.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/beyond/end"
+}

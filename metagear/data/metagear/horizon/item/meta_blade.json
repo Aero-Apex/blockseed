@@ -1,0 +1,33 @@
+{
+ "template": "minecraft:netherite_sword",
+ "rarity": "epic",
+ "max_stack_size": 1,
+ "components": {
+  "!minecraft:max_damage": {},
+  "!minecraft:damage": {},
+  "!minecraft:repairable": {},
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:attack_damage",
+    "id": "minecraft:base_attack_damage",
+    "amount": 23.0,
+    "operation": "add_value",
+    "slot": "mainhand"
+   },
+   {
+    "type": "minecraft:attack_speed",
+    "id": "minecraft:base_attack_speed",
+    "amount": -1.8,
+    "operation": "add_value",
+    "slot": "mainhand"
+   },
+   {
+    "type": "minecraft:entity_interaction_range",
+    "id": "minecraft:metagear_reach",
+    "amount": 2.0,
+    "operation": "add_value",
+    "slot": "mainhand"
+   }
+  ]
+ }
+}

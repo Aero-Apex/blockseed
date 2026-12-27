@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:moss_block"
+  },
+  "title": {
+   "translate": "blockseed.q.seed.wild"
+  },
+  "description": {
+   "translate": "blockseed.q.seed.wild.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/seed/count_1000"
+}

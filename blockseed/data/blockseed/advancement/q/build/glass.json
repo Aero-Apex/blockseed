@@ -1,0 +1,37 @@
+{
+ "criteria": {
+  "glass": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:glass",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "glass"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:glass"
+  },
+  "title": {
+   "translate": "blockseed.q.build.glass"
+  },
+  "description": {
+   "translate": "blockseed.q.build.glass.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/wide"
+}

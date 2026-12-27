@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:echo_shard"
+  },
+  "title": {
+   "translate": "blockseed.q.trials.t5"
+  },
+  "description": {
+   "translate": "blockseed.q.trials.t5.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/trials/t4"
+}

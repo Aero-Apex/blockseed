@@ -1,0 +1,23 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " y ",
+  " e ",
+  "eee"
+ ],
+ "key": {
+  "y": "minecraft:ender_eye",
+  "e": "extendedcrafting:ender_ingot"
+ },
+ "result": {
+  "id": "extendedcrafting:ender_alternator",
+  "count": 2
+ }
+}

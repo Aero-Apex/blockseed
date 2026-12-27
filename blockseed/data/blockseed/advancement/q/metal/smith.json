@@ -1,0 +1,39 @@
+{
+ "criteria": {
+  "smithing_table": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:smithing_table"
+     }
+    ]
+   }
+  },
+  "blast_furnace": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:blast_furnace"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:smithing_table"
+  },
+  "title": {
+   "translate": "blockseed.q.metal.smith"
+  },
+  "description": {
+   "translate": "blockseed.q.metal.smith.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metal/pick"
+}

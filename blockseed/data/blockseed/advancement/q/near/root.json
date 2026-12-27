@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:emerald"
+  },
+  "title": {
+   "translate": "blockseed.ch.near"
+  },
+  "description": {
+   "translate": "blockseed.ch.near.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/cherry_planks",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

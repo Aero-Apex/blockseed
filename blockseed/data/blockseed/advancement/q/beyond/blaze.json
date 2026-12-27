@@ -1,0 +1,36 @@
+{
+ "criteria": {
+  "blaze": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "minecraft:blaze"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "blaze"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:blaze_rod"
+  },
+  "title": {
+   "translate": "blockseed.q.beyond.blaze"
+  },
+  "description": {
+   "translate": "blockseed.q.beyond.blaze.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/beyond/nether"
+}

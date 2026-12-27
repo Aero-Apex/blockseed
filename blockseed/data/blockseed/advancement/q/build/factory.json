@@ -1,0 +1,43 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "factory_blocks"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "factory_blocks:factory",
+       "factory_blocks:circuit",
+       "factory_blocks:gears",
+       "factory_blocks:grate",
+       "factory_blocks:metalbox",
+       "factory_blocks:hazard",
+       "factory_blocks:scaffold"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "factory_blocks:factory"
+  },
+  "title": {
+   "translate": "blockseed.q.build.factory"
+  },
+  "description": {
+   "translate": "blockseed.q.build.factory.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/tiles"
+}

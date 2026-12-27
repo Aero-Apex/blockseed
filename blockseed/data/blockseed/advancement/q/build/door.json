@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mcwdoors"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "mcwdoors:oak_barn_door",
+       "mcwdoors:oak_classic_door",
+       "mcwdoors:oak_modern_door",
+       "mcwdoors:oak_japanese_door",
+       "mcwdoors:oak_western_door",
+       "mcwdoors:birch_barn_door",
+       "mcwdoors:birch_classic_door",
+       "mcwdoors:birch_modern_door",
+       "mcwdoors:birch_japanese_door",
+       "mcwdoors:birch_western_door",
+       "mcwdoors:spruce_barn_door",
+       "mcwdoors:spruce_classic_door",
+       "mcwdoors:spruce_modern_door",
+       "mcwdoors:spruce_japanese_door",
+       "mcwdoors:spruce_western_door"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "mcwdoors:oak_barn_door"
+  },
+  "title": {
+   "translate": "blockseed.q.build.door"
+  },
+  "description": {
+   "translate": "blockseed.q.build.door.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/glass"
+}

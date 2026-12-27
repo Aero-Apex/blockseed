@@ -1,0 +1,59 @@
+{
+ "criteria": {
+  "diamond_helmet": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:diamond_helmet"
+     }
+    ]
+   }
+  },
+  "diamond_chestplate": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:diamond_chestplate"
+     }
+    ]
+   }
+  },
+  "diamond_leggings": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:diamond_leggings"
+     }
+    ]
+   }
+  },
+  "diamond_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:diamond_boots"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:diamond_chestplate"
+  },
+  "title": {
+   "translate": "blockseed.q.blades.armor"
+  },
+  "description": {
+   "translate": "blockseed.q.blades.armor.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/blades/shield"
+}

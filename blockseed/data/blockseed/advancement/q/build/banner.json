@@ -1,0 +1,39 @@
+{
+ "criteria": {
+  "loom": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:loom"
+     }
+    ]
+   }
+  },
+  "white_banner": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:white_banner"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:white_banner"
+  },
+  "title": {
+   "translate": "blockseed.q.build.banner"
+  },
+  "description": {
+   "translate": "blockseed.q.build.banner.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/build/paint"
+}

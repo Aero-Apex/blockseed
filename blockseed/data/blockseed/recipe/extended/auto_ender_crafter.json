@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extendedcrafting"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "eHe",
+  "RNR",
+  "eLe"
+ ],
+ "key": {
+  "e": "extendedcrafting:ender_ingot",
+  "H": "minecraft:hopper",
+  "R": "minecraft:redstone_block",
+  "N": "extendedcrafting:ender_crafter",
+  "L": "extendedcrafting:black_iron_slate"
+ },
+ "result": {
+  "id": "extendedcrafting:auto_ender_crafter",
+  "count": 1
+ }
+}

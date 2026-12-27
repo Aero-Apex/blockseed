@@ -1,24 +1,24 @@
 {
- "display": {
-  "icon": {
-   "id": "minecraft:cherry_sapling"
-  },
-  "title": {
-   "translate": "blockseed.goal.grove"
-  },
-  "description": {
-   "translate": "blockseed.goal.grove.text"
-  },
-  "frame": "goal",
-  "hidden": false
+ "rewards": {
+  "experience": 20
  },
- "parent": "blockseed:phase/meadow",
  "criteria": {
   "done": {
    "trigger": "minecraft:impossible"
   }
  },
- "rewards": {
-  "experience": 20
- }
+ "display": {
+  "icon": {
+   "id": "minecraft:cherry_sapling"
+  },
+  "title": {
+   "translate": "blockseed.phase.grove"
+  },
+  "description": {
+   "translate": "blockseed.line.grove"
+  },
+  "frame": "goal",
+  "show_toast": false
+ },
+ "parent": "blockseed:phase/meadow"
 }

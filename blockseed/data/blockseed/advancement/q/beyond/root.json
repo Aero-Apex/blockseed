@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:ender_eye"
+  },
+  "title": {
+   "translate": "blockseed.ch.beyond"
+  },
+  "description": {
+   "translate": "blockseed.ch.beyond.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/netherrack",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}
