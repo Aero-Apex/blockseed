@@ -1,0 +1,24 @@
+{
+ "values": [
+  "metaseeds:coal_seeds",
+  "metaseeds:copper_seeds",
+  "metaseeds:iron_seeds",
+  "metaseeds:clay_seeds",
+  "metaseeds:slime_seeds",
+  "metaseeds:gold_seeds",
+  "metaseeds:redstone_seeds",
+  "metaseeds:lapis_seeds",
+  "metaseeds:quartz_seeds",
+  "metaseeds:glowstone_seeds",
+  "metaseeds:tin_seeds",
+  "metaseeds:diamond_seeds",
+  "metaseeds:emerald_seeds",
+  "metaseeds:amethyst_seeds",
+  "metaseeds:ender_seeds",
+  "metaseeds:blaze_seeds",
+  "metaseeds:certus_seeds",
+  "metaseeds:silver_seeds",
+  "metaseeds:netherite_seeds",
+  "metaseeds:iridium_seeds"
+ ]
+}

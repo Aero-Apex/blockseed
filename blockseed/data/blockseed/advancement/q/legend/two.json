@@ -1,0 +1,63 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metagear"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metapower"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaseeds"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaapotheosis"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "metaapotheosis:creative_gem",
+       "metaseeds:creative_seed",
+       "metamobs:creative_cage"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaseeds:creative_seed"
+  },
+  "title": {
+   "translate": "blockseed.q.legend.two"
+  },
+  "description": {
+   "translate": "blockseed.q.legend.two.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/legend/hammer"
+}

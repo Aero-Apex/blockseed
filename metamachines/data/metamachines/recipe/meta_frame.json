@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "C C",
+  "ICI"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "metaae2:meta_crystal"
+ },
+ "result": {
+  "id": "metamachines:meta_frame",
+  "count": 4
+ }
+}

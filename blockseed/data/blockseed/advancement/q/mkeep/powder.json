@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  }
+ ],
+ "criteria": {
+  "gunpowder": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:gunpowder",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "gunpowder"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:gunpowder"
+  },
+  "title": {
+   "translate": "blockseed.q.mkeep.powder"
+  },
+  "description": {
+   "translate": "blockseed.q.mkeep.powder.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mkeep/cage"
+}

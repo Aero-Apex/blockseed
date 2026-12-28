@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GDG",
+  "BKB",
+  "OOO"
+ ],
+ "key": {
+  "G": "minecraft:gold_block",
+  "D": "apotheosis:gem_dust",
+  "B": "minecraft:netherite_ingot",
+  "K": "metaae2:core_3",
+  "O": "minecraft:crying_obsidian"
+ },
+ "result": {
+  "id": "metaapotheosis:boss_altar",
+  "count": 1
+ }
+}

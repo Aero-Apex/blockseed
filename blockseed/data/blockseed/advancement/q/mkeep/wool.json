@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  }
+ ],
+ "criteria": {
+  "white_wool": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:white_wool",
+      "count": {
+       "min": 64
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "white_wool"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:white_wool"
+  },
+  "title": {
+   "translate": "blockseed.q.mkeep.wool"
+  },
+  "description": {
+   "translate": "blockseed.q.mkeep.wool.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mkeep/full"
+}

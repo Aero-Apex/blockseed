@@ -279,6 +279,29 @@ pub const PLANTS: &[(&str, &[(&str, i64)])] = &[
     ("minecraft:budding_amethyst", &[("minecraft:amethyst_shard", 4)]),
     ("ae2:flawless_budding_quartz", &[("ae2:certus_quartz_crystal", 4)]),
 ];
+/// The crops of MetaSeeds: the seed, its petal, and how many turns one petal takes.
+pub const PETALS: [(&str, &str, i64); 20] = [
+    ("metaseeds:coal_seeds", "metaseeds:coal_petal", 4),
+    ("metaseeds:copper_seeds", "metaseeds:copper_petal", 4),
+    ("metaseeds:iron_seeds", "metaseeds:iron_petal", 4),
+    ("metaseeds:clay_seeds", "metaseeds:clay_petal", 4),
+    ("metaseeds:slime_seeds", "metaseeds:slime_petal", 4),
+    ("metaseeds:gold_seeds", "metaseeds:gold_petal", 8),
+    ("metaseeds:redstone_seeds", "metaseeds:redstone_petal", 8),
+    ("metaseeds:lapis_seeds", "metaseeds:lapis_petal", 8),
+    ("metaseeds:quartz_seeds", "metaseeds:quartz_petal", 8),
+    ("metaseeds:glowstone_seeds", "metaseeds:glowstone_petal", 8),
+    ("metaseeds:tin_seeds", "metaseeds:tin_petal", 8),
+    ("metaseeds:diamond_seeds", "metaseeds:diamond_petal", 20),
+    ("metaseeds:emerald_seeds", "metaseeds:emerald_petal", 20),
+    ("metaseeds:amethyst_seeds", "metaseeds:amethyst_petal", 20),
+    ("metaseeds:ender_seeds", "metaseeds:ender_petal", 20),
+    ("metaseeds:blaze_seeds", "metaseeds:blaze_petal", 20),
+    ("metaseeds:certus_seeds", "metaseeds:certus_petal", 20),
+    ("metaseeds:silver_seeds", "metaseeds:silver_petal", 20),
+    ("metaseeds:netherite_seeds", "metaseeds:netherite_petal", 60),
+    ("metaseeds:iridium_seeds", "metaseeds:iridium_petal", 60),
+];
 fn grow(host: &mut dyn ServerHost, set: &Setup, held: &mut Stock, tier: usize) -> (u8, String) {
     let (mut any, mut full) = (false, String::new());
     for (seed, gives) in PLANTS {
@@ -292,6 +315,16 @@ fn grow(host: &mut dyn ServerHost, set: &Setup, held: &mut Stock, tier: usize) -
             let n = (n * i64::from(set.cards + 1)).min(room);
             if held.put(|| (*id).to_owned(), &ItemResource::of(&ItemStack::of(key)), n, tier) > 0 { any = true } else { full = (*id).to_owned() }
         }
+    }
+    let turn = now() / pause(Work::Grower, set.cards);
+    for (seed, petal, turns) in PETALS {
+        if held.count(seed, tier) < 1 || (!set.rules.is_empty() && !set.rules.iter().any(|(id, _)| id == seed)) { continue; }
+        let most = set.rules.iter().find(|(s, _)| s == seed).map_or(i64::MAX, |(_, n)| *n);
+        if held.count(petal, tier) >= most { continue; }
+        // It grows in between, too.
+        if turn % turns != 0 { any = true; continue; }
+        let Some(key) = key(host, petal) else { continue };
+        if held.put(|| petal.to_owned(), &ItemResource::of(&ItemStack::of(key)), 1, tier) > 0 { any = true } else { full = petal.to_owned() }
     }
     if any { (said::WORKING, String::new()) } else if full.is_empty() { (said::WAITING, String::new()) } else { (said::FULL, full) }
 }
@@ -358,4 +391,22 @@ fn port(host: &mut dyn ServerHost, level: LevelRef, pos: [i32; 3], set: &Setup, 
         }
     }
     (if moved > 0 { said::WORKING } else { said::DONE }, String::new())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn every_plant_is_known_once() {
+        let mut seeds: Vec<&str> = PLANTS.iter().map(|p| p.0).chain(PETALS.iter().map(|p| p.0)).collect();
+        let n = seeds.len();
+        seeds.sort();
+        seeds.dedup();
+        assert_eq!(seeds.len(), n);
+        for (seed, petal, turns) in PETALS { assert_eq!(seed.replace("_seeds", "_petal"), petal); assert!(turns > 0); }
+    }
+    #[test]
+    fn cards_only_make_it_faster() {
+        for work in [Work::Miner, Work::Crafter, Work::Port, Work::Grower, Work::Collector] { for c in 0..CARDS { assert!(pause(work, c + 1) <= pause(work, c)); } }
+    }
 }

@@ -1,5 +1,5 @@
-advancement grant @s only blockseed:got/deep/armor
+advancement grant @s only blockseed:got/metab/netherite
 scoreboard players add @s bs_seeds 30
-experience add @s 300 points
-give @s minecraft:enchanted_golden_apple 2
+experience add @s 200 points
+give @s minecraft:netherite_scrap 4
 playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.5 1.6

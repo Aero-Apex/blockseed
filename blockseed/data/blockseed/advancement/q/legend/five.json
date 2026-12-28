@@ -1,0 +1,99 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metagear"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metapower"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaseeds"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaapotheosis"
+  }
+ ],
+ "criteria": {
+  "creative_items": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:creative_items"
+     }
+    ]
+   }
+  },
+  "creative_power": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metapower:creative_power"
+     }
+    ]
+   }
+  },
+  "creative_gem": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaapotheosis:creative_gem"
+     }
+    ]
+   }
+  },
+  "creative_seed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaseeds:creative_seed"
+     }
+    ]
+   }
+  },
+  "creative_cage": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamobs:creative_cage"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaae2:creative_items"
+  },
+  "title": {
+   "translate": "blockseed.q.legend.five"
+  },
+  "description": {
+   "translate": "blockseed.q.legend.five.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/legend/two"
+}

@@ -62,13 +62,14 @@ rows = []
 for n, p in enumerate(PHASES):
     rows.append({"id": p["id"], "color": p["color"], "need": p["need"], "name": f"blockseed.phase.{p['id']}", "line": f"blockseed.line.{p['id']}", "pool": spread(p["pool"]), "visitors": [mc(v) for v in p["visitors"]], "extra": [], "rich": rich(p)})
     tr(f"phase.{p['id']}", p["name"]); tr(f"line.{p['id']}", p["line"])
-load = ["scoreboard objectives add bs dummy", "scoreboard objectives add bs_seeds dummy", "scoreboard objectives add bsq trigger", "bossbar add blockseed:phase \"\"", "bossbar set blockseed:phase style notched_10", "bossbar add blockseed:trial \"\"", "data modify storage blockseed:q has set value {}"]
+load = ["scoreboard objectives add bs dummy", "scoreboard objectives add bs_seeds dummy", "scoreboard objectives add bsq trigger", "bossbar add blockseed:phase \"\"", "bossbar set blockseed:phase style notched_10", "bossbar add blockseed:trial \"\"", "bossbar add blockseed:isle \"\"", "bossbar set blockseed:isle style notched_6", "bossbar set blockseed:isle players", "data modify storage blockseed:q has set value {}"]
 load += [f"data modify storage blockseed:s phases set value []"] + [f"data modify storage blockseed:s phases append value {snbt(r)}" for r in rows]
 index = {p["id"]: n for n, p in enumerate(PHASES)}
 for m, v in MODS.items():
     load += [f"execute store result score #mod bs run function blockseed:probe {{block:\"{v['probe']}\"}}", f"execute if score #mod bs matches 2 run function blockseed:with/{m}"]
     lines = [f"data modify storage blockseed:s phases[{index[p]}].pool append value \"{b}\"" for p, pool in v["pool"].items() for b in spread(pool)]
     lines += [f"data modify storage blockseed:s phases[{index[p]}].rich append value \"{b}\"" for p, pool in v["pool"].items() for b in pool if GOOD.search(b)]
+    lines += [f"data modify storage blockseed:s phases[{index[p]}].visitors append value \"{b}\"" for p, who in v.get("visit", {}).items() for b in who]
     for p, items in v["gift"].items(): lines += [f"data modify storage blockseed:s phases[{index[p]}].extra append value {{item:\"{v.get('ns', m)}:{i}\"}}" for i in items]
     lines += [f"data modify storage blockseed:q has.{m} set value 1b"]
     fn(f"with/{m}", "\n".join(lines))
@@ -114,7 +115,7 @@ fn("run", "\n".join(["execute as @a[tag=!blockseed.here] run function blockseed:
      "scoreboard players add #tick bs 1", "execute if score #rain bs matches 1.. run function blockseed:event/rain", "execute if score #tick bs matches 20.. run function blockseed:second"]))
 fn("second", "\n".join(["scoreboard players set #tick bs 0", "execute in minecraft:overworld run bossbar set blockseed:phase players @a[x=0,y=64,z=0,distance=..48]"]
   + [f"execute {w}in minecraft:overworld if loaded {x} 64 {z} run setblock {x} 63 {z} minecraft:barrier keep" for w, x, z in SPOTS]
-  + ["execute if score #trial bs matches 1.. run function blockseed:trial/second"]))
+  + ["execute if score #crown bs matches 1 in minecraft:overworld run function blockseed:book/glow", "execute if score #trial bs matches 1.. run function blockseed:trial/second"]))
 
 # --- players
 hello = tr("hello", "One block. Mine it, and it grows back as something new.", color="green")
@@ -309,7 +310,7 @@ fn("phase/tell", """
   execute if score #phase bs matches LAST.. run advancement grant @a only blockseed:q/seed/wild
   playsound minecraft:ui.toast.challenge_complete master @a ~ ~ ~ 0.6 1.3""".replace("LAST", str(last)))
 
-exec((ROOT / "tools/book.py").read_text()); exec((ROOT / "tools/map.py").read_text())
+exec((ROOT / "tools/book.py").read_text()); RGB_ = eval(re.search(r"RGB = (dict\(.*?\))", (ROOT / "tools/map.py").read_text()).group(1)); rs_ = lambda v: json.dumps(v, ensure_ascii=False); exec((ROOT / "tools/skies.py").read_text()); exec((ROOT / "tools/map.py").read_text())
 (MOD / "assets/blockseed").mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / "LICENSE", MOD / "assets/blockseed/license.txt")
 j(MOD / "assets/blockseed/lang/en_us.json", dict(sorted(LANG.items())))
 n = sum(1 for p in D.rglob("*") if p.is_file()); print(n, "data files,", len(PHASES), "phases,", sum(p["need"] for p in PHASES[:-1]), "blocks to the last one,", sum(len(c["quests"]) for c in CHAPTERS), "quests,", len({b for p in PHASES for b in p["pool"]}), "plain blocks +", len({b for m in MODS.values() for q in m["pool"].values() for b in q}), "from mods")

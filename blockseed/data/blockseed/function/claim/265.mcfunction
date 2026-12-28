@@ -1,5 +1,4 @@
-advancement grant @s only blockseed:got/beyond/wither
-scoreboard players add @s bs_seeds 20
-experience add @s 200 points
-give @s minecraft:beacon 1
+advancement grant @s only blockseed:got/bees/enderh
+scoreboard players add @s bs_seeds 9
+give @s minecraft:feather 32
 playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.5 1.6

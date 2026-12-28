@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RER",
+  "ESE",
+  "RER"
+ ],
+ "key": {
+  "R": "minecraft:iron_ingot",
+  "E": "metaseeds:essence_1",
+  "S": "minecraft:wheat_seeds"
+ },
+ "result": {
+  "id": "metaseeds:iron_seeds",
+  "count": 2
+ }
+}

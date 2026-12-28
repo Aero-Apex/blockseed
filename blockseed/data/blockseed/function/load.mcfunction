@@ -4,6 +4,9 @@ scoreboard objectives add bsq trigger
 bossbar add blockseed:phase ""
 bossbar set blockseed:phase style notched_10
 bossbar add blockseed:trial ""
+bossbar add blockseed:isle ""
+bossbar set blockseed:isle style notched_6
+bossbar set blockseed:isle players
 data modify storage blockseed:q has set value {}
 data modify storage blockseed:s phases set value []
 data modify storage blockseed:s phases append value {"id": "meadow", "color": "green", "need": 50, "name": "blockseed.phase.meadow", "line": "blockseed.line.meadow", "pool": ["minecraft:grass_block", "minecraft:grass_block", "minecraft:grass_block", "minecraft:grass_block", "minecraft:grass_block", "minecraft:grass_block", "minecraft:grass_block", "minecraft:grass_block", "minecraft:dirt", "minecraft:dirt", "minecraft:dirt", "minecraft:dirt", "minecraft:dirt", "minecraft:dirt", "minecraft:oak_log", "minecraft:oak_log", "minecraft:oak_log", "minecraft:oak_log", "minecraft:oak_log", "minecraft:oak_log", "minecraft:oak_log", "minecraft:birch_log", "minecraft:birch_log", "minecraft:birch_log", "minecraft:pumpkin", "minecraft:melon", "minecraft:clay", "minecraft:hay_block", "minecraft:coarse_dirt"], "visitors": ["minecraft:sheep", "minecraft:cow", "minecraft:chicken", "minecraft:pig"], "extra": [], "rich": ["minecraft:oak_log", "minecraft:birch_log", "minecraft:pumpkin", "minecraft:melon", "minecraft:hay_block"]}
@@ -48,6 +51,20 @@ execute store result score #mod bs run function blockseed:probe {block:"metaae2:
 execute if score #mod bs matches 2 run function blockseed:with/metaae2
 execute store result score #mod bs run function blockseed:probe {block:"metapower:battery"}
 execute if score #mod bs matches 2 run function blockseed:with/metapower
+execute store result score #mod bs run function blockseed:probe {block:"metabees:apiary"}
+execute if score #mod bs matches 2 run function blockseed:with/metabees
+execute store result score #mod bs run function blockseed:probe {block:"metamachines:meta_frame"}
+execute if score #mod bs matches 2 run function blockseed:with/metamachines
+execute store result score #mod bs run function blockseed:probe {block:"metaseeds:iron_crop"}
+execute if score #mod bs matches 2 run function blockseed:with/metaseeds
+execute store result score #mod bs run function blockseed:probe {block:"metamobs:mob_cage"}
+execute if score #mod bs matches 2 run function blockseed:with/metamobs
+execute store result score #mod bs run function blockseed:probe {block:"metaapotheosis:relic_vault"}
+execute if score #mod bs matches 2 run function blockseed:with/metaapotheosis
+execute store result score #mod bs run function blockseed:probe {block:"apotheosis:salvaging_table"}
+execute if score #mod bs matches 2 run function blockseed:with/apotheosis
+execute store result score #mod bs run function blockseed:probe {block:"metaae2:vault_1"}
+execute if score #mod bs matches 2 run function blockseed:with/metagear
 execute store result score #mod bs run function blockseed:probe {block:"xtonesreworked:agon_block_0"}
 execute if score #mod bs matches 2 run function blockseed:with/xtonesreworked
 execute store result score #mod bs run function blockseed:probe {block:"additional_lights:al_lamp_stone"}

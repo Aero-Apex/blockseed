@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PP",
+  "PP"
+ ],
+ "key": {
+  "P": "metaseeds:glowstone_petal"
+ },
+ "result": {
+  "id": "minecraft:glowstone_dust",
+  "count": 1
+ }
+}

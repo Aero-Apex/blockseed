@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:crying_obsidian"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.starfall"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.starfall.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/cinderhold"
+}

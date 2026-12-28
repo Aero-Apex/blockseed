@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IXP",
+  "SHC",
+  "NGN"
+ ],
+ "key": {
+  "I": "metaae2:creative_items",
+  "X": "minecraft:nether_star",
+  "P": "metapower:creative_power",
+  "S": "metaseeds:creative_seed",
+  "H": "minecraft:golden_helmet",
+  "C": "metamobs:creative_cage",
+  "N": "minecraft:netherite_block",
+  "G": "metaapotheosis:creative_gem"
+ },
+ "result": {
+  "id": "metagear:crown_of_creation",
+  "count": 1
+ }
+}

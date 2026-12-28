@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  }
+ ],
+ "criteria": {
+  "bone": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:bone",
+      "count": {
+       "min": 64
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "bone"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:bone_block"
+  },
+  "title": {
+   "translate": "blockseed.q.mkeep.bones"
+  },
+  "description": {
+   "translate": "blockseed.q.mkeep.bones.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mkeep/cage"
+}

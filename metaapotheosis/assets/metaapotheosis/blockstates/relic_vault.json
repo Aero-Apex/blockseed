@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaapotheosis:block/relic_vault"
+  },
+  "facing=east": {
+   "model": "metaapotheosis:block/relic_vault",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaapotheosis:block/relic_vault",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaapotheosis:block/relic_vault",
+   "y": 270
+  }
+ }
+}

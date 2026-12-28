@@ -1,0 +1,49 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaseeds"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "vastores"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "metaseeds:iridium_seeds"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metaseeds:iridium_seeds"
+  },
+  "title": {
+   "translate": "blockseed.q.mseeds.iridium"
+  },
+  "description": {
+   "translate": "blockseed.q.mseeds.iridium.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mseeds/e4"
+}

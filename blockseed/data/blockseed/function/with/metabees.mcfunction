@@ -1,0 +1,48 @@
+data modify storage blockseed:s phases[0].pool append value "metabees:meadow_nest"
+data modify storage blockseed:s phases[0].pool append value "metabees:clay_nest"
+data modify storage blockseed:s phases[1].pool append value "metabees:timber_nest"
+data modify storage blockseed:s phases[1].pool append value "metabees:meadow_nest"
+data modify storage blockseed:s phases[2].pool append value "metabees:stone_nest"
+data modify storage blockseed:s phases[2].pool append value "metabees:coal_nest"
+data modify storage blockseed:s phases[2].pool append value "metabees:copper_nest"
+data modify storage blockseed:s phases[2].pool append value "metabees:iron_nest"
+data modify storage blockseed:s phases[3].pool append value "metabees:iron_nest"
+data modify storage blockseed:s phases[3].pool append value "metabees:copper_nest"
+data modify storage blockseed:s phases[3].pool append value "metabees:redstone_nest"
+data modify storage blockseed:s phases[4].pool append value "metabees:sand_nest"
+data modify storage blockseed:s phases[4].pool append value "metabees:lapis_nest"
+data modify storage blockseed:s phases[5].pool append value "metabees:sand_nest"
+data modify storage blockseed:s phases[5].pool append value "metabees:gold_nest"
+data modify storage blockseed:s phases[6].pool append value "metabees:frost_nest"
+data modify storage blockseed:s phases[6].pool append value "metabees:emerald_nest"
+data modify storage blockseed:s phases[7].pool append value "metabees:slime_nest"
+data modify storage blockseed:s phases[7].pool append value "metabees:meadow_nest"
+data modify storage blockseed:s phases[8].pool append value "metabees:amethyst_nest"
+data modify storage blockseed:s phases[8].pool append value "metabees:diamond_nest"
+data modify storage blockseed:s phases[9].pool append value "metabees:ember_nest"
+data modify storage blockseed:s phases[9].pool append value "metabees:quartz_nest"
+data modify storage blockseed:s phases[10].pool append value "metabees:certus_nest"
+data modify storage blockseed:s phases[12].pool append value "metabees:ender_nest"
+data modify storage blockseed:s phases[14].pool append value "metabees:alloy_nest"
+data modify storage blockseed:s phases[15].pool append value "metabees:netherite_nest"
+data modify storage blockseed:s phases[16].pool append value "metabees:gem_nest"
+data modify storage blockseed:s phases[0].visitors append value "metabees:wild_meadow_bee"
+data modify storage blockseed:s phases[1].visitors append value "metabees:wild_timber_bee"
+data modify storage blockseed:s phases[2].visitors append value "metabees:wild_copper_bee"
+data modify storage blockseed:s phases[2].visitors append value "metabees:wild_iron_bee"
+data modify storage blockseed:s phases[3].visitors append value "metabees:wild_redstone_bee"
+data modify storage blockseed:s phases[4].visitors append value "metabees:wild_sand_bee"
+data modify storage blockseed:s phases[5].visitors append value "metabees:wild_gold_bee"
+data modify storage blockseed:s phases[6].visitors append value "metabees:wild_frost_bee"
+data modify storage blockseed:s phases[7].visitors append value "metabees:wild_slime_bee"
+data modify storage blockseed:s phases[8].visitors append value "metabees:wild_amethyst_bee"
+data modify storage blockseed:s phases[9].visitors append value "metabees:wild_ember_bee"
+data modify storage blockseed:s phases[12].visitors append value "metabees:wild_ender_bee"
+data modify storage blockseed:s phases[1].extra append value {item:"metabees:bee_jar 2"}
+data modify storage blockseed:s phases[2].extra append value {item:"metabees:bee_jar 2"}
+data modify storage blockseed:s phases[2].extra append value {item:"metabees:apiary 1"}
+data modify storage blockseed:s phases[3].extra append value {item:"metabees:honey_bench 1"}
+data modify storage blockseed:s phases[7].extra append value {item:"metabees:swift_honey 1"}
+data modify storage blockseed:s phases[9].extra append value {item:"metabees:ember_honey 2"}
+data modify storage blockseed:s phases[12].extra append value {item:"metabees:ender_honey 2"}
+data modify storage blockseed:q has.metabees set value 1b

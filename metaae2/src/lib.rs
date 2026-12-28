@@ -84,6 +84,27 @@ fn turned(level: &dyn LevelHost, event: &StateForPlacementEvent<'_>, all: bool) 
     Some(Some(level.state_with_property(event.state, "facing", way)?))
 }
 
+/// Vaults another mod built over. Blockseed puts the block back, and it takes in what it dropped.
+static BURIED: Mutex<Vec<(LevelDimension, [i32; 3], i64)>> = Mutex::new(Vec::new());
+/// At the start of a tick, before a hopper beside the vault can swallow what it dropped.
+fn dig_out(host: &mut dyn ServerHost) {
+    let buried = std::mem::take(&mut *BURIED.lock().unwrap());
+    if buried.is_empty() { return; }
+    let mut left = vec![];
+    for (dim, pos, at) in buried {
+        let name = match &dim { LevelDimension::Overworld => "minecraft:overworld".to_owned(), LevelDimension::Nether => "minecraft:the_nether".to_owned(), LevelDimension::End => "minecraft:the_end".to_owned(), LevelDimension::Custom(key) => key.to_string() };
+        let Some(level) = host.level(&name) else { continue };
+        if !net::is_vault(host, level, pos) { if now() - at < 100 { left.push((dim, pos, at)); } continue; }
+        let mid = pos.map(|v| f64::from(v) + 0.5);
+        for entity in level.entities_in(host, mid.map(|v| v - 3.0), mid.map(|v| v + 3.0)).unwrap_or_default() {
+            let Some(stack) = host.item_entity(entity).and_then(|i| i.stack(&*host)) else { continue };
+            let Some(Tag::List(_)) = kept(&stack).as_ref().and_then(|d| d.get(&"items".into())) else { continue };
+            if stock(host, pos).is_empty() && keep(host, pos, Arc::new(Stock::load(&kept(&stack).unwrap_or_default()))) { entity.discard(host); break; }
+        }
+    }
+    BURIED.lock().unwrap().append(&mut left);
+}
+
 struct Vault(usize, ItemKey);
 #[horizon_part]
 impl BlockEntityPart for Vault {
@@ -118,7 +139,7 @@ impl BlockPart for Vault {
     }
 }
 
-struct Machine(Work);
+struct Machine(Work, ItemKey);
 #[horizon_part]
 impl BlockEntityPart for Machine {
     fn block_entity_ticks(&self, _: &dyn Host, event: &mut BlockEntityTicksEvent<'_>) { event.ticks = true; }
@@ -126,6 +147,11 @@ impl BlockEntityPart for Machine {
         *event.reply = BlockEntityTickReply::Unchanged;
         if self.0 == Work::Crafter { WANTED.store(now(), Ordering::Relaxed); }
         turn(host, self.0, event.pos);
+    }
+    /// Its speed cards come out with it.
+    fn pre_remove_side_effects(&self, level: &mut dyn LevelRandomHost, event: &mut PreRemoveSideEffectsEvent<'_>) {
+        let cards = SETUP.get_existing(level, Holder::BlockEntity([event.pos.x, event.pos.y, event.pos.z])).ok().flatten().map_or(0, |s| s.cards);
+        if let Some(stack) = ItemStack::new(self.1, u32::from(cards)).filter(|_| cards > 0) { event.drops.push(stack); }
     }
 }
 #[horizon_part]
@@ -215,11 +241,15 @@ impl Hooks for Meta {
         }
         for (work, id) in WORKS {
             let kind = r.block_entity_type(id).blocks(&[id]).build();
-            let _ = r.block_entity_part(&kind, Machine(work));
+            let _ = { let card = r.item_key("metaae2:speed_card"); r.block_entity_part(&kind, Machine(work, card)) };
         }
+    }
+    fn block_changed_by(&self, _: &dyn LevelHost, event: &mut BlockChangedByEvent<'_>) {
+        if matches!(event.cause, BlockChangeCause::Mod { id } if id == "apotheosis") && event.old_block_entity.is_some() { BURIED.lock().unwrap().push((event.dimension.clone(), [event.pos.x, event.pos.y, event.pos.z], now())); }
     }
     fn server_started(&self, _: &mut dyn ServerHost, _: &mut ServerStartedEvent) { forget(); recipes::reset(); }
     fn server_tick(&self, host: &mut dyn ServerHost, event: &mut ServerTickEvent<'_>) {
+        if matches!(event.phase, ServerTickPhase::ServerTickStart { .. }) { dig_out(host); }
         if !matches!(event.phase, ServerTickPhase::ServerTickEnd { .. }) { return; }
         let t = NOW.fetch_add(1, Ordering::Relaxed);
         if t - WANTED.load(Ordering::Relaxed) < 40 && recipes::ready() < 1.0 { recipes::read_on(host); }

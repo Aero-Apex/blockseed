@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FMF",
+  "BKB",
+  "FMF"
+ ],
+ "key": {
+  "F": "metamachines:meta_frame",
+  "M": "minecraft:magma_block",
+  "B": "minecraft:blast_furnace",
+  "K": "metaae2:core_2"
+ },
+ "result": {
+  "id": "metamachines:ember_forge",
+  "count": 1
+ }
+}

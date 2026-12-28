@@ -1,0 +1,42 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metabees"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "metabees:swift_honey",
+       "metabees:stone_honey",
+       "metabees:tide_honey",
+       "metabees:ember_honey",
+       "metabees:ender_honey",
+       "metabees:royal_honey"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metabees:swift_honey"
+  },
+  "title": {
+   "translate": "blockseed.q.bees.honey"
+  },
+  "description": {
+   "translate": "blockseed.q.bees.honey.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/bees/drop"
+}

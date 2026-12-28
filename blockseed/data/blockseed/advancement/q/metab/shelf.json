@@ -1,0 +1,155 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metabees"
+  }
+ ],
+ "criteria": {
+  "gold_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:gold_comb"
+     }
+    ]
+   }
+  },
+  "redstone_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:redstone_comb"
+     }
+    ]
+   }
+  },
+  "lapis_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:lapis_comb"
+     }
+    ]
+   }
+  },
+  "quartz_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:quartz_comb"
+     }
+    ]
+   }
+  },
+  "diamond_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:diamond_comb"
+     }
+    ]
+   }
+  },
+  "emerald_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:emerald_comb"
+     }
+    ]
+   }
+  },
+  "amethyst_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:amethyst_comb"
+     }
+    ]
+   }
+  },
+  "ember_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:ember_comb"
+     }
+    ]
+   }
+  },
+  "ender_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:ender_comb"
+     }
+    ]
+   }
+  },
+  "certus_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:certus_comb"
+     }
+    ]
+   }
+  },
+  "alloy_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:alloy_comb"
+     }
+    ]
+   }
+  },
+  "gem_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:gem_comb"
+     }
+    ]
+   }
+  },
+  "netherite_comb": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:netherite_comb"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metabees:netherite_comb"
+  },
+  "title": {
+   "translate": "blockseed.q.metab.shelf"
+  },
+  "description": {
+   "translate": "blockseed.q.metab.shelf.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/metab/netherite"
+}

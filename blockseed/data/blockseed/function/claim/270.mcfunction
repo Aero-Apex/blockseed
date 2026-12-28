@@ -1,4 +1,4 @@
-advancement grant @s only blockseed:got/beyond/beacon
-scoreboard players add @s bs_seeds 15
-give @s minecraft:diamond_block 1
+advancement grant @s only blockseed:got/metab/lapis
+scoreboard players add @s bs_seeds 8
+give @s minecraft:lapis_block 3
 playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.5 1.6

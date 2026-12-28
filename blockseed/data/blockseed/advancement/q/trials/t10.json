@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:golden_helmet"
+  },
+  "title": {
+   "translate": "blockseed.q.trials.t10"
+  },
+  "description": {
+   "translate": "blockseed.q.trials.t10.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/trials/t9"
+}

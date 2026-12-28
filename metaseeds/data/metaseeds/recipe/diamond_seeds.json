@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RER",
+  "ESE",
+  "RER"
+ ],
+ "key": {
+  "R": "minecraft:diamond",
+  "E": "metaseeds:essence_3",
+  "S": "minecraft:wheat_seeds"
+ },
+ "result": {
+  "id": "metaseeds:diamond_seeds",
+  "count": 2
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " SS",
+  " SS",
+  "I  "
+ ],
+ "key": {
+  "S": "minecraft:string",
+  "I": "minecraft:gold_ingot"
+ },
+ "result": {
+  "id": "metamobs:mob_net",
+  "count": 1
+ }
+}

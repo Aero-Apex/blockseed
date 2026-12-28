@@ -1,0 +1,14 @@
+id = "metaapotheosis"
+name = "MetaApotheosis"
+version = "1.0.0"
+description = "Machines for Apotheosis gear: a Relic Vault that sorts it, a salvager, a reforger that tries until it fits, a gem loom, a boss altar and the Creative Gem. Needs the mod Apotheosis."
+authors = ["Aero-Apex"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "e25ecf6e314dfebc443822bcbdab4ab53318440c298d6046ded49df78d2b54858d5b9db9bafbc7a7785e341c68675c41a79895cf91d86524e273355115693ed0"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+

@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:blaze_rod"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.cinderhold_boss"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.cinderhold_boss.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/cinderhold"
+}

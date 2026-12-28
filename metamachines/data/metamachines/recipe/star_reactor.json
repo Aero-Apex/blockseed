@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FSF",
+  "NKN",
+  "FSF"
+ ],
+ "key": {
+  "F": "metamachines:meta_frame",
+  "S": "minecraft:nether_star",
+  "N": "minecraft:netherite_ingot",
+  "K": "metaae2:core_4"
+ },
+ "result": {
+  "id": "metamachines:star_reactor",
+  "count": 1
+ }
+}

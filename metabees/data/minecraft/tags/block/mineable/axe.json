@@ -1,0 +1,28 @@
+{
+ "values": [
+  "metabees:meadow_nest",
+  "metabees:timber_nest",
+  "metabees:stone_nest",
+  "metabees:clay_nest",
+  "metabees:coal_nest",
+  "metabees:copper_nest",
+  "metabees:iron_nest",
+  "metabees:sand_nest",
+  "metabees:slime_nest",
+  "metabees:frost_nest",
+  "metabees:gold_nest",
+  "metabees:redstone_nest",
+  "metabees:lapis_nest",
+  "metabees:quartz_nest",
+  "metabees:diamond_nest",
+  "metabees:emerald_nest",
+  "metabees:amethyst_nest",
+  "metabees:ember_nest",
+  "metabees:ender_nest",
+  "metabees:certus_nest",
+  "metabees:alloy_nest",
+  "metabees:gem_nest",
+  "metabees:netherite_nest",
+  "metabees:apiary"
+ ]
+}

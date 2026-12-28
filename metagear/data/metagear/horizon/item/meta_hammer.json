@@ -1,0 +1,59 @@
+{
+ "template": "minecraft:netherite_pickaxe",
+ "rarity": "epic",
+ "max_stack_size": 1,
+ "components": {
+  "!minecraft:max_damage": {},
+  "!minecraft:damage": {},
+  "!minecraft:repairable": {},
+  "minecraft:tool": {
+   "rules": [
+    {
+     "blocks": "#minecraft:mineable/pickaxe",
+     "correct_for_drops": true,
+     "speed": 26.0
+    },
+    {
+     "blocks": "#minecraft:mineable/axe",
+     "correct_for_drops": true,
+     "speed": 26.0
+    },
+    {
+     "blocks": "#minecraft:mineable/shovel",
+     "correct_for_drops": true,
+     "speed": 26.0
+    },
+    {
+     "blocks": "#minecraft:mineable/hoe",
+     "correct_for_drops": true,
+     "speed": 26.0
+    }
+   ],
+   "default_mining_speed": 10.0,
+   "damage_per_block": 0
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:attack_damage",
+    "id": "minecraft:base_attack_damage",
+    "amount": 17.0,
+    "operation": "add_value",
+    "slot": "mainhand"
+   },
+   {
+    "type": "minecraft:attack_speed",
+    "id": "minecraft:base_attack_speed",
+    "amount": -3.1,
+    "operation": "add_value",
+    "slot": "mainhand"
+   },
+   {
+    "type": "minecraft:block_interaction_range",
+    "id": "minecraft:metagear_reach",
+    "amount": 2.0,
+    "operation": "add_value",
+    "slot": "mainhand"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:elytra"
+  },
+  "title": {
+   "translate": "blockseed.ch.islands"
+  },
+  "description": {
+   "translate": "blockseed.ch.islands.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/light_blue_glazed_terracotta",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

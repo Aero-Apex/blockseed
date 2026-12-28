@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  }
+ ],
+ "criteria": {
+  "slime_ball": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:slime_ball",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "slime_ball"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:slime_ball"
+  },
+  "title": {
+   "translate": "blockseed.q.mkeep.slime"
+  },
+  "description": {
+   "translate": "blockseed.q.mkeep.slime.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mkeep/powder"
+}

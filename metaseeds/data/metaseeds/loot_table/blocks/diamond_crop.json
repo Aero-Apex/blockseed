@@ -1,0 +1,79 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "metaseeds:diamond_seeds"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "metaseeds:diamond_petal",
+     "modifier": {
+      "type": "minecraft:apply_bonus",
+      "enchantment": "minecraft:fortune",
+      "formula": "minecraft:binomial_with_bonus_count",
+      "parameters": {
+       "extra": 1,
+       "probability": 0.5
+      }
+     }
+    }
+   ],
+   "condition": {
+    "type": "minecraft:match_block",
+    "blocks": "metaseeds:diamond_crop",
+    "state": {
+     "age": "7"
+    }
+   }
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "metaseeds:diamond_seeds",
+     "condition": {
+      "type": "minecraft:random_chance",
+      "chance": 0.12
+     }
+    }
+   ],
+   "condition": {
+    "type": "minecraft:match_block",
+    "blocks": "metaseeds:diamond_crop",
+    "state": {
+     "age": "7"
+    }
+   }
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "metaseeds:essence_3",
+     "condition": {
+      "type": "minecraft:random_chance",
+      "chance": 0.25
+     }
+    }
+   ],
+   "condition": {
+    "type": "minecraft:match_block",
+    "blocks": "metaseeds:diamond_crop",
+    "state": {
+     "age": "7"
+    }
+   }
+  }
+ ]
+}

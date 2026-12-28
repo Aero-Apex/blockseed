@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RER",
+  "ESE",
+  "RER"
+ ],
+ "key": {
+  "R": "minecraft:gold_ingot",
+  "E": "metaseeds:essence_2",
+  "S": "minecraft:wheat_seeds"
+ },
+ "result": {
+  "id": "metaseeds:gold_seeds",
+  "count": 2
+ }
+}

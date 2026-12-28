@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " MS",
+  "MKB",
+  " MS"
+ ],
+ "key": {
+  "M": "metaae2:meta_crystal",
+  "S": "minecraft:string",
+  "K": "metaae2:core_2",
+  "B": "minecraft:bow"
+ },
+ "result": {
+  "id": "metagear:meta_bow",
+  "count": 1
+ }
+}

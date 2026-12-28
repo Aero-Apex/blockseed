@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metabees"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metagear"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "metagear:module_bee"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metagear:module_bee"
+  },
+  "title": {
+   "translate": "blockseed.q.metab.friend"
+  },
+  "description": {
+   "translate": "blockseed.q.metab.friend.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/metab/meta"
+}

@@ -2,12 +2,21 @@
  "title": "itemGroup.metagear",
  "icon": "metagear:meta_drill",
  "items": [
+  "metagear:crown_of_creation",
   "metagear:meta_drill",
+  "metagear:meta_hammer",
+  "metagear:meta_bow",
   "metagear:meta_blade",
   "metagear:meta_magnet",
   "metagear:meta_helmet",
   "metagear:meta_chestplate",
   "metagear:meta_leggings",
-  "metagear:meta_boots"
+  "metagear:meta_boots",
+  "metagear:module_speed",
+  "metagear:module_reach",
+  "metagear:module_magnet",
+  "metagear:module_sight",
+  "metagear:module_smelt",
+  "metagear:module_bee"
  ]
 }

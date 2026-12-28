@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:magma_block"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.cinderhold"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.cinderhold.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/frostspire"
+}

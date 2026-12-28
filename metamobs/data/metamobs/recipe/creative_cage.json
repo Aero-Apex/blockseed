@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CSC",
+  "HMH",
+  "CSC"
+ ],
+ "key": {
+  "C": "metamobs:mob_cage",
+  "S": "minecraft:nether_star",
+  "H": "minecraft:wither_skeleton_skull",
+  "M": "metaae2:creative_core"
+ },
+ "result": {
+  "id": "metamobs:creative_cage",
+  "count": 1
+ }
+}

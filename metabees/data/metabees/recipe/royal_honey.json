@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DDD",
+  "DBD",
+  " C "
+ ],
+ "key": {
+  "D": "metabees:honey_drop",
+  "B": "minecraft:glass_bottle",
+  "C": "metabees:gold_comb"
+ },
+ "result": {
+  "id": "metabees:royal_honey",
+  "count": 1
+ }
+}

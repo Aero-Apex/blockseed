@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metabees:block/amethyst_nest"
+  },
+  "facing=east": {
+   "model": "metabees:block/amethyst_nest",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metabees:block/amethyst_nest",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metabees:block/amethyst_nest",
+   "y": 270
+  }
+ }
+}

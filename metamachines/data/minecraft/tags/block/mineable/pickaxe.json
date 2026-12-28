@@ -1,0 +1,11 @@
+{
+ "values": [
+  "metamachines:meta_frame",
+  "metamachines:meta_glass",
+  "metamachines:meta_lens",
+  "metamachines:bloom_engine",
+  "metamachines:ember_forge",
+  "metamachines:sky_quarry",
+  "metamachines:star_reactor"
+ ]
+}

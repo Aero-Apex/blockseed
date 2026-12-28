@@ -46,7 +46,7 @@ build = chapter("build", "Room With a View", "bricks", "orange", "bricks", "An i
  Q("cutter", "stonecutter", "Clean Cuts", "Craft a stonecutter. It wastes nothing.", "item stonecutter", "3s smooth_stone*64", "wide"),
  Q("lamps", SL + "wall_lamp", "Light Without Fire", "Make a wall lamp, a light bulb or an edge light.", "item " + " ".join(SL + i for i in ("wall_lamp", "lightbulb", "edge_light", "lamp_post")), "4s glowstone*8", "glass", "simplylight"),
  Q("torches", "additional_lights:al_lamp_stone", "Better Than a Torch", "Make a lamp or a torch from Additional Lights.", "item " + " ".join("additional_lights:" + i for i in ("al_lamp_stone", "al_lamp_cobblestone", "al_lamp_oak_planks", "al_torch_oak_planks", "al_torch_birch_planks", "al_torch_cobblestone")), "3s torch*32", "lamps", "additional_lights"),
- Q("door", MD + "oak_barn_door", "Two Hundred Doors", "Craft any of Macaw's doors.", "item " + " ".join(MD + f"{w}_{k}_door" for w in ("oak", "birch", "spruce") for k in ("barn", "classic", "modern", "japanese", "western")), "4s iron_ingot*8", "glass", "mcwdoors"),
+ Q("door", MD + "oak_barn_door", "Two Hundred Doors", "Craft any of Macaw's doors.", "item " + " ".join(MD + f"{w}_{k}_door" for w in ("oak", "birch", "spruce") for k in ("barn", "modern", "japanese", "western")), "4s iron_ingot*8", "glass", "mcwdoors"),
  Q("hatch", MT + "oak_barn_trapdoor", "Mind the Hatch", "Craft one of Macaw's trapdoors.", "item " + " ".join(MT + f"{w}_{k}_trapdoor" for w in ("oak", "birch", "spruce") for k in ("barn", "beach", "barrel", "glass")), "4s ladder*16", "door", "mcwtrpdoors"),
  Q("fence", MF + "oak_picket_fence", "Good Neighbours", "Craft a fence from Macaw's Fences, so nobody falls off.", "item " + " ".join(MF + f"{w}_{k}" for w in ("oak", "birch", "spruce") for k in ("picket_fence", "horse_fence", "stockade_fence", "hedge")), "3s lead*2", "wide", "mcwfences"),
  Q("path", MP + "stone_flagstone", "Garden Path", "Lay a path from Macaw's Paths.", "item " + " ".join(MP + i for i in ("stone_flagstone", "cobblestone_square_paving", "andesite_flagstone", "blackstone_basket_weave_paving", "andesite_basket_weave_paving", "andesite_clover_paving")), "3s gravel*32", "fence", "mcwpaths"),
@@ -209,16 +209,18 @@ more("deep",
  Q("hammer", D + "infernium_sword", "Too Hot to Hold", "Craft an infernium sword.", "item " + D + "infernium_sword", "10s blaze_rod*16", "infernium"),
  Q("best", D + "voidium_pickaxe", "Through Anything", "Craft a voidium pickaxe.", "item " + D + "voidium_pickaxe", "15s diamond_block*2", "voidium"))
 
+from quests_103 import *
+from quests_103 import B as BE
 SIDE = {"power": 1, "metal": 1, "storage": 1, "network": 1, "tables": 1, "miners": 1, "beyond": 3, "deep": 3, "trials": 3, "seed": 0, "roots": 0, "home": 0}
 for i, g in SIDE.items(): old[i]["group"] = g
 for c in (old["home"], old["metal"], garden, build, near, works, old["beyond"]): c["flow"] = "both"
 old["orders"] = orders
 CHAPTERS = [journey, old["roots"], old["home"], garden, build, near, orders, old["seed"], old["metal"], old["power"], heavy, old["storage"], old["network"], network2, old["tables"], old["miners"],
-            vaults, works, mpower, mgear, blades, old["beyond"], old["deep"], old["trials"]]
+            vaults, works, mpower, mgear, bees, metab, mseeds, mbig, relics, mkeep, blades, islands, old["beyond"], old["deep"], old["trials"], legend]
 assert set(old) - {"alchemy"} <= {c["id"] for c in CHAPTERS}
 at = {p["id"]: n for n, p in enumerate(PHASES)}
 UPGRADES = [(*u[:4], {"bloom": at["quarry"], "twins": at["ember"]}.get(u[0], 0), u[5]) for u in UPGRADES]
-TRIALS = [(t[0], t[1], at[o], *t[3:]) for t, o in zip(TRIALS, ("quarry", "dunes", "geode", "starfall", "starforge", "wildseed"))]
+TRIALS = [(t[0], t[1], at[o], *t[3:]) for t, o in zip(TRIALS, ("quarry", "dunes", "geode", "starfall", "starforge", "abyss", "prism", "wildseed", "wildseed", "wildseed"))]
 
 # (item, how many, price, phase that opens it, mod)
 s = at["starfall"]
@@ -228,6 +230,9 @@ SHOP = SHOP + [
    (R + "carcasa_maquina", 2, 14, at["geode"], "refined_storage_horizon"), (V + "steel_ingot", 16, 10, at["foundry"], "vastores")]),
  ("meta", "Meta and quartz", Z + "meta_crystal", [(A + "certus_quartz_crystal", 32, 12, s, "ae2_horizon"), (A + "fluix_crystal", 16, 14, s, "ae2_horizon"), (A + "mysterious_cube", 1, 25, s, "ae2_horizon"), (A + "flawless_budding_quartz", 1, 60, s, "ae2_horizon"),
    (A + "sky_stone_block", 32, 8, s, "ae2_horizon"), (A + "singularity", 1, 80, at["starforge"], "ae2_horizon"), (Z + "meta_crystal", 4, 30, s, "ae2_horizon metaae2"), (Z + "core_1", 1, 35, at["hush"], "ae2_horizon metaae2"), (Z + "core_2", 1, 80, at["starforge"], "ae2_horizon metaae2"), (Z + "speed_card", 2, 30, at["hush"], "ae2_horizon metaae2")]),
+ ("wild", "Bees, seeds and relics", BE + "bee_jar", [(BE + "bee_jar", 2, 6, at["grove"], "metabees"), (BE + "meadow_nest", 1, 12, at["grove"], "metabees"), (BE + "timber_nest", 1, 14, at["quarry"], "metabees"), (BE + "iron_nest", 1, 24, at["foundry"], "metabees"), (BE + "copper_nest", 1, 20, at["foundry"], "metabees"), (BE + "honey_drop", 16, 8, at["quarry"], "metabees"),
+   (MS + "essence_1", 4, 14, s, "ae2_horizon metaae2 metaseeds"), (MS + "essence_2", 4, 30, at["hush"], "ae2_horizon metaae2 metaseeds"), (MM + "meta_frame", 4, 24, s, "ae2_horizon metaae2 metamachines"), (MO + "mob_net", 2, 8, at["foundry"], "metamobs"),
+   (AP + "gem_dust", 8, 16, at["frostline"], "apotheosis"), (AP + "timeworn_fabric", 4, 14, at["frostline"], "apotheosis"), (AP + "luminous_crystal_shard", 2, 30, at["ember"], "apotheosis"), (AP + "arcane_sands", 2, 60, at["starforge"], "apotheosis")]),
 ]
 
 # (item, how many, seeds, from which phase on, mod)
@@ -241,7 +246,9 @@ ORDERS = (due("meadow", ("cobblestone", 64, 2), ("oak_log", 32, 2), ("bread", 16
  + due("geode", ("diamond", 6, 8), ("lapis_lazuli", 32, 6), ("amethyst_shard", 48, 6), ("bookshelf", 8, 7), ("golden_carrot", 24, 7)) + due("ember", ("quartz", 64, 7), ("glowstone", 16, 7), ("blaze_rod", 8, 9), ("nether_bricks", 48, 6), ("magma_cream", 8, 8))
  + due("starfall", ("ender_pearl", 12, 9), ("obsidian", 24, 8), ("experience_bottle", 16, 9)) + due("hollow", ("end_stone_bricks", 48, 9), ("purpur_block", 48, 9), ("shulker_shell", 4, 12)) + due("starforge", ("netherite_scrap", 4, 15), ("diamond_block", 3, 18), ("golden_apple", 6, 14))
  + [(V + "bronze_ingot", 16, 6, at["foundry"], "vastores"), (V + "steel_ingot", 16, 7, at["dunes"], "vastores"), (E + "silicon", 24, 6, at["foundry"], "energizedpower"), (E + "steel_plate", 12, 8, at["dunes"], "energizedpower"), (S + "ruby", 6, 8, at["geode"], "silentgems"),
-    (A + "certus_quartz_crystal", 32, 8, s, "ae2_horizon"), (A + "logic_processor", 8, 10, s, "ae2_horizon"), (A + "fluix_crystal", 16, 9, s, "ae2_horizon"), (R + "cable_red", 24, 8, at["geode"], "refined_storage_horizon"), (Z + "meta_crystal", 6, 20, at["starforge"], "ae2_horizon metaae2")])
+    (A + "certus_quartz_crystal", 32, 8, s, "ae2_horizon"), (A + "logic_processor", 8, 10, s, "ae2_horizon"), (A + "fluix_crystal", 16, 9, s, "ae2_horizon"), (R + "cable_red", 24, 8, at["geode"], "refined_storage_horizon"), (Z + "meta_crystal", 6, 20, at["starforge"], "ae2_horizon metaae2"),
+    (BE + "honey_drop", 24, 6, at["quarry"], "metabees"), (BE + "meadow_comb", 8, 5, at["quarry"], "metabees"), (BE + "iron_comb", 8, 7, at["foundry"], "metabees"), (BE + "copper_comb", 8, 6, at["foundry"], "metabees"), (BE + "gold_comb", 8, 10, at["frostline"], "metabees"), (BE + "amethyst_comb", 8, 12, at["ember"], "metabees"), (BE + "diamond_comb", 4, 16, s, "metabees"),
+    (MS + "iron_petal", 32, 8, at["hush"], "ae2_horizon metaae2 metaseeds"), (MS + "gold_petal", 24, 12, at["hollow"], "ae2_horizon metaae2 metaseeds"), (MS + "diamond_petal", 16, 20, at["starforge"], "ae2_horizon metaae2 metaseeds"), (AP + "mysterious_scrap_metal", 12, 6, at["tides"], "apotheosis"), (AP + "gem_dust", 8, 9, at["geode"], "apotheosis")])
 
 # milestones let the player choose one of three things
 PICK = {

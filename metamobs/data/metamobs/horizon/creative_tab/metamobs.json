@@ -1,0 +1,9 @@
+{
+ "title": "itemGroup.metamobs",
+ "icon": "metamobs:mob_net",
+ "items": [
+  "metamobs:mob_net",
+  "metamobs:mob_cage",
+  "metamobs:creative_cage"
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamachines"
+  }
+ ],
+ "criteria": {
+  "bloom_engine": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamachines:bloom_engine"
+     }
+    ]
+   }
+  },
+  "ember_forge": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamachines:ember_forge"
+     }
+    ]
+   }
+  },
+  "sky_quarry": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamachines:sky_quarry"
+     }
+    ]
+   }
+  },
+  "star_reactor": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamachines:star_reactor"
+     }
+    ]
+   }
+  },
+  "range_card": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamachines:range_card"
+     }
+    ]
+   }
+  },
+  "harvest_card": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamachines:harvest_card"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metamachines:star_reactor"
+  },
+  "title": {
+   "translate": "blockseed.q.mbig.all"
+  },
+  "description": {
+   "translate": "blockseed.q.mbig.all.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/mbig/reactor"
+}

@@ -1,0 +1,98 @@
+{
+ "values": [
+  "minecraft:chest",
+  "minecraft:light",
+  {
+   "id": "metabees:meadow_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:timber_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:stone_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:clay_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:coal_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:copper_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:iron_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:sand_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:slime_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:frost_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:gold_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:redstone_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:lapis_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:quartz_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:diamond_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:emerald_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:amethyst_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:ember_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:ender_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:certus_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:alloy_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:gem_nest",
+   "required": false
+  },
+  {
+   "id": "metabees:netherite_nest",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PHP",
+  "JCJ",
+  "III"
+ ],
+ "key": {
+  "P": "#minecraft:planks",
+  "H": "minecraft:honeycomb",
+  "J": "metabees:bee_jar",
+  "C": "minecraft:crafting_table",
+  "I": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "metabees:honey_bench",
+  "count": 1
+ }
+}

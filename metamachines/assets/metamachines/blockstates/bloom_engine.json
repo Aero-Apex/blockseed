@@ -1,0 +1,64 @@
+{
+ "variants": {
+  "facing=north,formed=no,working=no": {
+   "model": "metamachines:block/bloom_engine"
+  },
+  "facing=north,formed=no,working=yes": {
+   "model": "metamachines:block/bloom_engine"
+  },
+  "facing=north,formed=yes,working=no": {
+   "model": "metamachines:block/bloom_engine_on"
+  },
+  "facing=north,formed=yes,working=yes": {
+   "model": "metamachines:block/bloom_engine_on"
+  },
+  "facing=east,formed=no,working=no": {
+   "model": "metamachines:block/bloom_engine",
+   "y": 90
+  },
+  "facing=east,formed=no,working=yes": {
+   "model": "metamachines:block/bloom_engine",
+   "y": 90
+  },
+  "facing=east,formed=yes,working=no": {
+   "model": "metamachines:block/bloom_engine_on",
+   "y": 90
+  },
+  "facing=east,formed=yes,working=yes": {
+   "model": "metamachines:block/bloom_engine_on",
+   "y": 90
+  },
+  "facing=south,formed=no,working=no": {
+   "model": "metamachines:block/bloom_engine",
+   "y": 180
+  },
+  "facing=south,formed=no,working=yes": {
+   "model": "metamachines:block/bloom_engine",
+   "y": 180
+  },
+  "facing=south,formed=yes,working=no": {
+   "model": "metamachines:block/bloom_engine_on",
+   "y": 180
+  },
+  "facing=south,formed=yes,working=yes": {
+   "model": "metamachines:block/bloom_engine_on",
+   "y": 180
+  },
+  "facing=west,formed=no,working=no": {
+   "model": "metamachines:block/bloom_engine",
+   "y": 270
+  },
+  "facing=west,formed=no,working=yes": {
+   "model": "metamachines:block/bloom_engine",
+   "y": 270
+  },
+  "facing=west,formed=yes,working=no": {
+   "model": "metamachines:block/bloom_engine_on",
+   "y": 270
+  },
+  "facing=west,formed=yes,working=yes": {
+   "model": "metamachines:block/bloom_engine_on",
+   "y": 270
+  }
+ }
+}

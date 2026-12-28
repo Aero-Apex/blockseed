@@ -1,0 +1,14 @@
+id = "metamobs"
+name = "MetaMobs"
+version = "1.0.0"
+description = "Catch a creature in a Mob Net, put it into a Mob Cage, and it gives its drops and experience for ever, without a single real mob."
+authors = ["Aero-Apex"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "84a00f326d7c429f41c6979f462b25497bbd0f6d4d5ae7a75d68fa89c19f86233f93aebefd00ec590fdea59a11c691e53a4129ada566577e464c13f2c790c8a1"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+

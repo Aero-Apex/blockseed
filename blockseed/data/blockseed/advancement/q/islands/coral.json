@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:brain_coral_block"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.coral"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.coral.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/rustworks"
+}

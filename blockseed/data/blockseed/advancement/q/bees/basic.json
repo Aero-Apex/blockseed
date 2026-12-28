@@ -1,0 +1,125 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metabees"
+  }
+ ],
+ "criteria": {
+  "meadow_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:meadow_bee"
+     }
+    ]
+   }
+  },
+  "timber_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:timber_bee"
+     }
+    ]
+   }
+  },
+  "stone_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:stone_bee"
+     }
+    ]
+   }
+  },
+  "clay_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:clay_bee"
+     }
+    ]
+   }
+  },
+  "coal_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:coal_bee"
+     }
+    ]
+   }
+  },
+  "copper_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:copper_bee"
+     }
+    ]
+   }
+  },
+  "iron_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:iron_bee"
+     }
+    ]
+   }
+  },
+  "sand_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:sand_bee"
+     }
+    ]
+   }
+  },
+  "slime_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:slime_bee"
+     }
+    ]
+   }
+  },
+  "frost_bee": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metabees:frost_bee"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metabees:bee_album"
+  },
+  "title": {
+   "translate": "blockseed.q.bees.basic"
+  },
+  "description": {
+   "translate": "blockseed.q.bees.basic.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/bees/iron"
+}

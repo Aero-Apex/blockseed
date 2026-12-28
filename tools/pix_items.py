@@ -394,7 +394,92 @@ def worn():
 
 def boots(): return art("\n".join(r + "".join(reversed(r)) for r in BOOTS.split()))
 ITEMS = {"meta_crystal": lambda: art(CRYSTAL), **{f"core_{i}": (lambda i=i: core(i)) for i in range(1, 5)}, "creative_core": lambda: core(0), "speed_card": lambda: art(CARD), "remote": lambda: art(REMOTE)}
-GEAR = {"meta_drill": drill, "meta_blade": lambda: art(BLADE), "meta_magnet": lambda: art("\n".join(["." * 16] + mirror("\n".join(MAGNET.split()[1:])).split())),
+HAMMER = """
+.......0000.....
+......0fed50....
+.....0fed4430...
+....0fed443320..
+....0ed4433210..
+....0d44332k0...
+.....04332kj00..
+......032kjhdc0.
+.......0kjhdcb0.
+......0qr0dcba0.
+.....0qr0.0ba0..
+....0sr0...00...
+...0sr0.........
+..0sr0..........
+.0kj0...........
+.000............"""
+def bow(pull):
+    """An arc of steel with violet tips; the string bends the further it is drawn."""
+    g = [["."] * 16 for _ in range(16)]
+    import math
+    for i in range(0, 101):
+        a = math.radians(-128 + i * 1.66); r = 10.4
+        x, y = 13.0 - 0 + r * math.cos(a) * -1 * .98, 13.0 + r * math.sin(a) * .98
+        x, y = 12.6 - r * math.cos(math.radians(i * .9)), 12.6 - r * math.sin(math.radians(i * .9))
+        for k, (dx, c) in enumerate((((0), "4"), ((1), "2"))):
+            X, Y = int(round(x + dx * .75)), int(round(y + dx * .75)); t = i / 100
+            if 0 <= X < 16 and 0 <= Y < 16: g[Y][X] = ("fd" if min(t, 1 - t) < .16 else "kh" if .42 < t < .58 else "42")[k]
+    a, b = (2, 13), (13, 2); mid = (7.5 + pull * 1.35, 7.5 + pull * 1.35)
+    for (x0, y0), (x1, y1) in ((a, mid), (mid, b)):
+        for i in range(24):
+            X, Y = int(round(x0 + (x1 - x0) * i / 23)), int(round(y0 + (y1 - y0) * i / 23))
+            if 0 <= X < 16 and 0 <= Y < 16 and g[Y][X] == ".": g[Y][X] = "5"
+    if pull:
+        for i in range(11):
+            X = Y = int(round(mid[0])) - i
+            if 0 <= X < 16: g[Y][X] = "f" if i > 9 else "e" if i > 8 else "s" if i % 2 else "r"
+    return art("\n".join(map("".join, g)))
+GOLDCROWN = """
+................
+.......ff.......
+......0ed0......
+.00....kj....00.
+0on0..0kj0..0RQ0
+0nm0..0kj0..0QP0
+0kj0.0kjji0.0ji0
+0kjj0kjjjii0iii0
+0kjjkjjjjjiijii0
+0kjjjjjeejjiiih0
+0jjnjjedccjiQih0
+0jjjjjjcbjiiiih0
+0ghghghghghghgg0
+0kjjjjjjjjiiiih0
+.00000000000000.
+................"""
+def crown_worn():
+    band = lambda gem: ["k..j..k." if gem else ".k..j..j", "j..kj..j" if gem else "jj.kj.ji", "jjikjiji", "jjj" + gem + "iih" if gem else "jjjjiiih", "hghghghg"[:8], *["." * 8] * 3]
+    front, side = band("ed"), band("")
+    return sheet((32, 0, 8, 8, 8, front, side, side, None, None))
+MODULE = """
+................
+.kkjjjjjjjjjjih.
+.k0000000000001h
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.j0yyyyyyyyyy1h.
+.i011111111111h.
+.ihhhhhhhhhhhhg.
+..4.4.4..4.4.4..
+..2.2.2..2.2.2.."""
+SIGNS = {"speed": ((250, 200, 60), "E.E.....\nDE.E....\n.DE.E...\n..DE.E..\n..CD.D..\n.CD.D...\nCD.D....\nC.C....."),
+ "reach": ((90, 200, 250), "......EE\n.....EED\n....ED.D\n...ED...\n..ED....\nD.D.....\nDD......\nDDC....."),
+ "magnet": ((236, 70, 84), "FF....FF\nFE....EF\nDD....DD\nDD....DD\nDD....DC\nCDD..DDC\n.CDDDDC.\n..CCCC.."),
+ "sight": ((120, 230, 130), "........\n..EEEE..\n.E.DD.E.\nE.DFFD.E\nE.DFFD.E\n.D.DD.D.\n..DDDD..\n........"),
+ "smelt": ((255, 130, 40), "...E....\n..EE..E.\n..EDE.E.\n.EDDEEE.\n.EDFDDE.\nEDFFFDDE\nCDFFFDDC\n.CDDDDC."),
+ "bee": ((250, 186, 50), ".FF..FF.\n.FFF.FF.\n..FFFF..\n.EAEAEE.\nEEAEAEAE\nDDADADAD\n.DADADD.\n........")}
+def module(k):
+    from pix_blocks import row, paint
+    c, sign = SIGNS[k]; g = art(MODULE.replace("1h.", "1h.").replace("\n.k0000000000001h", "\n.k000000000001h.")); return paint(g, sign, 4, 4, row(*c))
+GEAR = {"crown_of_creation": lambda: art(GOLDCROWN), "meta_drill": drill, "meta_hammer": lambda: art(HAMMER), "meta_bow": lambda: bow(0), "meta_blade": lambda: art(BLADE), "meta_magnet": lambda: art("\n".join(["." * 16] + mirror("\n".join(MAGNET.split()[1:])).split())),
         "meta_helmet": lambda: art(mirror(HELMET)), "meta_chestplate": lambda: art(mirror(CHEST)), "meta_leggings": lambda: art(mirror(LEGS)), "meta_boots": boots}
 def heart(): return art(HEART)
 def seed(): return art(SEED, w=9)

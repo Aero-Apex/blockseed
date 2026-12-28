@@ -1,4 +1,4 @@
-advancement grant @s only blockseed:got/beyond/shell
+advancement grant @s only blockseed:got/metab/redstone
 scoreboard players add @s bs_seeds 8
-give @s minecraft:shulker_shell 2
+give @s minecraft:redstone_block 3
 playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.5 1.6

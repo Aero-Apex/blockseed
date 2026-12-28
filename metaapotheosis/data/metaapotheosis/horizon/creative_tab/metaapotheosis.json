@@ -1,0 +1,12 @@
+{
+ "title": "itemGroup.metaapotheosis",
+ "icon": "metaapotheosis:creative_gem",
+ "items": [
+  "metaapotheosis:relic_vault",
+  "metaapotheosis:meta_salvager",
+  "metaapotheosis:meta_reforger",
+  "metaapotheosis:gem_loom",
+  "metaapotheosis:boss_altar",
+  "metaapotheosis:creative_gem"
+ ]
+}

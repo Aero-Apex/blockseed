@@ -36,10 +36,18 @@ advancement grant @s only blockseed:q/vaults/root
 advancement grant @s only blockseed:q/works/root
 advancement grant @s only blockseed:q/mpower/root
 advancement grant @s only blockseed:q/mgear/root
+advancement grant @s only blockseed:q/bees/root
+advancement grant @s only blockseed:q/metab/root
+advancement grant @s only blockseed:q/mseeds/root
+advancement grant @s only blockseed:q/mbig/root
+advancement grant @s only blockseed:q/relics/root
+advancement grant @s only blockseed:q/mkeep/root
 advancement grant @s only blockseed:q/blades/root
+advancement grant @s only blockseed:q/islands/root
 advancement grant @s only blockseed:q/beyond/root
 advancement grant @s only blockseed:q/deep/root
 advancement grant @s only blockseed:q/trials/root
+advancement grant @s only blockseed:q/legend/root
 execute if score #total bs matches 10.. run advancement grant @s only blockseed:q/roots/gift
 execute if score #phase bs matches 17.. run advancement grant @s only blockseed:q/seed/wild
 execute if score #phase bs matches 0.. run advancement grant @s only blockseed:q/journey/meadow

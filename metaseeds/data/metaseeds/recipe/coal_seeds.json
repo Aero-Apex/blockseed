@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RER",
+  "ESE",
+  "RER"
+ ],
+ "key": {
+  "R": "minecraft:coal",
+  "E": "metaseeds:essence_1",
+  "S": "minecraft:wheat_seeds"
+ },
+ "result": {
+  "id": "metaseeds:coal_seeds",
+  "count": 2
+ }
+}

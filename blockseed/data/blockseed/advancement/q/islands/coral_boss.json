@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:trident"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.coral_boss"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.coral_boss.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/coral"
+}

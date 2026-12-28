@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " G ",
+  "GDG",
+  " G "
+ ],
+ "key": {
+  "G": "metamachines:meta_glass",
+  "D": "minecraft:diamond"
+ },
+ "result": {
+  "id": "metamachines:meta_lens",
+  "count": 1
+ }
+}

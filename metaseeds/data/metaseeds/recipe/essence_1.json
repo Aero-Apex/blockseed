@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SBS",
+  "BCB",
+  "SBS"
+ ],
+ "key": {
+  "S": "minecraft:wheat_seeds",
+  "B": "minecraft:bone_meal",
+  "C": "metaae2:meta_crystal"
+ },
+ "result": {
+  "id": "metaseeds:essence_1",
+  "count": 4
+ }
+}

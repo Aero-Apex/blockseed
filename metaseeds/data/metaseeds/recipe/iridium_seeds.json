@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RER",
+  "ESE",
+  "RER"
+ ],
+ "key": {
+  "R": "vastores:iridium_ingot",
+  "E": "metaseeds:essence_4",
+  "S": "minecraft:wheat_seeds"
+ },
+ "result": {
+  "id": "metaseeds:iridium_seeds",
+  "count": 2
+ }
+}

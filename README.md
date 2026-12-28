@@ -2,21 +2,24 @@
 
 # Blockseed: One Block Pack
 
-A one-block modpack for [Horizon](https://github.com/horizon-rust/horizon) (Minecraft 26.4.1). You start on a single block in an empty sky. Mine it and it grows back as something new. Eighteen phases and a map of quests lead you from grass and wood to machines, storage networks, boss fights and, at the very end, a block that never runs out: **Creative Items**.
+A one-block modpack for [Horizon](https://github.com/horizon-rust/horizon) (Minecraft 26.4.1). You start on a single block in an empty sky. Mine it and it grows back as something new. Eighteen phases and a map of quests lead you from grass and wood to machines, storage networks, bees that bring you diamonds, sky islands, boss fights and, at the very end, the **Crown of Creation**.
 
-> **Needs Horizon's 2026-12-25 nightly or newer.** On older builds the game turns five of the mods off.
+> **Needs Horizon's 2026-12-28 nightly or newer.** On older builds the game turns some of the mods off.
 
 ![A sample island built with the pack](screenshots/island.jpg)
 
 ## What's in it
 
 - **Blockseed**, the mod made for this pack: a new **World Type** with the block, the quest book and everything around it.
-- **MetaAE2, MetaPower and MetaGear**, three more mods made for this pack: endless storage, machines that work by themselves, power without fuel, and armour that flies.
-- **43 more mods** from Horizon's own list, chosen so that **nothing has to be compiled**.
+- **Eight Meta mods**, also made for this pack: [MetaAE2](metaae2/README.md) (endless storage and machines), [MetaPower](metapower/README.md) (power without fuel), [MetaGear](metagear/README.md) (tools and armour), [MetaBees](metabees/README.md) (24 bees that collect resources), [MetaMachines](metamachines/README.md) (four 3 by 3 by 3 machines), [MetaSeeds](metaseeds/README.md) (20 crops), [MetaMobs](metamobs/README.md) (creatures in cages) and [MetaApotheosis](metaapotheosis/README.md) (machines for gear and gems).
+- **46 more mods** from Horizon's own list, chosen so that **nothing has to be compiled**.
 - The block also gives the ores those mods add, and the gift chests hold parts to start with them.
 
 | | |
 |---|---|
+| ![Hives and bees under cherry trees](screenshots/bees.jpg) | ![The four big machines behind a field of MetaSeeds](screenshots/meta_machines.jpg) |
+| ![The six sky islands](screenshots/six_islands.jpg) | ![The Islands page of the book](screenshots/islands.jpg) |
+| ![Creatures in Mob Cages](screenshots/cages.jpg) | ![Machines for relics and gems](screenshots/relics.jpg) |
 | ![The quest map](screenshots/book.jpg) | ![A quest with a choice of rewards](screenshots/quest.jpg) |
 | ![The Creative Items vault](screenshots/creative_items.jpg) | ![Meta machines beside an AE2 network](screenshots/machines.jpg) |
 | ![Meta armour and blade](screenshots/gear.jpg) | ![A boss fight in the Trial Hall](screenshots/trial.jpg) |
@@ -27,20 +30,25 @@ A one-block modpack for [Horizon](https://github.com/horizon-rust/horizon) (Mine
 
 Press **G** at any time.
 
-- **290 quests in 24 chapters**, drawn as a map: every quest is an icon, and lines show what opens what. Drag to move, use the wheel to zoom, **F** to search.
+- **420 quests in 31 chapters**, drawn as a map: every quest is an icon, and lines show what opens what. Drag to move, use the wheel to zoom, **F** to search.
 - Click a quest to see what to do and what you get. Some let you **pick one of three rewards**. *Collect all* takes everything that needs no choice.
 - Pin a quest to keep it on your screen.
-- **Shop:** 58 offers, paid with seeds from quests, orders and new phases.
+- **Shop:** 72 offers, paid with seeds from quests, orders and new phases.
 - **Upgrades:** richer soil, more caches, softer falls, longer blooms, and up to three **twin blocks** beside the first.
 - **Orders:** people below the clouds ask for things and pay in seeds. There is always a next one.
-- **Trials:** six fights in a hall of their own, three waves and a boss each. You can win them again for more seeds and loot.
+- **Islands:** six islands far away in the sky, each with chests, wild bees and a boss who comes back after 20 minutes.
+- **Trials:** ten fights in a hall of their own, three waves and a boss each. You can win them again for more seeds and loot.
 - **Settings:** switch visitors and surprises off, or, once you reach the last phase, choose which phase the block grows.
 
-## The end of it: Creative Items
+## The end of it: the Crown of Creation
+
+Five creative items wait at the ends of five roads: **Creative Items**, **Creative Power**, the **Creative Gem**, the **Creative Seed** and the **Creative Cage**. Together they make the **Crown of Creation**. It lets you fly, and the block glows golden for everyone, for ever.
+
+### Creative Items
 
 One block that holds **128 kinds of items with no limit**. Keep 25,000 of something in it and that item becomes endless: take as much as you like, it never gets less. Put an AE2 **ME Storage Bus** on it and your whole network can use it.
 
-The way there goes through four smaller vaults and five machines: a miner for your one block, a crafter that keeps things in stock, a grower, a collector and a port. More in [metaae2](metaae2/README.md), [metapower](metapower/README.md) and [metagear](metagear/README.md).
+The way there goes through four smaller vaults and five machines: a miner for your one block, a crafter that keeps things in stock, a grower, a collector and a port.
 
 ## How to play
 
@@ -77,15 +85,15 @@ The Nether and the End are the normal ones. The gifts hold what you need for bot
 
 In Horizon's launcher, open Mods, choose Horizon as the source and search for **Blockseed: One Block Pack**. The launcher downloads the mods on its list.
 
-New versions reach that list a little later than this page, because Horizon's team reviews them first. Until the launcher shows 1.0.2, you can add it by hand:
+New versions reach that list a little later than this page, because Horizon's team reviews them first. Until the launcher shows 1.0.3, you can add it by hand:
 
-1. Download the four `.hmod` files from the [release](https://github.com/Aero-Apex/blockseed/releases/tag/v1.0.2): `blockseed-1.0.2`, `metaae2-1.0.1`, `metapower-1.0.1` and `metagear-1.0.1`.
+1. Download the nine `.hmod` files from the [release](https://github.com/Aero-Apex/blockseed/releases/tag/v1.0.3).
 2. Put them in your instance's `horizon-mods` folder and turn them on in Options > Mods. Remove older versions of the same mods.
-3. Add the mods from the list below that you want, from the mod browser. Applied Energistics 2 is the one you need for the Meta mods' recipes.
+3. Add the mods from the list below that you want, from the mod browser. Applied Energistics 2 is the one you need for the Meta mods' recipes, and MetaApotheosis needs Apotheosis.
 
 Blockseed also works alone: the block then gives plain Minecraft blocks, and chapters about missing mods stay hidden.
 
-**The pack file**, `blockseed_pack-1.0.2.hpack`, holds only a list. The launcher looks up every mod on it in Horizon's own list.
+**The pack file**, `blockseed_pack-1.0.3.hpack`, holds only a list. The launcher looks up every mod on it in Horizon's own list.
 
 **From an older version:** your world carries over. The block stays in the phase it was in, and quests you already finished wait in the book. Let the game make its backup first.
 
@@ -96,7 +104,6 @@ All credit for these goes to their authors.
 | Mod | By | Licence | What it's for |
 |---|---|---|---|
 | [Energized Power](https://github.com/igoriv91/energized-power-horizon) 0.3.1 | JDDev0 (original mod), Igor (port) | MIT | Generators, cables, machines, solar panels |
-| [Refined Storage Horizon](https://github.com/redere1234/refined-storage-horizon) 2.1.9 | redere1234 | MIT | One storage network for your whole island |
 | [Extended Crafting](https://github.com/igoriv91/extended-crafting-horizon) 0.1.2 | BlakeBr0 (original mod), Igor (port) | MIT | Crafting tables up to 9x9 |
 | [Villagers in a Box](https://github.com/igoriv91/villagers-in-a-box) 0.20.4 | Igor | MIT | Carry villagers and put them to work |
 | [Silent's Gems](https://github.com/AdLf0208/silentgems) 5.2.0 | SilentChaos512, AdLf0208 | MIT | 21 gems |
@@ -107,7 +114,7 @@ All credit for these goes to their authors.
 | [Macaw's Fences and Walls](https://github.com/unnamed0631/mcwfences) 1.0.1 | Sketch Macaw, Peachy Macaw, unnamed0631 | MIT | Fences and walls |
 | [Macaw's Paths and Pavings](https://github.com/AdLf0208/mcwpaths) 0.1.0 | Sketch Macaw, Peachy Macaw, AdLf0208 | MIT | Paths and pavings |
 | [Jei](https://github.com/redere1234/jei-horizon) 0.5.0 | mezz, Dinorap4009, Hark | MIT | Look up any recipe |
-| [AppleSkin +](https://github.com/Xileon-exe/appleskin_horizon) 2.0.1 | squeek502, Xileon-exe | Unlicense | Shows what food does |
+| [AppleSkin +](https://github.com/Xileon-exe/appleskin_horizon) 2.0.3 | squeek502, Xileon-exe | Unlicense | Shows what food does |
 | [Jade for Horizon](https://github.com/Pierddev/jade-horizon) 0.1.4 | Snownee (original mod), Pierddev (port) | CC-BY-NC-SA-4.0 | Shows what you are looking at |
 | [Item Scroller](https://github.com/caskh/item-scroller) 0.5.1 | caskh | LGPL-3.0-only | Move items with the mouse wheel |
 | [Chunk Map](https://github.com/GearBox-MC/chunkmap) 0.3.0 | HerculeWu | CC-BY-NC-SA-4.0 | Minimap and world map |
@@ -121,7 +128,7 @@ All credit for these goes to their authors.
 | [YUNG's Better Nether Fortresses](https://github.com/AdLf0208/yungs_better_nether_fortresses) 0.2.4 | YUNGNICKYOUNG, Acarii | LGPL-3.0-only | Bigger Nether fortresses |
 | [YUNG's Better End Island](https://github.com/AdLf0208/yungs_better_end_island) 0.2.2 | YUNGNICKYOUNG, Acarii | LGPL-3.0-only | A new home for the dragon |
 | [Papillon Combat Animations](https://github.com/fluxxy33/fluxxy-pvp-pack/tree/papillon/papillon_combat) 1.1.0 | fluxxy33 | MIT | Swings and combos you can see |
-| [Papillon Aircraft](https://github.com/fluxxy33/fluxxy-pvp-pack/tree/papillon/papillon_aircraft) 1.0.0 | fluxxy33 | MIT | A biplane to craft and fly |
+| [Papillon Aircraft](https://github.com/fluxxy33/fluxxy-pvp-pack/tree/papillon/papillon_aircraft) 1.1.1 | fluxxy33 | MIT | A biplane to craft and fly |
 | [Papillon Compass](https://github.com/fluxxy33/fluxxy-pvp-pack/tree/papillon/papillon_compass) 1.0.0 | fluxxy33 | MIT | Finds any biome or structure |
 | [Vein Miner](https://github.com/GearBox-MC/veinminer) 0.1.3 | HerculeWu | CC-BY-NC-SA-4.0 | Mine a whole vein at once |
 | [Salvage](https://github.com/CGRLabs/salvage) 1.2.0 | CGRLabs | MIT | Melt old gear back down |
@@ -130,13 +137,17 @@ All credit for these goes to their authors.
 | [Macaw's Doors](https://github.com/AdLf0208/mcwdoors) 0.1.0 | Sketch Macaw, Peachy Macaw | MIT | 240 doors |
 | [Macaw's Trapdoors](https://github.com/AdLf0208/mcwtrpdoors) 1.1.5 | Sketch Macaw, Peachy Macaw | MIT | Trapdoors |
 | [Factory Blocks](https://github.com/AdLf0208/factory_blocks) 1.4.2 | slaincow | MIT | Factory-style blocks |
-| [Enchantment Descriptions](https://github.com/Xileon-exe/enchantment-descriptions_horizon) 1.0.5 | Darkhax, Xileon-exe | LGPL-2.1-only | Explains every enchantment |
-| [Shulker Box Tooltip](https://github.com/Xileon-exe/Shulker-Box-Tooltip_horizon) 1.0.3 | MisterPeModder, Xileon-exe | MIT | Look inside a shulker box |
+| [Enchantment Descriptions](https://github.com/Xileon-exe/enchantment-descriptions_horizon) 1.0.7 | Darkhax, Xileon-exe | LGPL-2.1-only | Explains every enchantment |
+| [Shulker Box Tooltip](https://github.com/Xileon-exe/Shulker-Box-Tooltip_horizon) 1.0.5 | MisterPeModder, Xileon-exe | MIT | Look inside a shulker box |
 | [Smooth Swapping](https://github.com/Mafinovich/smooth-swapping-horizon) 1.0.0 | Schauweg, Riflusso, Mafinovich | LGPL-3.0-or-later | Items glide between slots |
 | [AutoPickup](https://github.com/Lukarbonite/AutoPickup/tree/multi-version/horizon) 1.4.21 | Lukarbonite | AGPL-3.0-only | What you break goes straight into your inventory |
 | [Pick Up Notifier](https://github.com/sivorytks/pickupnotifier-horizon) 0.1.1 | sivorytks (unofficial port) | MPL-2.0 | Shows what you just picked up |
 | [Particle Rain](https://github.com/sivorytks/particle-rain-horizon) 0.1.0 | sivorytks (unofficial port) | MIT | Prettier rain and snow |
 | [Zoom](https://github.com/horizon-rust/horizon-mods/tree/main/native/zoom) 3.0.5 | Horizon | MIT | Hold Z to zoom |
+| [Apotheosis](https://github.com/Shadows-of-Fire/Apotheosis) 1.0.0 | Shadows-of-Fire (original mod), markinhozz1 (port) | MIT | Gear with rarities and affixes, gems, bosses, world tiers |
+| [Iron Chests Next](https://github.com/Reizyk/iron-chests-next) 1.0.0 | Reizyk | MIT | Bigger chests |
+| [dmyx's Mob Health Bars](https://github.com/kkiras/dmyxs-mob-health-bars) 0.7.0 | dmyx | MIT | Health above the creature you look at |
+| [Inventory HUD Next](https://github.com/Reizyk/inventory-hud-next) 1.0.0 | Reizyk | MIT | Armour, tools and effects on the screen |
 | [Xtones Reworked](https://github.com/AdLf0208/xtonesreworked) 1.1.1 | TobsenD | MIT | 34 families of building blocks |
 
 The pack also brings a shader, [Pixel Dusk](https://github.com/Aero-Apex/pixel-dusk) 1.0.2 (Aero-Apex, MIT). It starts switched off: pick it in Options > Video Settings > Shaders > Shader Packs. Switching it shows a loading screen, for up to a minute with this many mods, and it costs frame rate; the Performance level in its settings helps.
@@ -146,12 +157,15 @@ The pack also brings a shader, [Pixel Dusk](https://github.com/Aero-Apex/pixel-d
 - All players in a world share the block, its phase and its upgrades. Seeds and quests are each player's own. Tested in single player only.
 - In an ordinary world the mod does nothing. Its menu only tells you how to start.
 - This game version skips Extended Crafting's own recipes for its tables and machines, so Blockseed brings recipes for them. The recipes for bigger tables are in the list beside each table, not in JEI.
-- The islands in the pictures were built with commands to show the pack's blocks.
+- The places in the pictures were built with commands to show the pack's blocks; the six sky islands come up as they are.
+- Bees can be bred, and the Sky Quarry makes ores, only from the phases you have reached. In a world without the block nothing is held back.
+- Apotheosis builds towers in the empty sky. They stay where the sky is empty. Blockseed takes away one that lands in something you built or on an island, puts back what it covered, and tells you. It also fills their chests and spawners, which Apotheosis leaves empty.
+- Inventory HUD can also show your whole inventory on the screen. The pack starts with that part off; Options > Mods or its own key turns it on.
 - With a controller, the quest book is on the radial menu under Advancements, or on any button you give to Advancements. The L key and the pause menu still show the game's own advancements.
 - On a Mac, Horizon's 2026-12-25 nightly crashed (not tried on newer ones) when an Xbox controller was used, in the part that sends rumble. Starting the game with `HORIZON_CONTROLLER_OUTPUT=0` avoids it.
 - The minimap in some pictures is set to small and round in Chunk Map's settings. It starts bigger and square.
 - Some pictures were taken with the pack's shader switched on.
-- Tested on Horizon's 2026-12-28 nightly. It also starts on the 2026-12-25 one.
+- Tested on Horizon's 2026-12-28 nightly.
 
 ## Is this All in One?
 
@@ -159,13 +173,13 @@ No. It was inspired by the idea of [All in One \[Modded One Block\]](https://www
 
 ## Change it
 
-Everything the block gives is in [`tools/content.py`](tools/content.py), and the quests, shop, upgrades and trials are in [`tools/quests.py`](tools/quests.py) and [`tools/quests_more.py`](tools/quests_more.py).
+Everything the block gives is in [`tools/content.py`](tools/content.py), and the quests, shop, upgrades and trials are in [`tools/quests.py`](tools/quests.py) and [`tools/quests_more.py`](tools/quests_more.py), with the newest chapters in [`tools/quests_103.py`](tools/quests_103.py). The bees are in [`tools/bees.py`](tools/bees.py), and `python3 tools/balance.py` compares what block, bees, seeds and quarry give.
 
 ```sh
 python3 tools/build.py                       # writes the mod's data files
-cd blockseed && cargo horizon-mod build      # the same in metaae2, metapower and metagear
-cp target/horizon-mod/blockseed.hmod ../dist/blockseed-1.0.2.hmod
-cd .. && python3 tools/pack.py               # packs the modpack, once all four are in dist
+cd blockseed && cargo horizon-mod build      # the same in metaae2, metapower and metamachines
+cd ../metamachines && cargo horizon-mod build --wasm --with ../metaseeds --with ../metabees --with ../metamobs --with ../metaapotheosis --with ../metagear
+cd .. && python3 tools/pack.py               # packs the modpack, once all nine .hmod files are in dist
 ```
 
 ## Licence

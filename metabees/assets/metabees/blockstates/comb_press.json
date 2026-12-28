@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=north,working=no": {
+   "model": "metabees:block/comb_press"
+  },
+  "facing=north,working=yes": {
+   "model": "metabees:block/comb_press"
+  },
+  "facing=east,working=no": {
+   "model": "metabees:block/comb_press",
+   "y": 90
+  },
+  "facing=east,working=yes": {
+   "model": "metabees:block/comb_press",
+   "y": 90
+  },
+  "facing=south,working=no": {
+   "model": "metabees:block/comb_press",
+   "y": 180
+  },
+  "facing=south,working=yes": {
+   "model": "metabees:block/comb_press",
+   "y": 180
+  },
+  "facing=west,working=no": {
+   "model": "metabees:block/comb_press",
+   "y": 270
+  },
+  "facing=west,working=yes": {
+   "model": "metabees:block/comb_press",
+   "y": 270
+  }
+ }
+}

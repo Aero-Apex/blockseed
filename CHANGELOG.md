@@ -1,5 +1,43 @@
 # Changes
 
+## 1.0.3
+
+**Hives & Heroes. Needs Horizon's 2026-12-28 nightly or newer.** Worlds from 1.0.2 carry over; choose *Back Up and Open* when the game asks.
+
+New mods made for the pack:
+- **MetaBees:** 24 bees that collect resources and find their way around blocks; wild ones defend their nest. One diamond in the Nectar Slot, and Diamond Bees bring diamond honeycomb for ever. Wild nests come out of the block and wait on the islands, and two bees on a Honey Bench can have a third kind.
+- **MetaMachines:** four machines of 3 by 3 by 3 blocks. The Bloom Engine makes crops grow up to 250% faster, the Ember Forge smelts nine stacks at once, the Sky Quarry makes ore out of power, and the Star Reactor burns nether stars.
+- **MetaSeeds:** 20 crops for metals and gems, from coal to iridium.
+- **MetaMobs:** creatures in cages that give their drops without lag.
+- **MetaApotheosis:** storage and machines for gear and gems of Apotheosis.
+- **MetaGear 1.1:** a 5 by 5 hammer, a bow without arrows, and six modules for tools and armour.
+- **MetaAE2 1.0.2:** the grower knows the new crops, and broken machines give their speed cards back.
+
+New in Blockseed:
+- Six sky islands with chests, wild bees and a boss each.
+- Four more trials, ten in all.
+- 145 more quests in eight new chapters, 420 in all with this pack. New offers in the shop, new orders, new gifts.
+- A last goal above Creative Items: the Crown of Creation, made from five creative items. It lets you fly, and the block glows for everyone.
+
+New from Horizon's list: Apotheosis, Iron Chests Next, Mob Health Bars and Inventory HUD Next. AppleSkin +, Enchantment Descriptions, Papillon Aircraft and Shulker Box Tooltip are updated. 55 mods in all.
+
+Removed:
+- Refined Storage Horizon 2.1.9. Horizon's launcher refuses it ("This mod is incompatible with Horizon"), and that kept the whole pack from starting. AE2 and the Meta Vaults store your items. Its 15 quests come back by themselves if you install a version that fits.
+
+Changed:
+- Apotheosis builds towers in the empty sky. One that lands in something you built, or on an island, is taken away again. What it covered comes back, and a message says so.
+- The chests and spawners of those towers and dungeons were empty. Now there is loot that gets better with your phase, and somebody guards it.
+
+Fixed:
+- The pack starts again from the launcher on Horizon a397cae.
+- The Heart of the Seed couldn't be crafted, because its recipe asked for parts of a mod that isn't in the pack.
+- One quest asked for a door that doesn't exist.
+- The trial hall can't be changed any more: no placing, breaking, pouring or blowing up. Each trial starts by repairing it, and blocks somebody left inside drop as items.
+- Leaving a trial and coming back skipped a wave. Creatures left over from a lost trial waited for the next visitor.
+- Switching to Peaceful doesn't win a trial or an island any more. The fight ends without a reward.
+- Endermen and polar bears in the trials attack by themselves.
+- Leaving the world brought new orders at once.
+
 ## 1.0.2
 
 **Made for Horizon's 2026-12-28 nightly.** Works from the 2026-12-25 nightly on.

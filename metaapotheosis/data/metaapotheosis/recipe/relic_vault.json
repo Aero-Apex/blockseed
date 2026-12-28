@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GCG",
+  "MVM",
+  "GCG"
+ ],
+ "key": {
+  "G": "minecraft:gold_ingot",
+  "C": "metaae2:meta_crystal",
+  "M": "apotheosis:mysterious_scrap_metal",
+  "V": "metaae2:vault_1"
+ },
+ "result": {
+  "id": "metaapotheosis:relic_vault",
+  "count": 1
+ }
+}

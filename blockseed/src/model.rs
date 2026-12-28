@@ -75,6 +75,28 @@ pub struct Trial {
     pub opens: u8,
     pub quest: u16,
 }
+/// A place on a sky island, counted from its middle.
+pub type Spot = [i32; 3];
+pub struct Isle {
+    pub id: &'static str,
+    pub color: u32,
+    pub opens: u8,
+    /// The building's lowest corner and its size.
+    pub lo: Spot,
+    pub size: Spot,
+    pub arrive: Spot,
+    pub boss: Spot,
+    pub boss_name: &'static str,
+    pub seeds: u16,
+    pub quest: u16,
+    pub won: u16,
+    /// Chests, and whether each is the rich one.
+    pub chests: &'static [(Spot, bool)],
+    /// Where wild bees live, when MetaBees is there.
+    pub nests: &'static [(Spot, &'static str)],
+    /// What other mods add: always, item, how many.
+    pub loot: &'static [(bool, &'static str, u8)],
+}
 /// A thing people ask for on the Orders page.
 pub struct Order {
     pub item: &'static str,
@@ -104,6 +126,9 @@ pub struct State {
     /// The trial that runs now, 0 for none.
     pub trial: u8,
     pub in_hall: bool,
+    /// For each island: minutes until its boss is back, 0 when it waits, 255 while it fights.
+    pub isles: Vec<u8>,
+    pub away: bool,
     pub pins: Vec<u16>,
     pub orders: Vec<OrderView>,
     pub delivered: i32,
@@ -145,6 +170,7 @@ pub mod act {
     pub const PIN: u8 = 10;
     pub const DELIVER: u8 = 11;
     pub const SKIP: u8 = 12;
+    pub const ISLE: u8 = 13;
 }
 
 pub fn bit(bits: &[u8], n: usize) -> bool {

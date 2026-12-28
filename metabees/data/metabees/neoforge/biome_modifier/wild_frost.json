@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#minecraft:is_taiga",
+ "spawners": {
+  "type": "metabees:wild_frost_bee",
+  "weight": 5,
+  "minCount": 1,
+  "maxCount": 2
+ }
+}

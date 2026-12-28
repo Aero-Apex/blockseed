@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaapotheosis:block/meta_salvager"
+  },
+  "facing=east": {
+   "model": "metaapotheosis:block/meta_salvager",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaapotheosis:block/meta_salvager",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaapotheosis:block/meta_salvager",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  }
+ ],
+ "criteria": {
+  "metaae2:speed_card": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metaae2:speed_card",
+      "count": {
+       "min": 4
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "metaae2:speed_card"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "metaae2:speed_card"
+  },
+  "title": {
+   "translate": "blockseed.q.mkeep.cards"
+  },
+  "description": {
+   "translate": "blockseed.q.mkeep.cards.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mkeep/cage"
+}

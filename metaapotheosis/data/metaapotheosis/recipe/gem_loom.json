@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GSG",
+  "MKM",
+  "GCG"
+ ],
+ "key": {
+  "G": "minecraft:gold_block",
+  "S": "apotheosis:gem_cutting_table",
+  "M": "apotheosis:gem_dust",
+  "K": "metaae2:core_3",
+  "C": "minecraft:loom"
+ },
+ "result": {
+  "id": "metaapotheosis:gem_loom",
+  "count": 1
+ }
+}

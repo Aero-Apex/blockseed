@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:honeycomb_block"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.honeyfall"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.honeyfall.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/root"
+}

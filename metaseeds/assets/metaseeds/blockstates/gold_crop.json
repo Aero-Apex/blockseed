@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "age=0": {
+   "model": "metaseeds:block/gold_0"
+  },
+  "age=1": {
+   "model": "metaseeds:block/gold_0"
+  },
+  "age=2": {
+   "model": "metaseeds:block/gold_1"
+  },
+  "age=3": {
+   "model": "metaseeds:block/gold_1"
+  },
+  "age=4": {
+   "model": "metaseeds:block/gold_1"
+  },
+  "age=5": {
+   "model": "metaseeds:block/gold_2"
+  },
+  "age=6": {
+   "model": "metaseeds:block/gold_2"
+  },
+  "age=7": {
+   "model": "metaseeds:block/gold_3"
+  }
+ }
+}

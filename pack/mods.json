@@ -5,11 +5,6 @@
   "sha256": "92c015a8fa67ec33ab0e06a37cf7bede5108cb71f59a2721b42b3737ebaca3b1"
  },
  {
-  "id": "refined_storage_horizon",
-  "version": "2.1.9",
-  "sha256": "c9c813cb985800a0c646ff717458e7e3066d55a867ef338c2f1e26bc862edfcd"
- },
- {
   "id": "extendedcrafting",
   "version": "0.1.2",
   "sha256": "2196b40c35e3f1a150297b06c74a6d4a1eb437c7bfd0634fe928cceba69bf45c"
@@ -61,8 +56,8 @@
  },
  {
   "id": "appleskin_plus",
-  "version": "2.0.1",
-  "sha256": "cd1d5bc41d320e9494b0274a0fdfdf5e24d76985eafa7d42527ebabc08d1ba67"
+  "version": "2.0.3",
+  "sha256": "e0d65f1d8dfc8ec388ad8e0732d67691636b7438046b2978a6b6516c175650d5"
  },
  {
   "id": "item_scroller",
@@ -126,8 +121,8 @@
  },
  {
   "id": "papillon_aircraft",
-  "version": "1.0.0",
-  "sha256": "eb60ec6ac49e3a058c2636f9e935a814047378654e8810b99d9f0073da6c79a8"
+  "version": "1.1.1",
+  "sha256": "0532d95d7132a867345b361824ba8c818ce25c9a2af14b9f509033768705fde1"
  },
  {
   "id": "papillon_compass",
@@ -171,13 +166,13 @@
  },
  {
   "id": "ench_desc",
-  "version": "1.0.5",
-  "sha256": "8d294d8e1c406b671f70a00ca69f44357fa4b93eb1a95180e3befc077f08dc05"
+  "version": "1.0.7",
+  "sha256": "646ecbe4a103f24cdd9677ca6e50e7e12c17f69b0867732f78158382776cefe9"
  },
  {
   "id": "shulkerboxtooltip_hzn",
-  "version": "1.0.3",
-  "sha256": "380bf7ebcfbc21f890716529484c20a47a0717d640927d888dfe8a592a04a9dc"
+  "version": "1.0.5",
+  "sha256": "c932eff0c0ce4052e168c096f42e8810c55f56d95724a20654fc335e0c5e39a9"
  },
  {
   "id": "smooth_swapping",
@@ -213,6 +208,26 @@
   "id": "xtonesreworked",
   "version": "1.1.1-1.21.1",
   "sha256": "5952a00793cfc9b1eb999569a3e69be7a5a1cd4e1fb6e4453e3c06ed1198ea00"
+ },
+ {
+  "id": "apotheosis",
+  "version": "1.0.0",
+  "sha256": "001877aa98e266d1ccce3f19afcf202e2b7ba5441727056cb4d8649fc8df7d5e"
+ },
+ {
+  "id": "iron_chests_next",
+  "version": "1.0.0",
+  "sha256": "4a755277dd5caec518be0ac7d69c87bc3814e14f86c06e9dcaf832a8eecb94ec"
+ },
+ {
+  "id": "dmyxs_mob_health_bars",
+  "version": "0.7.0",
+  "sha256": "424098e128935101b0d7dff26c14854992bbd197261c38b77db8605c52590bcd"
+ },
+ {
+  "id": "inventory_hud_next",
+  "version": "1.0.0",
+  "sha256": "95298252aa63fb76dbae4b7b31e692d2bb1533125756651eaab399468d5a52a2"
  },
  {
   "id": "pixel_dusk",

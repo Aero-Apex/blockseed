@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PP",
+  "PP"
+ ],
+ "key": {
+  "P": "metaseeds:tin_petal"
+ },
+ "result": {
+  "id": "vastores:tin_ingot",
+  "count": 1
+ }
+}

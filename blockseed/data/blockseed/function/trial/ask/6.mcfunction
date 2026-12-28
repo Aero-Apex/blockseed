@@ -1,4 +1,4 @@
-execute unless score #phase bs matches 17.. run return 0
+execute unless score #phase bs matches 15.. run return 0
 execute if score #trial bs matches 1.. run return run function blockseed:trial/move/0
 execute store result score #hard bs run difficulty
 execute if score #hard bs matches 0 run return run title @s actionbar {"translate": "blockseed.trial.peaceful", "color": "red"}

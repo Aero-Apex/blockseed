@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GSG",
+  "MKM",
+  "GCG"
+ ],
+ "key": {
+  "G": "minecraft:gold_ingot",
+  "S": "apotheosis:salvaging_table",
+  "M": "apotheosis:timeworn_fabric",
+  "K": "metaae2:core_2",
+  "C": "minecraft:grindstone"
+ },
+ "result": {
+  "id": "metaapotheosis:meta_salvager",
+  "count": 1
+ }
+}

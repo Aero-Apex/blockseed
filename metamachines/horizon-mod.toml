@@ -1,0 +1,14 @@
+id = "metamachines"
+name = "MetaMachines"
+version = "1.0.0"
+description = "Four big machines in one 3x3x3 frame: a Bloom Engine that makes crops grow, a forge, an ore quarry and a star reactor."
+authors = ["Aero-Apex"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "a205b975481ad029fd0da412e43188ac24429db88eb92ec3df26c4516b0ad9bc0659b01e16f56241dcf421aeafd0225af959fde0a7cf915f0e52c565d3ef9f0f"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+

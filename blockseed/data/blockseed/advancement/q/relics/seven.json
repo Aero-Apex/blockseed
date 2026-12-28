@@ -1,0 +1,95 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apotheosis"
+  }
+ ],
+ "criteria": {
+  "gem_combatant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "apotheosis:gem_combatant"
+     }
+    ]
+   }
+  },
+  "gem_guardian": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "apotheosis:gem_guardian"
+     }
+    ]
+   }
+  },
+  "gem_earth": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "apotheosis:gem_earth"
+     }
+    ]
+   }
+  },
+  "gem_brawler": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "apotheosis:gem_brawler"
+     }
+    ]
+   }
+  },
+  "gem_tyrannical": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "apotheosis:gem_tyrannical"
+     }
+    ]
+   }
+  },
+  "gem_vampiric": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "apotheosis:gem_vampiric"
+     }
+    ]
+   }
+  },
+  "gem_marksman": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "apotheosis:gem_marksman"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "apotheosis:gem_marksman"
+  },
+  "title": {
+   "translate": "blockseed.q.relics.seven"
+  },
+  "description": {
+   "translate": "blockseed.q.relics.seven.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/relics/cut"
+}

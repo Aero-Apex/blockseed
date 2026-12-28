@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SSS",
+  "PCP",
+  "L L"
+ ],
+ "key": {
+  "S": "#minecraft:wooden_slabs",
+  "P": "#minecraft:planks",
+  "C": "minecraft:honeycomb",
+  "L": "minecraft:stick"
+ },
+ "result": {
+  "id": "metabees:apiary",
+  "count": 1
+ }
+}

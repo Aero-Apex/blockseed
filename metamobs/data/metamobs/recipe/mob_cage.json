@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "BKB",
+  "ICI"
+ ],
+ "key": {
+  "I": "minecraft:iron_block",
+  "C": "metaae2:meta_crystal",
+  "B": "minecraft:iron_bars",
+  "K": "metaae2:core_2"
+ },
+ "result": {
+  "id": "metamobs:mob_cage",
+  "count": 1
+ }
+}

@@ -14,9 +14,9 @@
   "description": {
    "translate": "blockseed.q.trials.t6.text"
   },
-  "frame": "challenge",
+  "frame": "goal",
   "show_toast": false,
-  "announce_to_chat": true
+  "announce_to_chat": false
  },
  "parent": "blockseed:q/trials/t5"
 }

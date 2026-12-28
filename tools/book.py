@@ -64,7 +64,7 @@ for c in CHAPTERS:
     adv(f"q/{c['id']}/root", shown(c["icon"], tr(f"ch.{c['id']}", c["name"]), tr(f"ch.{c['id']}.text", c["line"]), background=f"minecraft:block/{c['back']}", show_toast=False, announce_to_chat=False), NO, extra=when(*cond))
     for q in c["quests"]:
         k = f"q.{c['id']}.{q['id']}"; w = when(*cond, *mods_of(q["mod"])); first = next((p for p in q["parent"].split() if "/" not in p), "root")
-        more = {"rewards": {"function": "blockseed:book/heart"}} if q["id"] == "heart" else {}
+        more = {"rewards": {"function": "blockseed:book/heart"}} if q["id"] == "heart" else {"rewards": {"function": "blockseed:book/crown"}} if (c["id"], q["id"]) == ("legend", "crown") else {}
         adv(f"q/{c['id']}/{q['id']}", shown(q["icon"], tr(k, q["title"]), tr(k + ".text", q["text"]), q["frame"], show_toast=False, announce_to_chat=q["frame"] == "challenge"), criteria(q), f"q/{c['id']}/{first}", dict(w, **more))
         adv(f"got/{c['id']}/{q['id']}", None, NO, extra=w)
 # the phases keep a tab of their own
@@ -129,7 +129,7 @@ fn("act/tune", f"""
 # --- the trials
 HALL = 21; SETS = {"chainmail": "chainmail", "iron": "iron", "diamond": "diamond", "netherite": "netherite"}
 def summon(m, x, z, boss=False):
-    tags = ["blockseed.foe"] + (["blockseed.boss"] if boss else [])
+    tags = ["blockseed.foe"] + (["blockseed.boss"] if boss is True else []) + ([f"apotheosis:boss_{m['rank']}"] if m.get("rank") else [])
     at = [("max_health", m["hp"]), ("scale", m["scale"]), ("attack_damage", m["dmg"]), ("movement_speed", m["speed"]), ("follow_range", 64), ("knockback_resistance", 0.8 if boss else None)]
     d = [f'Tags:[{",".join(json.dumps(t) for t in tags)}]', "PersistenceRequired:1b", "attributes:[" + ",".join(f'{{id:"minecraft:{k}",base:{v}d}}' for k, v in at if v) + "]"]
     if m["hp"]: d.append(f"Health:{m['hp']}f")
@@ -142,7 +142,7 @@ def summon(m, x, z, boss=False):
 import math
 LIGHT = {"red": "#ff8080", "dark_red": "#ff9a80", "blue": "#9db4ff", "dark_purple": "#dba6ff", "purple": "#dba6ff", "light_purple": "#ffa6f2", "dark_aqua": "#74e4d8"}
 def ring(n, r=13, turn=0.4): return [(r * math.cos(turn + 2 * math.pi * i / n), r * math.sin(turn + 2 * math.pi * i / n)) for i in range(n)]
-go_home = tr("trial.home", "Go Home", color="aqua", underlined=True); go_home["click_event"] = {"action": "run_command", "command": "trigger bsq set 5101"}
+tr("hall.keep", "The trial hall stays as it is"); go_home = tr("trial.home", "Go Home", color="aqua", underlined=True); go_home["click_event"] = {"action": "run_command", "command": "trigger bsq set 5101"}
 for n, (name, color, opens, waves, boss) in enumerate(TRIALS, 1):
     tr(f"trial.{n}", name)
     hue = LIGHT.get(color, color)
@@ -175,7 +175,7 @@ for n, (name, color, opens, waves, boss) in enumerate(TRIALS, 1):
       advancement grant @a[distance=..60] only blockseed:q/trials/t{n}
       scoreboard players add @a[distance=..60] bs_seeds {4 * n}
       execute as @a[distance=..60] run loot give @s loot blockseed:trial/{n}""")
-    j(D / f"loot_table/trial/{n}.json", table([("golden_apple", 1, min(4, n + 1), None), ("experience_bottle", 6 * n, 10 * n, None), ("diamond", n, 2 * n, None), ("emerald", 3 * n, 6 * n, 3), ("iron_ingot", 8 * n, 10 * n, 3), ("ender_pearl", n, 2 * n, 2)] + ([("netherite_scrap", 1, n - 1, None)] if n > 3 else []) + ([("nether_star", 1, 1, None)] if n == 6 else [])))
+    j(D / f"loot_table/trial/{n}.json", table([("golden_apple", 1, min(4, n + 1), None), ("experience_bottle", 6 * n, 10 * n, None), ("diamond", n, 2 * n, None), ("emerald", 3 * n, 6 * n, 3), ("iron_ingot", 8 * n, 10 * n, 3), ("ender_pearl", n, 2 * n, 2)] + ([("netherite_scrap", 1, n - 1, None)] if n > 3 else []) + ([("nether_star", 1, 1, None)] if n >= 6 else [])))
 fn("trial/move/0", """
   scoreboard players set #ok bs 1
   execute if score #hall bs matches 1 run return run function blockseed:trial/arrive
@@ -184,7 +184,7 @@ fn("trial/move/0", """
   execute in minecraft:overworld run forceload add -21 19979 21 20021""")
 fn("trial/arrive", """
   tag @s remove blockseed.going
-  effect give @s minecraft:resistance 5 4 true
+  execute in minecraft:overworld positioned 0 100 20000 unless entity @s[distance=..32] run effect give @s minecraft:resistance 5 4 true
   effect give @s minecraft:slow_falling 3 0 true
   execute in minecraft:overworld run tp @s 0.5 100 20015.5 180 0""")
 fn("trial/move/1", """
@@ -196,16 +196,28 @@ fn("trial/watch", """
   execute if score #there bs matches 0 run scoreboard players add #gone bs 1
   execute if score #there bs matches 1.. run scoreboard players set #gone bs 0
   execute if score #gone bs matches 8.. run return run function blockseed:trial/end
+  execute if score #there bs matches 0 run return run scoreboard players set #empty bs 0
+  execute store result score #hard bs run difficulty
+  execute if score #hard bs matches 0 run return run function blockseed:trial/calm
   bossbar set blockseed:trial players @a[distance=..60]
   execute if score #wait bs matches 1.. run return run function blockseed:trial/pause
+  function blockseed:isle/angry
+  execute if score #trial bs matches 9 run function blockseed:trial/storm
   execute store result score #foes bs if entity @e[tag=blockseed.foe,distance=..90]
   execute if score #wave bs matches 1..3 store result bossbar blockseed:trial value run scoreboard players get #foes bs
   execute if score #wave bs matches 4 store result bossbar blockseed:trial value run data get entity @e[tag=blockseed.boss,limit=1,distance=..90] Health
   execute as @e[tag=blockseed.foe,distance=..90] at @s unless entity @s[x=-20,y=99,z=19980,dx=40,dy=12,dz=40] run tp @s 0.5 101 20000.5
-  execute if score #foes bs matches 1.. run return 0
+  execute if score #foes bs matches 1.. run return run scoreboard players set #empty bs 0
+  scoreboard players add #empty bs 1
+  execute if score #empty bs matches ..3 run return 0
+  scoreboard players set #empty bs 0
   execute if score #wave bs matches 4.. run return run function blockseed:trial/won
-  scoreboard players set #wait bs 5
+  scoreboard players set #wait bs 2
   playsound minecraft:block.note_block.chime master @a ~ ~ ~ 1 1.4""")
+# creatures load a moment later than the land, so only the fourth empty look in a row counts as won
+fn("trial/calm", f"""
+  title @a[distance=..60] actionbar {snbt(tr("trial.calm", "The trial is over: nobody fights on Peaceful", color="red"))}
+  function blockseed:trial/end""")
 fn("trial/pause", """
   scoreboard players remove #wait bs 1
   execute if score #wait bs matches 1.. run return 0
@@ -213,6 +225,10 @@ fn("trial/pause", """
   execute store result storage blockseed:q r.n int 1 run scoreboard players get #trial bs
   execute store result storage blockseed:q r.w int 1 run scoreboard players get #wave bs
   function blockseed:trial/wave with storage blockseed:q r""")
+fn("trial/storm", """
+  execute store result score #v bs run random value 1..4
+  execute if score #v bs matches 1 at @r[distance=..60,gamemode=!spectator] run summon minecraft:lightning_bolt ~3 ~ ~-2
+  execute if score #v bs matches 2 at @r[distance=..60,gamemode=!spectator] run summon minecraft:lightning_bolt ~-3 ~ ~3""")
 fn("trial/wave", "$function blockseed:trial/$(n)/$(w)")
 won = tr("trial.won", "You won! ", color="green"); won["extra"] = [go_home]
 fn("trial/won", f"""
@@ -233,7 +249,6 @@ fn("trial/end", """
   scoreboard players set #trial bs 0
   scoreboard players set #wave bs 0
   function blockseed:trial/clean
-  kill @e[tag=blockseed.foe,distance=..90]
   schedule function blockseed:trial/sweep 30t
   bossbar set blockseed:trial players
   bossbar set blockseed:trial visible false""")
@@ -266,10 +281,10 @@ j(D / "horizon/item/heart.json", {"template": "minecraft:nether_star", "rarity":
 A_ = MOD / "assets/blockseed"
 j(A_ / "items/heart.json", {"model": {"type": "minecraft:model", "model": "blockseed:item/heart"}}); j(A_ / "models/item/heart.json", {"parent": "minecraft:item/generated", "textures": {"layer0": "blockseed:item/heart"}})
 (A_ / "textures/item").mkdir(parents=True, exist_ok=True); shutil.copy(ART / "heart.png", A_ / "textures/item/heart.png")
-big = ["extendedcrafting", "ae2_horizon", "refined_storage_horizon", "energizedpower", "transmuta", "vastdepths", "infinity_nexus_core", "silentgems", "vastores"]
+big = ["extendedcrafting", "ae2_horizon", "metaae2", "energizedpower", "vastdepths", "infinity_nexus_core", "silentgems", "vastores"]
 j(D / "recipe/heart_big.json", dict(when(*big), type="extendedcrafting:shaped_table", pattern=["GSVMUMVSG", "SEAURUAES", "VAIFBFIAV", "MUFWDWFUM", "URBDNDBRU", "MUFWDWFUM", "VAIFBFIAV", "SEAURUAES", "GSVMUMVSG"],
   key={"G": "minecraft:grass_block", "S": "silentgems:white_diamond", "V": "vastdepths:voidium_ingot", "M": "energizedpower:energized_crystal_matrix", "U": "extendedcrafting:the_ultimate_nugget", "E": "ae2:cell_component_64k", "A": "vastores:iridium_ingot",
-       "R": "refined_storage_horizon:pieza_almacen_16k", "I": "extendedcrafting:crystaltine_ingot", "F": "transmuta:dark_matter", "B": "minecraft:netherite_block", "W": "vastdepths:voidium_stellarite_alloy_ingot", "D": "transmuta:red_matter", "N": "infinity_nexus_core:infinity_component"}, result={"id": "blockseed:heart", "count": 1}))
+       "R": "metaae2:meta_crystal", "I": "extendedcrafting:crystaltine_ingot", "F": "extendedcrafting:enhanced_ender_ingot", "B": "minecraft:netherite_block", "W": "vastdepths:voidium_stellarite_alloy_ingot", "D": "minecraft:nether_star", "N": "infinity_nexus_core:infinity_component"}, result={"id": "blockseed:heart", "count": 1}))
 j(D / "recipe/heart.json", {"neoforge:conditions": [{"type": "neoforge:not", "value": {"type": "neoforge:mod_loaded", "modid": "extendedcrafting"}}], "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["GNG", "BSB", "GNG"], "key": {"G": "minecraft:grass_block", "N": "minecraft:netherite_block", "B": "minecraft:beacon", "S": "minecraft:dragon_egg"}, "result": {"id": "blockseed:heart", "count": 1}})
 # Extended Crafting's Horizon port has no recipe for its last ingot, so the pack brings one of its own
 j(D / "recipe/ultimate_ingot.json", dict(when("extendedcrafting", "vastores"), type="extendedcrafting:shaped_table", pattern=["ICGTLZANS"] * 9, key={k: f"#c:ingots/{m}" for k, m in zip("ICGTLZANS", ("iron", "copper", "gold", "tin", "lead", "zinc", "aluminum", "nickel", "silver"))}, result={"id": "extendedcrafting:the_ultimate_ingot", "count": 1}))

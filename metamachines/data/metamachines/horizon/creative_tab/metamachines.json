@@ -1,0 +1,15 @@
+{
+ "title": "itemGroup.metamachines",
+ "icon": "metamachines:bloom_engine",
+ "items": [
+  "metamachines:bloom_engine",
+  "metamachines:ember_forge",
+  "metamachines:sky_quarry",
+  "metamachines:star_reactor",
+  "metamachines:meta_frame",
+  "metamachines:meta_glass",
+  "metamachines:meta_lens",
+  "metamachines:range_card",
+  "metamachines:harvest_card"
+ ]
+}

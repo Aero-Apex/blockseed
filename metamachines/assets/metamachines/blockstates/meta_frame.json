@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "formed=no": {
+   "model": "metamachines:block/meta_frame"
+  },
+  "formed=yes": {
+   "model": "metamachines:block/meta_frame_on"
+  }
+ }
+}

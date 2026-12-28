@@ -1,0 +1,33 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:elytra",
+       "metagear:meta_chestplate",
+       "metagear:crown_of_creation"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:elytra"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.wings"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.wings.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/coral"
+}

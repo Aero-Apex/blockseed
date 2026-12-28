@@ -1,7 +1,7 @@
 id = "metagear"
 name = "MetaGear"
-version = "1.0.1"
-description = "A drill that digs 3 by 3, a blade, a magnet, and armour that lets you fly."
+version = "1.1.0"
+description = "A drill, a hammer that digs 5 by 5, a blade, a bow without arrows, a magnet, armour that lets you fly, and modules for all of it."
 authors = ["Aero-Apex"]
 license = "MIT"
 api = "0.2"
@@ -9,5 +9,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "272bff489a53ee47d6480a5ec7046ea5c7b9f0f72eeda469d19835e8949daeeb883a58cee14b34869b2f4db41b48608ec623176a3f0bc0778eb93c66ead131f1"
+sha512 = "24426c4cfc222c351e76794f1ea13116bb3f61c43072b1e17949294aac6bbf485b49011e899faeb64d75bd5678548ccc446ad54e4044fab65bdafc16880171e8"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

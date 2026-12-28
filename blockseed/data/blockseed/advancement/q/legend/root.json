@@ -1,0 +1,52 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metagear"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metapower"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaseeds"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaapotheosis"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metagear:crown_of_creation"
+  },
+  "title": {
+   "translate": "blockseed.ch.legend"
+  },
+  "description": {
+   "translate": "blockseed.ch.legend.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/gold_block",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

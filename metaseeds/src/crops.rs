@@ -1,0 +1,23 @@
+//! Written by tools/metaseeds.py from tools/resources.py.
+pub static CROPS: [(&str, &str); 20] = [
+    ("coal", "Coal"),
+    ("copper", "Copper"),
+    ("iron", "Iron"),
+    ("clay", "Clay"),
+    ("slime", "Slime"),
+    ("gold", "Gold"),
+    ("redstone", "Redstone"),
+    ("lapis", "Lapis"),
+    ("quartz", "Quartz"),
+    ("glowstone", "Glowstone"),
+    ("tin", "Tin"),
+    ("diamond", "Diamond"),
+    ("emerald", "Emerald"),
+    ("amethyst", "Amethyst"),
+    ("ender", "Ender"),
+    ("blaze", "Blaze"),
+    ("certus", "Certus"),
+    ("silver", "Silver"),
+    ("netherite", "Netherite"),
+    ("iridium", "Iridium"),
+];

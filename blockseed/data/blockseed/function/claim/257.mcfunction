@@ -1,4 +1,4 @@
-advancement grant @s only blockseed:got/blades/trident
-scoreboard players add @s bs_seeds 8
-give @s minecraft:prismarine_crystals 16
+advancement grant @s only blockseed:got/bees/copper
+scoreboard players add @s bs_seeds 4
+give @s minecraft:copper_ingot 24
 playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.5 1.6

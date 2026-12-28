@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamachines"
+  }
+ ],
+ "criteria": {
+  "iron_block": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:iron_block",
+      "count": {
+       "min": 64
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "iron_block"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_block"
+  },
+  "title": {
+   "translate": "blockseed.q.mbig.nine"
+  },
+  "description": {
+   "translate": "blockseed.q.mbig.nine.text"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mbig/forge"
+}

@@ -10,15 +10,11 @@
   },
   {
    "type": "neoforge:mod_loaded",
-   "modid": "refined_storage_horizon"
+   "modid": "metaae2"
   },
   {
    "type": "neoforge:mod_loaded",
    "modid": "energizedpower"
-  },
-  {
-   "type": "neoforge:mod_loaded",
-   "modid": "transmuta"
   },
   {
    "type": "neoforge:mod_loaded",
@@ -57,12 +53,12 @@
   "U": "extendedcrafting:the_ultimate_nugget",
   "E": "ae2:cell_component_64k",
   "A": "vastores:iridium_ingot",
-  "R": "refined_storage_horizon:pieza_almacen_16k",
+  "R": "metaae2:meta_crystal",
   "I": "extendedcrafting:crystaltine_ingot",
-  "F": "transmuta:dark_matter",
+  "F": "extendedcrafting:enhanced_ender_ingot",
   "B": "minecraft:netherite_block",
   "W": "vastdepths:voidium_stellarite_alloy_ingot",
-  "D": "transmuta:red_matter",
+  "D": "minecraft:nether_star",
   "N": "infinity_nexus_core:infinity_component"
  },
  "result": {

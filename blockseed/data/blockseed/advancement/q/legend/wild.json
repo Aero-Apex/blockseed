@@ -1,0 +1,69 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metagear"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metapower"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaseeds"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaapotheosis"
+  }
+ ],
+ "criteria": {
+  "crown_of_creation": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metagear:crown_of_creation"
+     }
+    ]
+   }
+  },
+  "heart": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "blockseed:heart"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:dragon_egg"
+  },
+  "title": {
+   "translate": "blockseed.q.legend.wild"
+  },
+  "description": {
+   "translate": "blockseed.q.legend.wild.text"
+  },
+  "frame": "challenge",
+  "show_toast": false,
+  "announce_to_chat": true
+ },
+ "parent": "blockseed:q/legend/crown"
+}

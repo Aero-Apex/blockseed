@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MXM",
+  " M "
+ ],
+ "key": {
+  "M": "metaae2:meta_crystal",
+  "X": "minecraft:ender_eye"
+ },
+ "result": {
+  "id": "metagear:module_reach",
+  "count": 1
+ }
+}

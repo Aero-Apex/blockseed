@@ -1,4 +1,4 @@
-advancement grant @s only blockseed:got/beyond/nether
+advancement grant @s only blockseed:got/bees/frost
 scoreboard players add @s bs_seeds 5
-give @s minecraft:golden_carrot 8
+give @s minecraft:blue_ice 8
 playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.5 1.6

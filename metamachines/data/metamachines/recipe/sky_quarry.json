@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FPF",
+  "DKD",
+  "FOF"
+ ],
+ "key": {
+  "F": "metamachines:meta_frame",
+  "P": "minecraft:diamond_pickaxe",
+  "D": "minecraft:diamond_block",
+  "K": "metaae2:core_3",
+  "O": "minecraft:obsidian"
+ },
+ "result": {
+  "id": "metamachines:sky_quarry",
+  "count": 1
+ }
+}

@@ -1,0 +1,3 @@
+summon minecraft:enderman ~1.1 ~ ~-3.8 {Tags:["blockseed.foe","blockseed.isle5h"],PersistenceRequired:1b,attributes:[{id:"minecraft:follow_range",base:64d}]}
+summon minecraft:wither_skeleton ~-1.1 ~ ~3.8 {Tags:["blockseed.foe","blockseed.isle5h"],PersistenceRequired:1b,attributes:[{id:"minecraft:follow_range",base:64d}],equipment:{mainhand:{id:"minecraft:diamond_sword",count:1},head:{id:"minecraft:diamond_helmet",count:1},chest:{id:"minecraft:diamond_chestplate",count:1},legs:{id:"minecraft:diamond_leggings",count:1},feet:{id:"minecraft:diamond_boots",count:1}},drop_chances:{mainhand:0f,head:0f,chest:0f,legs:0f,feet:0f}}
+playsound minecraft:entity.evoker.prepare_summon hostile @a[distance=..48] ~ ~ ~ 0.6 1.3

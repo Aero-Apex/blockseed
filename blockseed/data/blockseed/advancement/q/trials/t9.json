@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:lightning_rod"
+  },
+  "title": {
+   "translate": "blockseed.q.trials.t9"
+  },
+  "description": {
+   "translate": "blockseed.q.trials.t9.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/trials/t8"
+}

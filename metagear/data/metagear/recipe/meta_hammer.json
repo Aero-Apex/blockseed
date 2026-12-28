@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "NDN",
+  "NKN",
+  " B "
+ ],
+ "key": {
+  "N": "minecraft:netherite_ingot",
+  "D": "metagear:meta_drill",
+  "K": "metaae2:core_4",
+  "B": "minecraft:blaze_rod"
+ },
+ "result": {
+  "id": "metagear:meta_hammer",
+  "count": 1
+ }
+}

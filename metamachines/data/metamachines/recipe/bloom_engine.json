@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FHF",
+  "BKB",
+  "FCF"
+ ],
+ "key": {
+  "F": "metamachines:meta_frame",
+  "H": "minecraft:hay_block",
+  "B": "minecraft:bone_block",
+  "K": "metaae2:core_1",
+  "C": "minecraft:composter"
+ },
+ "result": {
+  "id": "metamachines:bloom_engine",
+  "count": 1
+ }
+}

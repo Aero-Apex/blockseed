@@ -8,20 +8,21 @@ use mod_api::{ClientHost, DrawContext, Text};
 use std::collections::{HashMap, HashSet};
 
 #[derive(Clone, Copy, PartialEq, Debug)]
-pub enum Page { Quests, Shop, Upgrades, Orders, Trials, Settings }
-const PAGES: [(Page, &str, &str); 6] = [
+pub enum Page { Quests, Shop, Upgrades, Orders, Trials, Isles, Settings }
+const PAGES: [(Page, &str, &str); 7] = [
     (Page::Quests, "quests", "minecraft:writable_book"),
     (Page::Shop, "shop", "minecraft:emerald"),
     (Page::Upgrades, "upgrades", "minecraft:grass_block"),
     (Page::Orders, "orders", "minecraft:paper"),
     (Page::Trials, "trials", "minecraft:iron_sword"),
+    (Page::Isles, "isles", "minecraft:elytra"),
     (Page::Settings, "settings", "minecraft:comparator"),
 ];
 
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub enum Hit {
     Cover, Page(Page), Chapter(u8), Quest(u16), Map, Close, Shut, Claim(u16), ClaimAll(i16), Pick(u8), Pin(u16),
-    Jump(u16), Zoom(i8), Find, Found(u16), Buy(u16), Shelf(u8), Raise(u8), Deliver(u8), Skip(u8), Trial(u8),
+    Jump(u16), Zoom(i8), Find, Found(u16), Buy(u16), Shelf(u8), Raise(u8), Deliver(u8), Skip(u8), Trial(u8), Isle(u8),
     Hall, Home, Switch(u8), Tune(u8), Side, Thing(&'static str), Field,
 }
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Debug)]
@@ -218,6 +219,7 @@ impl Book {
                     Page::Upgrades => self.upgrades(d, host, state, inner),
                     Page::Orders => self.orders(d, host, state, inner),
                     Page::Trials => self.trials(d, host, state, inner),
+                    Page::Isles => self.isles(d, host, state, inner),
                     _ => self.settings(d, host, state, inner),
                 }
             }
@@ -251,7 +253,7 @@ impl Book {
         for (page, key, icon) in PAGES.iter().rev() {
             let name = self.say(host, match *key {
                 "quests" => "page.quests", "shop" => "page.shop", "upgrades" => "page.upgrades",
-                "orders" => "page.orders", "trials" => "page.trials", _ => "page.settings",
+                "orders" => "page.orders", "trials" => "page.trials", "isles" => "page.isles", _ => "page.settings",
             });
             let on = self.page == *page;
             let tw = if wide || on { d.text_width(&name) + 25.0 } else { 20.0 };
@@ -265,6 +267,7 @@ impl Book {
             else if hot { self.tip = vec![(name, INK)]; }
             let mark = match page {
                 Page::Trials => state.trial > 0,
+                Page::Isles => ISLES.iter().any(|i| state.phase >= i.opens && !bit(&state.done, i.quest as usize)),
                 Page::Orders => state.orders.iter().any(|o| o.wait == 0 && self.count(host, ORDERS[o.order as usize].item) >= o.count as u32),
                 _ => false,
             };
@@ -971,6 +974,55 @@ impl Book {
         let _ = d.pop_clip();
     }
 
+    fn isles(&mut self, d: &mut dyn DrawContext, host: &dyn ClientHost, state: &State, page: Rect) {
+        let [x, y, w, h] = page;
+        let mut top = self.heading(d, host, "page.isles", "isle.line", [x, y, if state.away { w - 70.0 } else { w }, h]);
+        if state.away {
+            let t = self.say(host, "isle.home");
+            let bw = d.text_width(&t) + 14.0;
+            self.button(d, [x + w - bw, y, bw, 16.0], &t, 0xFF6F_C3FF, Some(Hit::Home));
+        }
+        top += 1.0;
+        let columns = if w > 560.0 { 3.0 } else { 2.0 };
+        let cw = ((w + 5.0) / columns - 5.0).floor();
+        let tall = 74.0;
+        let view = [x, top, w, h - (top - y)];
+        let Some(from) = self.scroll(d, view, (ISLES.len() as f32 / columns).ceil() * (tall + 5.0)) else { return };
+        for (n, isle) in ISLES.iter().enumerate() {
+            let rect = [x + (n as f32 % columns) * (cw + 5.0), from + (n as f32 / columns).floor() * (tall + 5.0), cw, tall];
+            let shut = state.phase < isle.opens;
+            let (been, won) = (bit(&state.done, isle.quest as usize), bit(&state.done, isle.won as usize));
+            let color = if shut { DIM } else { isle.color };
+            panel(d, rect, PANEL, mix(LINE, color, 0.5));
+            // The island floats in a strip of its own sky.
+            let sky = [rect[0] + 1.0, rect[1] + 1.0, 88.0, tall - 2.0];
+            d.fill_gradient(sky, if shut { 0xFF1A_2027 } else { mix(0xFF2B_4C7E, color, 0.12) }, if shut { PANEL } else { mix(0xFF7F_B4E6, color, 0.2) });
+            let bob = if shut { 0.0 } else { (self.time * 1.1 + n as f32 * 1.7).sin() * 1.6 };
+            d.sprite(&format!("blockseed:isle/{}", isle.id), [0.0, 0.0, 84.0, 64.0], [sky[0] + 2.0, sky[1] + 4.0 + bob, 84.0, 64.0], if shut { Some(0xFF11_161C) } else { None });
+            let (left, room) = (rect[0] + 95.0, cw - 101.0);
+            let name = fit(d, &word(host, &format!("isle.{}", isle.id)), room - if won { 12.0 } else { 0.0 });
+            d.text(&name, [left, rect[1] + 7.0], if shut { DIM } else { INK }, false);
+            if won { check(d, [rect[0] + cw - 9.0, rect[1] + 10.0], 1.5); }
+            let about = word(host, &format!("isle.{}.text", isle.id));
+            for (i, l) in wrap(d, &about, room / 0.8).iter().take(2).enumerate() { d.text_scaled(l, [left, rect[1] + 18.0 + 8.0 * i as f32], SOFT, false, 0.8); }
+            let boss = fit(d, &fill_in(&self.say(host, "trial.boss"), &[&word(host, &format!("boss.{}", isle.boss_name))]), room / 0.8);
+            d.text_scaled(&boss, [left, rect[1] + 36.0], if shut { DIM } else { mix(INK, color, 0.6) }, false, 0.8);
+            let b = [left, rect[1] + tall - 21.0, room, 16.0];
+            if shut {
+                let phase = word(host, &format!("phase.{}", PHASES[isle.opens as usize].id));
+                let line = fill_in(&self.say(host, "opens"), &[&phase]);
+                self.button(d, b, &line, DIM, None);
+                continue;
+            }
+            let wait = state.isles.get(n).copied().unwrap_or(0);
+            let line = match wait { 0 => self.say(host, "isle.ready"), 255 => self.say(host, "isle.fight"), m => fill_in(&self.say(host, "isle.soon"), &[&m.to_string()]) };
+            if been { let line = fit(d, &line, room / 0.8); d.text_scaled(&line, [left, rect[1] + 45.0], if wait == 0 { GOLD } else { DIM }, false, 0.8); }
+            let label = self.say(host, if been { "isle.go" } else { "isle.first" });
+            self.button(d, b, &label, isle.color, Some(Hit::Isle(n as u8)));
+        }
+        let _ = d.pop_clip();
+    }
+
     fn settings(&mut self, d: &mut dyn DrawContext, host: &dyn ClientHost, state: &State, page: Rect) {
         let [x, y, w, h] = page;
         let top = self.heading(d, host, "page.settings", "set.line", page);
@@ -1054,6 +1106,7 @@ impl Book {
             Some(Hit::Deliver(n)) => self.act(act::DELIVER, n as i32, 0),
             Some(Hit::Skip(n)) => { click(0.9); self.act(act::SKIP, n as i32, 0); }
             Some(Hit::Trial(n)) => { click(0.8); self.act(act::TRIAL, n as i32, 0); self.close = true; }
+            Some(Hit::Isle(n)) => { click(0.8); self.act(act::ISLE, n as i32, 0); self.close = true; }
             Some(Hit::Hall) => { self.act(act::HALL, 0, 0); self.close = true; }
             Some(Hit::Home) => { self.act(act::HOME, 0, 0); self.close = true; }
             Some(Hit::Switch(n)) => { click(1.1); self.act(act::SWITCH, n as i32, 0); }

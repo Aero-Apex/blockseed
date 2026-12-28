@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:waxed_weathered_cut_copper"
+  },
+  "title": {
+   "translate": "blockseed.q.islands.rustworks"
+  },
+  "description": {
+   "translate": "blockseed.q.islands.rustworks.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/islands/honeyfall"
+}

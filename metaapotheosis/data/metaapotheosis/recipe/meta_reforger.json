@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GSG",
+  "MKM",
+  "GCG"
+ ],
+ "key": {
+  "G": "minecraft:gold_block",
+  "S": "apotheosis:simple_reforging_table",
+  "M": "apotheosis:luminous_crystal_shard",
+  "K": "metaae2:core_3",
+  "C": "minecraft:anvil"
+ },
+ "result": {
+  "id": "metaapotheosis:meta_reforger",
+  "count": 1
+ }
+}

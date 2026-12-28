@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " E ",
+  "CSC",
+  " E "
+ ],
+ "key": {
+  "E": "minecraft:ender_pearl",
+  "C": "metaae2:meta_crystal",
+  "S": "metaae2:speed_card"
+ },
+ "result": {
+  "id": "metamachines:range_card",
+  "count": 1
+ }
+}

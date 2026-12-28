@@ -1,0 +1,28 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metabees"
+  }
+ ],
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "metabees:diamond_bee"
+  },
+  "title": {
+   "translate": "blockseed.ch.metab"
+  },
+  "description": {
+   "translate": "blockseed.ch.metab.text"
+  },
+  "frame": "task",
+  "background": "minecraft:block/yellow_glazed_terracotta",
+  "show_toast": false,
+  "announce_to_chat": false
+ }
+}

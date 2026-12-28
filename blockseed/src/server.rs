@@ -55,6 +55,7 @@ pub fn ask(player: u128, act: Act) {
         s.jobs.push((player, act));
     }
 }
+pub fn forget() { *server() = Server::default(); }
 pub fn leave(player: u128) {
     let mut s = server();
     s.books.remove(&player);
@@ -177,12 +178,15 @@ fn read(host: &mut dyn ServerHost, s: &mut Server, player: PlayerRef) {
             Some(Tag::IntArray(v)) => v.clone(),
             _ => vec![],
         };
-        let (pins, orders, delivered) = (ints("pins"), ints("orders"), ints("delivered"));
+        let (pins, orders, delivered, waits) = (ints("pins"), ints("orders"), ints("delivered"), ints("waits"));
+        let now = s.clock / 20;
         if let Some(book) = s.books.get_mut(&id) {
             book.state.pins = pins.iter().filter(|p| (**p as usize) < QUESTS.len()).map(|p| *p as u16).collect();
             book.state.delivered = delivered.first().copied().unwrap_or(0);
             book.orders = orders.chunks_exact(3).filter(|o| (o[0] as usize) < ORDERS.len())
-                .map(|o| (o[0] as u16, o[1] as u16, o[2] as u16, 0)).collect();
+                .map(|o| (o[0] as u16, o[1] as u16, o[2] as u16, 0))
+                // A place that was empty stays empty for its time: leaving the world brings no new orders.
+                .chain(waits.iter().map(|w| (0, 0, 0, now + i64::from((*w).clamp(1, WAIT as i32))))).take(BOARD).collect();
         }
     }
     if let Some(book) = s.books.get_mut(&id) {
@@ -190,13 +194,15 @@ fn read(host: &mut dyn ServerHost, s: &mut Server, player: PlayerRef) {
     }
 }
 
-fn keep(host: &mut dyn ServerHost, book: &Book, player: u128) {
+fn keep(host: &mut dyn ServerHost, book: &Book, player: u128, now: i64) {
+    let waits = book.orders.iter().filter(|o| o.3 != 0).map(|o| (o.3 - now).clamp(1, WAIT) as i32).collect();
     let orders = book.orders.iter().filter(|o| o.3 == 0).flat_map(|o| [o.0 as i32, o.1 as i32, o.2 as i32]).collect();
     let pins = book.state.pins.iter().map(|p| *p as i32).collect();
     let notes: Compound = [
         ("pins".into(), Tag::IntArray(pins)),
         ("orders".into(), Tag::IntArray(orders)),
         ("delivered".into(), Tag::IntArray(vec![book.state.delivered])),
+        ("waits".into(), Tag::IntArray(waits)),
     ].into();
     let _ = NOTES.set(host, Holder::Player(player), notes);
 }
@@ -233,7 +239,9 @@ fn show(host: &mut dyn ServerHost, s: &mut Server, player: PlayerRef, world: boo
         levels: UPGRADES.iter().map(|u| score(host, &format!("#{}", u.id), "bs").clamp(0, 9) as u8).collect(),
         sets: ["#still", "#calm"].iter().map(|k| score(host, k, "bs") == 1).collect(),
         tune: score(host, "#tune", "bs").clamp(-1, 200).wrapping_add(1) as u8,
-        trial: score(host, "#trial", "bs").clamp(0, 9) as u8,
+        trial: score(host, "#trial", "bs").clamp(0, 99) as u8,
+        isles: crate::isles::waits(host),
+        away: crate::isles::away(host, player),
         in_hall: in_hall(host, player),
         ..Default::default()
     };
@@ -250,7 +258,7 @@ fn show(host: &mut dyn ServerHost, s: &mut Server, player: PlayerRef, world: boo
     };
     if !book.noted {
         book.noted = true;
-        keep(host, book, id);
+        keep(host, book, id, now);
     }
     if book.sent.as_ref() != Some(&book.state)
         && let Some(view) = VIEW.get()
@@ -305,8 +313,10 @@ fn obey(host: &mut dyn ServerHost, player: PlayerRef, act: &Act) {
             }
         }
         act::RAISE if at < UPGRADES.len() => { run_as(host, id, &format!("act/raise/{at}")); }
-        act::TRIAL if (1..=6).contains(&n) => { run_as(host, id, &format!("trial/ask/{n}")); }
-        act::HALL => { run_as(host, id, "trial/move/0"); }
+        act::ISLE => crate::isles::go(host, player, at),
+        act::TRIAL if (1..=crate::data::TRIALS.len() as i32).contains(&n) => { run_as(host, id, &format!("trial/ask/{n}")); }
+        // Whoever is there already gets no second helping of the safety that comes with arriving.
+        act::HALL if !in_hall(host, player) => { run_as(host, id, "trial/move/0"); }
         act::HOME => { run_as(host, id, "trial/move/1"); }
         act::SWITCH if at < 3 => { run_as(host, id, &format!("act/switch/{at}")); }
         act::TUNE if at < 32 => { run_as(host, id, &format!("act/tune {{n:{n}}}")); }
@@ -327,7 +337,7 @@ fn obey(host: &mut dyn ServerHost, player: PlayerRef, act: &Act) {
         act::SKIP if at < BOARD => {
             let mut s = server();
             let due = s.clock / 20 + WAIT / 2;
-            if let Some(o) = s.books.get_mut(&id).and_then(|b| b.orders.get_mut(at)) && o.3 == 0 { o.3 = due; }
+            if let Some(book) = s.books.get_mut(&id) && let Some(o) = book.orders.get_mut(at) && o.3 == 0 { o.3 = due; book.noted = false; }
         }
         _ => {}
     }

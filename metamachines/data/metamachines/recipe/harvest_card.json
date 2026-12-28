@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " H ",
+  "CSC",
+  " E "
+ ],
+ "key": {
+  "H": "minecraft:diamond_hoe",
+  "C": "metaae2:meta_crystal",
+  "S": "metaae2:speed_card",
+  "E": "minecraft:emerald"
+ },
+ "result": {
+  "id": "metamachines:harvest_card",
+  "count": 1
+ }
+}

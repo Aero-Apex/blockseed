@@ -1,0 +1,51 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2_horizon"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metaae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "metamobs"
+  }
+ ],
+ "criteria": {
+  "metamobs:mob_cage": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "metamobs:mob_cage",
+      "count": {
+       "min": 4
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "metamobs:mob_cage"
+  ]
+ ],
+ "display": {
+  "icon": {
+   "id": "metamobs:mob_cage"
+  },
+  "title": {
+   "translate": "blockseed.q.mkeep.four"
+  },
+  "description": {
+   "translate": "blockseed.q.mkeep.four.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/mkeep/cards"
+}

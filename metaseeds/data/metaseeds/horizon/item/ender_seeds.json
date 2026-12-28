@@ -1,0 +1,6 @@
+{
+ "template": "minecraft:wheat_seeds",
+ "max_stack_size": 64,
+ "rarity": "rare",
+ "block": "metaseeds:ender_crop"
+}

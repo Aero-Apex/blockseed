@@ -1,0 +1,14 @@
+id = "metaseeds"
+name = "MetaSeeds"
+version = "1.0.0"
+description = "Twenty crops that grow metals, gems and crystals on ordinary farmland, and a Creative Seed that is all of them."
+authors = ["Aero-Apex"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "3d7a8e833eafe6abc71cdedc571f5470a7dafb0d9b3208b629591767bac24eba73d346f6db3e9ebe424940f146cd2916a7ac4d915a7ca987ac38de3aed917731"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+

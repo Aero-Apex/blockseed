@@ -1,0 +1,49 @@
+{
+ "variants": {
+  "facing=north,honey=none": {
+   "model": "metabees:block/meta_apiary"
+  },
+  "facing=north,honey=some": {
+   "model": "metabees:block/meta_apiary_some"
+  },
+  "facing=north,honey=full": {
+   "model": "metabees:block/meta_apiary_full"
+  },
+  "facing=east,honey=none": {
+   "model": "metabees:block/meta_apiary",
+   "y": 90
+  },
+  "facing=east,honey=some": {
+   "model": "metabees:block/meta_apiary_some",
+   "y": 90
+  },
+  "facing=east,honey=full": {
+   "model": "metabees:block/meta_apiary_full",
+   "y": 90
+  },
+  "facing=south,honey=none": {
+   "model": "metabees:block/meta_apiary",
+   "y": 180
+  },
+  "facing=south,honey=some": {
+   "model": "metabees:block/meta_apiary_some",
+   "y": 180
+  },
+  "facing=south,honey=full": {
+   "model": "metabees:block/meta_apiary_full",
+   "y": 180
+  },
+  "facing=west,honey=none": {
+   "model": "metabees:block/meta_apiary",
+   "y": 270
+  },
+  "facing=west,honey=some": {
+   "model": "metabees:block/meta_apiary_some",
+   "y": 270
+  },
+  "facing=west,honey=full": {
+   "model": "metabees:block/meta_apiary_full",
+   "y": 270
+  }
+ }
+}

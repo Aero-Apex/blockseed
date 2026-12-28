@@ -1,0 +1,3 @@
+summon minecraft:bee ~4.0 ~ ~0.0 {Tags:["blockseed.foe","blockseed.isle0h"],PersistenceRequired:1b,attributes:[{id:"minecraft:max_health",base:6d},{id:"minecraft:scale",base:1.3d},{id:"minecraft:attack_damage",base:1d},{id:"minecraft:follow_range",base:64d}],Health:6f}
+summon minecraft:bee ~-4.0 ~ ~0.0 {Tags:["blockseed.foe","blockseed.isle0h"],PersistenceRequired:1b,attributes:[{id:"minecraft:max_health",base:6d},{id:"minecraft:scale",base:1.3d},{id:"minecraft:attack_damage",base:1d},{id:"minecraft:follow_range",base:64d}],Health:6f}
+playsound minecraft:entity.evoker.prepare_summon hostile @a[distance=..48] ~ ~ ~ 0.6 1.3

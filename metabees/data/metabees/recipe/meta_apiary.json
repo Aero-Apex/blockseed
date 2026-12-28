@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "IHI",
+  "MAM",
+  "ICI"
+ ],
+ "key": {
+  "I": "minecraft:iron_block",
+  "H": "minecraft:honey_block",
+  "A": "metabees:apiary",
+  "C": "metaae2:core_1",
+  "M": "metaae2:meta_crystal"
+ },
+ "result": {
+  "id": "metabees:meta_apiary",
+  "count": 1
+ }
+}

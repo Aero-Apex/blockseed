@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "metaapotheosis:block/meta_reforger"
+  },
+  "facing=east": {
+   "model": "metaapotheosis:block/meta_reforger",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "metaapotheosis:block/meta_reforger",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "metaapotheosis:block/meta_reforger",
+   "y": 270
+  }
+ }
+}

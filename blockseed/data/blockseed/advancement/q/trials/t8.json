@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_chestplate"
+  },
+  "title": {
+   "translate": "blockseed.q.trials.t8"
+  },
+  "description": {
+   "translate": "blockseed.q.trials.t8.text"
+  },
+  "frame": "goal",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "parent": "blockseed:q/trials/t7"
+}

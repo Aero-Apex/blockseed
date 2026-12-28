@@ -1,0 +1,24 @@
+{
+ "values": [
+  "metaseeds:coal_crop",
+  "metaseeds:copper_crop",
+  "metaseeds:iron_crop",
+  "metaseeds:clay_crop",
+  "metaseeds:slime_crop",
+  "metaseeds:gold_crop",
+  "metaseeds:redstone_crop",
+  "metaseeds:lapis_crop",
+  "metaseeds:quartz_crop",
+  "metaseeds:glowstone_crop",
+  "metaseeds:tin_crop",
+  "metaseeds:diamond_crop",
+  "metaseeds:emerald_crop",
+  "metaseeds:amethyst_crop",
+  "metaseeds:ender_crop",
+  "metaseeds:blaze_crop",
+  "metaseeds:certus_crop",
+  "metaseeds:silver_crop",
+  "metaseeds:netherite_crop",
+  "metaseeds:iridium_crop"
+ ]
+}

@@ -1,0 +1,14 @@
+id = "metabees"
+name = "MetaBees"
+version = "1.0.0"
+description = "Bees that collect resources: one diamond in the Nectar Slot, and Diamond Bees bring diamond honeycomb for ever. 24 bees to catch and breed."
+authors = ["Aero-Apex"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "3af44b218c337a1865d6b96eb99c29a0775d5bfa9132a1951db0d38947363e7e645fedad4099fadc183b860867fe30f96dedf3661fcb5b87e0f39a5f43996f65"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+

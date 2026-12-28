@@ -166,7 +166,11 @@ chapter("trials", "The Trials", "trial_key", "gold", "deepslate_tiles", "Three w
  Q("t3", "bow", "Trial of Frost", "Win the third trial. It opens in the Geode phase.", "fn", "20s diamond_block totem_of_undying", "t2"),
  Q("t4", "blaze_powder", "Trial of Embers", "Win the fourth trial. It opens in the Starfall phase.", "fn", "25s netherite_ingot*2 enchanted_golden_apple", "t3", frame="goal"),
  Q("t5", "echo_shard", "Trial of Silence", "Win the fifth trial. It opens in the Starforge phase.", "fn", "35s nether_star netherite_ingot*3", "t4", frame="goal"),
- Q("t6", "nether_star", "Trial of the Star", "Win the last trial. It opens in the Wildseed phase.", "fn", "60s nether_star*3 netherite_block 500x", "t5", frame="challenge"),
+ Q("t6", "nether_star", "Trial of the Star", "Win the sixth trial. It opens in the Abyss phase.", "fn", "60s nether_star*3 netherite_block 500x", "t5", frame="goal"),
+ Q("t7", "honey_block", "Trial of Honey", "Win the seventh trial. Bees come in swarms, so bring armour and a shield. It opens in the Prism phase.", "fn", "60s nether_star*2 enchanted_golden_apple*2 500x", "t6", frame="goal"),
+ Q("t8", "netherite_chestplate", "Trial of Relics", "Win the eighth trial. Its foes wear Apotheosis gear and drop it. It opens in the Wildseed phase.", "fn", "70s nether_star*3 netherite_ingot*6 600x", "t7", frame="goal"),
+ Q("t9", "lightning_rod", "Trial of Storms", "Win the ninth trial. Keep moving: the lightning looks for you.", "fn", "80s nether_star*4 heavy_core 700x", "t8", frame="goal"),
+ Q("t10", "golden_helmet", "Trial of the Crown", "Win the last trial. Six old bosses come back, and then the one who wears the crown.", "fn", "150s netherite_block*2 nether_star*6 2000x", "t9", frame="challenge"),
 ]),
 chapter("seed", "The Seed", "blockseed:heart", "green", "mossy_stone_bricks", "What the block becomes when you look after it.", [
  Q("upgrade", "bone_meal", "Better Soil", "Buy your first upgrade for the block.", "fn", "5s bone_meal*16"),
@@ -196,7 +200,7 @@ UPGRADES = [
  ("twins", "Twin Seed", "Each level grows one more block, four steps away from the first.", [50, 100, 160], 9, "grass_block"),
 ]
 
-def mob(type, n, hp=None, hand=None, armor=None, name=None, scale=None, dmg=None, speed=None, extra=""): return dict(type=type, n=n, hp=hp, hand=hand, armor=armor, name=name, scale=scale, dmg=dmg, speed=speed, extra=extra)
+def mob(type, n, hp=None, hand=None, armor=None, name=None, scale=None, dmg=None, speed=None, extra="", rank=None): return dict(rank=rank, type=type, n=n, hp=hp, hand=hand, armor=armor, name=name, scale=scale, dmg=dmg, speed=speed, extra=extra)
 # name, colour of the bar, phase number that opens it, three waves, the boss
 TRIALS = [
  ("Trial of Roots", "green", 2, [[mob("zombie", 4)], [mob("zombie", 3), mob("spider", 3)], [mob("skeleton", 3), mob("zombie", 3, hand="iron_sword"), mob("spider", 2)]],
@@ -211,6 +215,14 @@ TRIALS = [
   mob("evoker", 1, 450, None, None, "The Listener", 1.6, None)),
  ("Trial of the Star", "yellow", 15, [[mob("piglin_brute", 6, hand="netherite_axe", armor="diamond", extra="IsImmuneToZombification:1b")], [mob("ravager", 3), mob("evoker", 3)], [mob("wither_skeleton", 8, hand="netherite_sword", armor="netherite"), mob("blaze", 6)]],
   mob("ravager", 1, 1000, None, None, "The Gardener", 1.8, 24, 0.34)),
+ ("Trial of Honey", "yellow", 16, [[mob("bee", 8, 24, scale=1.4, dmg=8)], [mob("bee", 6, 24, scale=1.4, dmg=8), mob("slime", 4, extra="Size:3")], [mob("bee", 8, 30, scale=1.6, dmg=10), mob("witch", 3), mob("bogged", 4, armor="diamond", hand="bow")]],
+  mob("bogged", 1, 1000, "bow", "netherite", "The Beekeeper", 2.0, 14, 0.33, extra="active_effects:[{id:\"minecraft:resistance\",amplifier:0b,duration:-1,show_particles:0b}]", rank="epic")),
+ ("Trial of Relics", "purple", 17, [[mob("zombie", 5, 80, "diamond_sword", "diamond", rank="uncommon")], [mob("skeleton", 5, 90, "bow", "diamond", rank="rare")], [mob("vindicator", 4, 140, "netherite_axe", "netherite", dmg=12, rank="rare"), mob("evoker", 2)]],
+  mob("vindicator", 1, 1000, "netherite_axe", "netherite", "The Collector", 1.9, 22, 0.36, extra="active_effects:[{id:\"minecraft:resistance\",amplifier:1b,duration:-1,show_particles:0b}]", rank="epic")),
+ ("Trial of Storms", "blue", 17, [[mob("breeze", 5)], [mob("breeze", 3), mob("creeper", 4, extra="powered:1b")], [mob("breeze", 5, 60), mob("stray", 5, armor="netherite")]],
+  mob("breeze", 1, 1000, None, None, "The Tempest", 2.4, None, extra="active_effects:[{id:\"minecraft:resistance\",amplifier:1b,duration:-1,show_particles:0b}]", rank="epic")),
+ ("Trial of the Crown", "red", 17, [[mob("husk", 1, 350, "iron_sword", "netherite", "Old Root", 1.6, 14), mob("vindicator", 1, 400, "iron_axe", "netherite", "Rustjaw", 1.6, 18)], [mob("stray", 1, 500, "bow", "netherite", "Whiteout", 1.7, 10, 0.33), mob("piglin_brute", 1, 600, "netherite_axe", "netherite", "The Cinder King", 1.7, 20, extra="IsImmuneToZombification:1b")], [mob("evoker", 1, 500, None, None, "The Listener", 1.6), mob("ravager", 1, 900, None, None, "The Gardener", 1.8, 26, 0.34)]],
+  mob("wither_skeleton", 1, 1000, "netherite_sword", "netherite", "The Hollow Crown", 2.6, 28, 0.36, extra="active_effects:[{id:\"minecraft:resistance\",amplifier:2b,duration:-1,show_particles:0b}]", rank="mythic")),
 ]
 
 # (item, how many, seeds, from which phase on)

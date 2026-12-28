@@ -1,6 +1,9 @@
 //! Blockseed's code: the quest book's screen, the tracker beside the crosshair and the server's
 //! side of both. The block itself, its phases and the trials are data files (tools/build.py).
 mod data;
+mod guard;
+mod hall;
+mod isles;
 mod kit;
 mod model;
 mod server;
@@ -64,7 +67,7 @@ impl Hooks for Blockseed {
             let _ = r.register_setting(SettingSpec::toggle(key, format!("blockseed.setting.{key}"), on).tooltip(format!("blockseed.setting.{key}.text")));
         }
         let mut payloads = r.payload_handlers();
-        let mut p = payloads.registrar("2");
+        let mut p = payloads.registrar("3");
         let view = p.play_to_client_typed::<State>(PayloadId("blockseed:book".into()), |state, _| {
             client().fresh = Some(state);
             Ok(())
@@ -80,8 +83,28 @@ impl Hooks for Blockseed {
     // --- the server's side ---
 
     fn server_tick(&self, host: &mut dyn ServerHost, event: &mut ServerTickEvent<'_>) {
-        if matches!(event.phase, ServerTickPhase::ServerTickEnd { .. }) { server::tick(host); }
+        match event.phase {
+            ServerTickPhase::ServerTickEnd { .. } => { server::tick(host); isles::tick(host); hall::tick(host); }
+            ServerTickPhase::ServerTickStart { .. } => guard::tick(host),
+            _ => {}
+        }
     }
+    fn block_changed_by(&self, _: &dyn LevelHost, event: &mut BlockChangedByEvent<'_>) { guard::changed(event); hall::changed(event); }
+    /// Another world may have been open before in the same game.
+    fn server_started(&self, _: &mut dyn ServerHost, _: &mut ServerStartedEvent) { server::forget(); isles::forget(); guard::forget(); hall::forget(); }
+
+    // --- the trial hall stays whole ---
+    fn right_click_block(&self, host: HostSide<'_>, event: &mut RightClickBlockEvent<'_>) -> Flow { hall::click(host, event); Flow::Continue }
+    fn right_click_item(&self, host: HostSide<'_>, event: &mut RightClickItemEvent<'_>) -> Flow { hall::click_air(host, event) }
+    fn entity_place(&self, host: &mut dyn ServerHost, event: &mut EntityPlaceEvent) -> Flow { hall::place(host, event) }
+    fn break_block(&self, host: &mut dyn ServerHost, event: &mut BreakBlockEvent<'_>) -> Flow { hall::dig(host, event) }
+    fn player_break_speed(&self, host: HostSide<'_>, event: &mut PlayerBreakSpeedEvent) -> Flow { hall::speed(host, event); Flow::Continue }
+    fn bucket_empty(&self, host: &mut dyn ServerHost, event: &mut BucketEmptyEvent<'_>) -> Flow { if host.dimension() == "minecraft:overworld" && hall::inside(event.pos, 1) { Flow::Cancel } else { Flow::Continue } }
+    fn hanging_place(&self, host: &mut dyn ServerHost, event: &mut HangingPlaceEvent<'_>) -> Flow { if host.dimension() == "minecraft:overworld" && hall::inside(event.pos, 1) { Flow::Cancel } else { Flow::Continue } }
+    fn explosion_detonate(&self, _: &mut dyn ServerHost, event: &mut ExplosionDetonateEvent<'_>) { hall::blast(event); }
+    fn entity_mob_griefing(&self, host: &dyn Host, event: &mut EntityMobGriefingEvent) { hall::grief(host, event); }
+    fn block_ignite(&self, _: &dyn LevelHost, event: &mut BlockIgniteEvent<'_>) -> Flow { hall::ignite(event) }
+
     fn player_advancement_done(&self, _: &mut dyn ServerHost, event: &mut PlayerAdvancementDoneEvent<'_>) {
         server::earned(event.player, event.advancement);
     }

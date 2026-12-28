@@ -86,13 +86,19 @@ code += static("SHELVES", "Shelf", [f"    Shelf {{ id: {rs(s[0])}, icon: {rs(mc(
 code += static("OFFERS", "Offer", [f"    Offer {{ item: {rs(mc(o[0]))}, count: {o[1]}, price: {o[2]}, shelf: {s}, opens: {o[3] if len(o) > 3 else 0}, mods: {lst(mods_of(o[4]) if len(o) > 4 else ())} }}," for s, o in OFFERS])
 code += static("UPGRADES", "Upgrade", [f"    Upgrade {{ id: {rs(u[0])}, icon: {rs(mc(u[5]))}, prices: {lst(u[3], str)}, opens: {u[4]} }}," for u in UPGRADES])
 code += static("TRIALS", "Trial", [f"    Trial {{ color: {color(t[1])}, icon: {rs(mc(next(q['icon'] for c, q in ALL if c['id'] == 'trials' and q['id'] == f't{n}')))}, boss: {rs(t[4]['name'].lower().replace(' ', '_'))}, opens: {t[2]}, quest: {NUM['trials', f't{n}']} }}," for n, t in enumerate(TRIALS, 1)])
+code += static("ISLES", "Isle", rows_i)
 code += static("ORDERS", "Order", [f"    Order {{ item: {rs(mc(o[0]))}, count: {o[1]}, seeds: {o[2]}, from: {o[3]}, mods: {lst(mods_of(o[4]) if len(o) > 4 else ())} }}," for o in ORDERS])
 code += "/// Deliveries that finish a quest.\n" + static("DELIVERIES", "(i32, &str)", [f"    ({q['id'][7:]}, {rs(c['id'] + '/' + q['id'])})," for c, q in ALL if q["id"].startswith("orders_")])
+kinds_ = []; plan_ = []
+for row in rows_:
+    _, x1, y1, z1, x2, y2, z2, b = row.split(); kinds_ += [b] * (b not in kinds_)
+    plan_.append(f"    ([{x1}, {int(y1) - 98}, {int(z1) - 20000}, {x2}, {int(y2) - 98}, {int(z2) - 20000}], {kinds_.index(b)}),")
+code += f"/// The trial hall: from, to, and which of its blocks. The last one that covers a place counts.\npub static HALL: [([i8; 6], u8); {len(plan_)}] = [\n" + "\n".join(plan_) + "\n];\npub static HALL_BLOCKS: [&str; " + f"{len(kinds_)}] = [{', '.join(rs(k) for k in kinds_)}];\n"
 (MOD / "src/data.rs").write_text(code)
 
 # --- the texts of the book's screen
 for k, v in {
-  "page.quests": "Quests", "page.shop": "Shop", "page.upgrades": "Upgrades", "page.orders": "Orders", "page.trials": "Trials", "page.settings": "Settings",
+  "page.quests": "Quests", "page.shop": "Shop", "page.upgrades": "Upgrades", "page.orders": "Orders", "page.trials": "Trials", "page.isles": "Islands", "isle.line": "Chests, wild bees, and a boss who comes back after 20 minutes. Fall off, and you wake up at home.", "isle.go": "Fly there", "isle.first": "Find it", "isle.home": "Go home", "isle.soon": "Boss back in %s min", "isle.ready": "The boss is waiting", "isle.fight": "Fighting now", "page.settings": "Settings",
   "phase_line": "%s of %s blocks to the next phase", "phase_last": "The last phase: it never ends", "phase_total": "%s blocks mined in this world",
   "state.got": "Done", "state.ready": "Reward ready", "state.open": "Open", "state.locked": "Locked", "optional": "Optional",
   "needs": "Do first", "task.one": "Get", "task.any": "Get any of these", "task.all": "Get all of these", "task.kill": "Defeat", "task.place": "Place any of these", "progress": "Progress", "reward": "Reward", "pick": "Pick one",
