@@ -1,6 +1,6 @@
 id = "metapower"
 name = "MetaPower"
-version = "1.0.0"
+version = "1.0.1"
 description = "Generators without fuel, a huge battery and the endless Creative Power block, for every machine that takes FE."
 authors = ["Aero-Apex"]
 license = "MIT"
@@ -9,5 +9,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "0a9b755f2a5ca1953cf03c5268f209ea94ac64cb7393d59501baa22fec874607ecb9ea281a7821163b53e3481d5169b59ecb22c77c683427fb81b591bb3657db"
+sha512 = "4f7fc97986608b145f6b3a0c617d90f4afe877e0b63a030a5c4c56ab9745d0489ab52eda82491ce7453d299b6de47572387f68d1cf80f26c031ec2ef8bb3da49"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

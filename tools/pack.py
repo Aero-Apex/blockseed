@@ -2,7 +2,7 @@
 """Packs dist/blockseed_pack-<version>.hpack from pack/mods.json and the built mod: python3 tools/pack.py"""
 import hashlib, json, pathlib, re, zipfile
 ROOT = pathlib.Path(__file__).resolve().parent.parent; DIST = ROOT / "dist"
-VERSION = "1.0.1"; GAME = "26.4.1"
+VERSION = "1.0.2"; GAME = "26.4.1"
 def ours(id):
     v = re.search(r'^version = "(.+)"', (ROOT / id / "horizon-mod.toml").read_text(), re.M)[1]
     return {"id": id, "version": v, "sha256": hashlib.sha256((DIST / f"{id}-{v}.hmod").read_bytes()).hexdigest()}
@@ -24,4 +24,4 @@ with zipfile.ZipFile(target, "w") as z:
         # The launcher refuses a pack that carries anything else.
         if not re.match(r"(options|horizon-graphics|horizon-extras)\.txt$|resourcepacks/[^/]+\.zip$|horizon-mods/\.horizon-mod-data/(%s)/" % "|".join(m["id"] for m in mods), name): raise SystemExit(f"{name}: not allowed in a pack")
         add(z, "overrides/" + name, f.read_text())
-print(target.name, len(mods), "mods", hashlib.sha256(target.read_bytes()).hexdigest())
+print(target.name, len(mods) - 1, "mods and a shader", hashlib.sha256(target.read_bytes()).hexdigest())

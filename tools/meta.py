@@ -1,5 +1,6 @@
 """Writes MetaAE2's data and asset files. Run after changing a recipe, a name or a picture."""
-import json, pathlib, subprocess, sys
+import json, pathlib
+import pix_blocks, pix_items
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent / "metaae2"; A = ROOT / "assets/metaae2"; D = ROOT / "data/metaae2"
 def put(path, v): path.parent.mkdir(parents=True, exist_ok=True); path.write_text(json.dumps(v, indent=1, ensure_ascii=False) + "\n")
@@ -22,10 +23,6 @@ def block(id, name, text, creative=False):
     put(D / f"horizon/block/{id}.json", {"template": "minecraft:iron_block",
         "properties": {"hardness": 3.0, "explosion_resistance": 1200.0, "sounds": "minecraft:netherite_block", "requires_tool": False, "light": 10 if creative else 4},
         "state_properties": {"facing": {"type": "enum", "values": sides}}, "default_state": {"facing": "north"}})
-    front, side = f"metaae2:block/{id}_front", f"metaae2:block/{id}_side"
-    put(A / f"models/block/{id}.json", {"parent": "minecraft:block/orientable_with_bottom", "textures": {"front": front, "side": side, "top": side, "bottom": side}} if id in TURN else
-        {"parent": "minecraft:block/cube_column", "textures": {"end": side, "side": front}} if id.startswith("vault") or creative else
-        {"parent": "minecraft:block/orientable", "textures": {"front": front, "side": side, "top": side}})
     v = {}
     for f in sides:
         m = {"model": f"metaae2:block/{id}"}
@@ -46,6 +43,9 @@ for id, name in ITEMS:
     put(D / f"horizon/item/{id}.json", {"template": "minecraft:amethyst_shard", "max_stack_size": 1 if id == "remote" else 64, "rarity": "epic" if id == "creative_core" else "rare" if id in ("core_4", "remote") else "uncommon"})
     put(A / f"models/item/{id}.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"metaae2:item/{id}"}})
     put(A / f"items/{id}.json", {"model": {"type": "minecraft:model", "model": f"metaae2:item/{id}"}})
+pix_blocks.make("metaae2", A, [i for i, *_ in VAULTS + WORKS])
+for id, draw in pix_items.ITEMS.items(): pix_items.save(A / f"textures/item/{id}.png", draw())
+pix_items.main()
 every = [i for i, *_ in VAULTS + WORKS + ITEMS]
 put(D / "horizon/creative_tab/metaae2.json", {"title": "itemGroup.metaae2", "icon": "metaae2:creative_items", "items": [f"metaae2:{i}" for i in every]})
 put(ROOT / "data/minecraft/tags/block/mineable/pickaxe.json", {"values": [f"metaae2:{i}" for i, *_ in VAULTS + WORKS]})
@@ -75,5 +75,4 @@ shaped("port", ["ICI", "HKH", "IEI"], I="iron_ingot", C="meta_crystal", H="hoppe
 shaped("remote", [" W ", "CKC", " C "], W="ae2:wireless_receiver", C="meta_crystal", K="core_2")
 
 put(A / "lang/en_us.json", {**json.loads((HERE / "meta_lang.json").read_text()), **lang} if (HERE / "meta_lang.json").exists() else lang)
-if "noart" not in sys.argv: subprocess.run([sys.executable, str(HERE / "meta_art.py")], check=True)
 print("metaae2:", sum(1 for p in ROOT.rglob("*") if p.is_file() and p.suffix in (".json", ".png") and "target" not in p.parts and ".horizon" not in p.parts), "files")

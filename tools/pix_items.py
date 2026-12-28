@@ -1,0 +1,408 @@
+"""The items of MetaAE2 and MetaGear, and Blockseed's own two pictures."""
+from pix import *
+RAINBOW = [(255, 92, 104), (255, 168, 64), (255, 226, 84), (92, 222, 110), (64, 188, 250), (168, 108, 250)]
+
+CRYSTAL = """
+................
+.........aa.....
+........aeca....
+.......afdcba...
+......afedccba..
+......aeedccba..
+..a...aeedccba..
+.aea..aeedccba..
+afdba.aeedccba..
+aedba.aeedccba..
+aedba.aeedccbaa.
+aedcbaaeedcbaeda
+.aedbaaeedcbaeca
+.aaedbaaedcbaeba
+...aabaaacbaaba.
+.......aaaaaaa.."""
+GEM = """
+..EEDD..
+.EFFEDD.
+EFFEDDDC
+EFEDDDCC
+EEDDDCCB
+DDDDCCCB
+.DDCCCB.
+..CCBB.."""
+CORE = """
+..000000000000..
+.05444444444430.
+0543333333333320
+0432200000022310
+0432xxxxxxxx2310
+043xxxxxxxxxx310
+043xxxxxxxxxx310
+043xxxxxxxxxx310
+043xxxxxxxxxx310
+043xxxxxxxxxx310
+043xxxxxxxxxx310
+0432xxxxxxxx2310
+0432233333322310
+0322222222222110
+.02111111111110.
+..000000000000.."""
+GOLDEN = str.maketrans("012345", "gghijk")
+def core(n):
+    a = art(CORE.translate(GOLDEN) if n == 0 else CORE)
+    if n: return over(over(a, art("BDDB\nBCCB", TIER[n], 4), 6, 1), art(GEM, TIER[n], 8), 4, 4)
+    # the last one: every colour at once
+    g = [list(r) for r in art(GEM, TIER[1], 8)]
+    for y in range(8):
+        for x in range(8):
+            if g[y][x][3]:
+                c = RAINBOW[min(5, (x + y) * 6 // 15)]; v = {"F": .7, "E": .3, "D": 0, "C": -.1, "B": -.25}[GEM.split()[y][x]]
+                g[y][x] = (*(int(p + (255 - p) * v) if v > 0 else int(p * (1 + v)) for p in c), 255)
+    return over(a, g, 4, 4)
+REMOTE = """
+...........aa...
+..........adea..
+..........acda..
+...0000000030...
+..054444444430..
+..04aaaaaaaa20..
+..04abbbbbca20..
+..04abfbbfca20..
+..04abbeebca20..
+..04abccccda20..
+..04aaaaaaaa20..
+..043333333320..
+..04j4d4d4Q320..
+..043333333210..
+..032222222110..
+...0000000000..."""
+CARD = """
+................
+.00000000000000.
+.05444444444430.
+.04xxxxxxxxxx20.
+.04xjjxxjjxxx20.
+.04xxjjxxjjxx20.
+.04xxxkjxxkjx20.
+.04xxjixxjixx20.
+.04xiixxiixxx20.
+.04xxxxxxxxxx20.
+.04333333333210.
+.03222222222110.
+.00000000000000.
+..gkgkgkgkgkgg..
+..gigigigigigh..
+..gggggggggggg.."""
+BLADE = """
+.............aaa
+............afea
+...........affea
+..........afeda.
+.........afeda..
+........afeda...
+.......afeda....
+.00...afeda.....
+.040.afeda......
+.0430eeda.......
+..043jda........
+...0j330........
+..qs00430.......
+.qsr0.0430......
+0j30...000......
+000............."""
+def drill():
+    """Lies along the diagonal: handle, motor with a window, gold collar, and a cone with a spiral groove."""
+    rows = [["."] * 16 for _ in range(16)]
+    for y in range(16):
+        for x in range(16):
+            s, t = x - y, x + y - 15     # along the drill, and across it
+            wide = 1 if s < -8 else 3 if s < -2 else 4 if s < 0 else (15 - s) * .34 if s < 14 else -1
+            if abs(t) > wide or s < -12: continue
+            k = 0 if t < -wide * .4 else 1 if t < wide * .3 else 2 if t < wide * .75 else 3
+            rows[y][x] = "srrq"[k] if s < -8 else "dcbb"[k] if s in (-6, -5) else "4321"[k] if s < -2 else "kjih"[k] if s < 0 else "dcba"[k] if s % 5 in (3, 4) else "5432"[k]
+    out = [r[:] for r in rows]
+    for y in range(16):
+        for x in range(16):
+            if rows[y][x] == ".":
+                near = [rows[b][a] for a, b in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)) if 0 <= a < 16 and 0 <= b < 16 and rows[b][a] != "."]
+                if near: out[y][x] = "q" if near[0] in "qrs" else "g" if near[0] in "ghijk" else "0"
+    return art("\n".join(map("".join, out)))
+MAGNET = """
+................
+.00000..
+.05430..
+.05430..
+.00000..
+.aeeca..
+.aedca..
+.aedca..
+.aedca..
+.aedca..
+.aedcaaa
+.aeddccc
+..aedddd
+..aacddd
+....aacc
+......aa"""
+HELMET = """
+........
+.....000
+...00544
+..05544d
+.054443d
+.054433c
+.0443333
+.0400000
+.040deef
+.040bcdd
+.0430000
+.0443323
+.0433201
+..043201
+...00000
+........"""
+CHEST = """
+........
+..0000..
+.0544430
+05444433
+05443334
+04304433
+0430433a
+02203dde
+00003dcd
+...0433a
+...04333
+...0bccd
+...04332
+...04322
+...03222
+...00000"""
+LEGS = """
+........
+...00000
+..054444
+..0333gj
+..0444gi
+..044332
+..044320
+..04432.
+..0dea0.
+..0cdb0.
+..04320.
+..04320.
+..04320.
+..03220.
+..00000.
+........"""
+BOOTS = """
+........
+........
+........
+..0000..
+.054430.
+.044320.
+.0dea20.
+.0cdb20.
+.044320.
+.044320.
+0544320.
+0443220.
+0322220.
+0dccbb0.
+0000000.
+........"""
+HEART = """
+....ll....lll...
+...lnol..lonnl..
+...lmnnllnnmml..
+....lmmnmmmll...
+.....llmmll.....
+...gggjmkggg....
+..gkkjjjjjjig...
+.gkkjQQjQQjiig..
+.gkjQSRQRRQiig..
+.gjjQRRRRRQiig..
+.gjjQRRRRPQihg..
+.gjijQRRPQiihg..
+.gijijQPQiihg...
+..giiijQiihhg...
+...gghhhhhgg....
+.....ggggg......"""
+SEED = """
+..ll.ll..
+.lnolonl.
+..lmnml..
+.ggkjigg.
+gkkjjjiig
+gkjQjQihg
+gjiQRQihg
+.giiQihg.
+..ggggg.."""
+# --- the armour as it is worn: every side of every part, 64 by 32 --------------------------------------------
+def pair(text, shade=False): return mirror(text, shade).split()
+FACE = pair("""
+544d
+433d
+333c
+1000
+0dee
+1000
+4321
+3221""")
+CHEEK = """
+44444443
+43333332
+43222232
+432bb232
+432dc232
+43222232
+43333332
+22222221""".split()
+NAPE = pair("""
+4444
+4333
+3111
+4333
+3111
+4333
+3333
+2222""")
+CROWN = pair("""
+433d
+433d
+433d
+433d
+433d
+433d
+433d
+433d""")
+CHESTW = pair("""
+4430
+4443
+4433
+433b
+33bd
+433b
+4333
+bccd
+1111
+4332
+4332
+3222""")
+WINGS = pair("""
+4433
+4111
+41dc
+41cb
+41cb
+4111
+4333
+bccc
+1111
+4333
+4333
+3222""")
+RIBS = """
+4433
+4332
+3111
+4332
+3111
+4332
+3221
+cccc
+1111
+4332
+4332
+2222""".split()
+COLLAR = pair("""
+4430
+4300
+4300
+4433""")
+ARM = """
+5443
+4332
+4332
+cccb
+1111
+3222
+3222
+4332
+4dc2
+4332
+2221
+....""".split()
+CAP = """
+5444
+4dc3
+4cb3
+3332""".split()
+BOOT = """
+....
+....
+....
+....
+....
+....
+4433
+dccb
+4332
+4332
+4332
+cbbb""".split()
+SOLE = ["1111"] * 4
+THIGH = """
+4433
+4332
+4332
+4332
+cddc
+1111
+4433
+4332
+3322
+....
+....
+....""".split()
+BELT = pair("""
+....
+....
+....
+....
+....
+....
+....
+4444
+333j
+333i
+2222
+....""")
+BELTBACK = [r.replace("j", "3").replace("i", "3").replace("h", "2") for r in BELT]
+BELTSIDE = [r[:4] for r in BELTBACK]
+def sheet(*parts):
+    out = [["."] * 64 for _ in range(32)]
+    def put(rows, x, y):
+        for j, r in enumerate(rows or []):
+            for i, c in enumerate(r): out[y + j][x + i] = c
+    for x, y, w, h, d, front, back, side, top, bottom in parts:
+        put(top, x + d, y); put(bottom, x + d + w, y); put(side, x, y + d); put(front, x + d, y + d); put([r[::-1] for r in side], x + d + w, y + d); put(back, x + 2 * d + w, y + d)
+    return art("\n".join(map("".join, out)), w=64)
+def worn():
+    """The sheet for helmet, chestplate and boots, and the one for the leggings."""
+    return (sheet((0, 0, 8, 8, 8, FACE, NAPE, CHEEK, CROWN, None), (16, 16, 8, 12, 4, CHESTW, WINGS, RIBS, COLLAR, None), (40, 16, 4, 12, 4, ARM, ARM, ARM, CAP, None), (0, 16, 4, 12, 4, BOOT, BOOT, BOOT, None, SOLE)),
+            sheet((0, 16, 4, 12, 4, THIGH, THIGH, THIGH, None, None), (16, 16, 8, 12, 4, BELT, BELTBACK, BELTSIDE, None, None)))
+
+def boots(): return art("\n".join(r + "".join(reversed(r)) for r in BOOTS.split()))
+ITEMS = {"meta_crystal": lambda: art(CRYSTAL), **{f"core_{i}": (lambda i=i: core(i)) for i in range(1, 5)}, "creative_core": lambda: core(0), "speed_card": lambda: art(CARD), "remote": lambda: art(REMOTE)}
+GEAR = {"meta_drill": drill, "meta_blade": lambda: art(BLADE), "meta_magnet": lambda: art("\n".join(["." * 16] + mirror("\n".join(MAGNET.split()[1:])).split())),
+        "meta_helmet": lambda: art(mirror(HELMET)), "meta_chestplate": lambda: art(mirror(CHEST)), "meta_leggings": lambda: art(mirror(LEGS)), "meta_boots": boots}
+def heart(): return art(HEART)
+def seed(): return art(SEED, w=9)
+
+def main():
+    """The two pictures Blockseed uses, and the icons of the other mods."""
+    import pathlib, pix_blocks as B
+    root = pathlib.Path(__file__).resolve().parent.parent; save(root / "tools/art/heart.png", heart()); save(root / "tools/art/seed.png", seed())
+    save(root / "metaae2/icon.png", big(B.flat("creative_items"), 16)); save(root / "metapower/icon.png", big(B.flat("creative_power"), 16))
+    save(root / "metagear/icon.png", big([[q if q[3] else (*DARK[2], 255) for q in r] for r in GEAR["meta_chestplate"]()], 16))
+if __name__ == "__main__": main()

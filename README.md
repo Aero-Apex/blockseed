@@ -20,6 +20,7 @@ A one-block modpack for [Horizon](https://github.com/horizon-rust/horizon) (Mine
 | ![The quest map](screenshots/book.jpg) | ![A quest with a choice of rewards](screenshots/quest.jpg) |
 | ![The Creative Items vault](screenshots/creative_items.jpg) | ![Meta machines beside an AE2 network](screenshots/machines.jpg) |
 | ![Meta armour and blade](screenshots/gear.jpg) | ![A boss fight in the Trial Hall](screenshots/trial.jpg) |
+| ![The hall at dusk, with the pack's shader on](screenshots/dusk.jpg) | ![The start: a small platform around the block](screenshots/start.jpg) |
 | ![The block with three twin blocks](screenshots/twins.jpg) | ![The seed shop](screenshots/shop.jpg) |
 
 ## The quest book
@@ -74,17 +75,19 @@ The Nether and the End are the normal ones. The gifts hold what you need for bot
 
 ## Install
 
-**1.0.1 is not in Horizon's mod browser yet.** If you search for *Blockseed: One Block Pack* there, you get 1.0.0. For 1.0.1:
+In Horizon's launcher, open Mods, choose Horizon as the source and search for **Blockseed: One Block Pack**. The launcher downloads the mods on its list.
 
-1. Download the four `.hmod` files from the [release](https://github.com/Aero-Apex/blockseed/releases/tag/v1.0.1): `blockseed-1.0.1`, `metaae2-1.0.0`, `metapower-1.0.0` and `metagear-1.0.0`.
-2. Put them in your instance's `horizon-mods` folder and turn them on in Options > Mods.
+New versions reach that list a little later than this page, because Horizon's team reviews them first. Until the launcher shows 1.0.2, you can add it by hand:
+
+1. Download the four `.hmod` files from the [release](https://github.com/Aero-Apex/blockseed/releases/tag/v1.0.2): `blockseed-1.0.2`, `metaae2-1.0.1`, `metapower-1.0.1` and `metagear-1.0.1`.
+2. Put them in your instance's `horizon-mods` folder and turn them on in Options > Mods. Remove older versions of the same mods.
 3. Add the mods from the list below that you want, from the mod browser. Applied Energistics 2 is the one you need for the Meta mods' recipes.
 
 Blockseed also works alone: the block then gives plain Minecraft blocks, and chapters about missing mods stay hidden.
 
-**The pack file**, `blockseed_pack-1.0.1.hpack`, holds only a list. The launcher looks up every mod on it in Horizon's own list, so it can't install this version until the four mods above are there.
+**The pack file**, `blockseed_pack-1.0.2.hpack`, holds only a list. The launcher looks up every mod on it in Horizon's own list.
 
-**From version 1.0:** your world carries over. The block stays in the phase it was in, and quests you already finished wait in the book. Let the game make its backup first.
+**From an older version:** your world carries over. The block stays in the phase it was in, and quests you already finished wait in the book. Let the game make its backup first.
 
 ## The mods
 
@@ -136,14 +139,19 @@ All credit for these goes to their authors.
 | [Zoom](https://github.com/horizon-rust/horizon-mods/tree/main/native/zoom) 3.0.5 | Horizon | MIT | Hold Z to zoom |
 | [Xtones Reworked](https://github.com/AdLf0208/xtonesreworked) 1.1.1 | TobsenD | MIT | 34 families of building blocks |
 
+The pack also brings a shader, [Pixel Dusk](https://github.com/Aero-Apex/pixel-dusk) 1.0.2 (Aero-Apex, MIT). It starts switched off: pick it in Options > Video Settings > Shaders > Shader Packs. Switching it shows a loading screen, for up to a minute with this many mods, and it costs frame rate; the Performance level in its settings helps.
+
 ## Good to know
 
 - All players in a world share the block, its phase and its upgrades. Seeds and quests are each player's own. Tested in single player only.
 - In an ordinary world the mod does nothing. Its menu only tells you how to start.
 - This game version skips Extended Crafting's own recipes for its tables and machines, so Blockseed brings recipes for them. The recipes for bigger tables are in the list beside each table, not in JEI.
 - The islands in the pictures were built with commands to show the pack's blocks.
+- With a controller, the quest book is on the radial menu under Advancements, or on any button you give to Advancements. The L key and the pause menu still show the game's own advancements.
+- On a Mac, Horizon's 2026-12-25 nightly crashed (not tried on newer ones) when an Xbox controller was used, in the part that sends rumble. Starting the game with `HORIZON_CONTROLLER_OUTPUT=0` avoids it.
 - The minimap in some pictures is set to small and round in Chunk Map's settings. It starts bigger and square.
-- Tested on Horizon's 2026-12-25 nightly.
+- Some pictures were taken with the pack's shader switched on.
+- Tested on Horizon's 2026-12-28 nightly. It also starts on the 2026-12-25 one.
 
 ## Is this All in One?
 
@@ -156,7 +164,7 @@ Everything the block gives is in [`tools/content.py`](tools/content.py), and the
 ```sh
 python3 tools/build.py                       # writes the mod's data files
 cd blockseed && cargo horizon-mod build      # the same in metaae2, metapower and metagear
-cp target/horizon-mod/blockseed.hmod ../dist/blockseed-1.0.1.hmod
+cp target/horizon-mod/blockseed.hmod ../dist/blockseed-1.0.2.hmod
 cd .. && python3 tools/pack.py               # packs the modpack, once all four are in dist
 ```
 

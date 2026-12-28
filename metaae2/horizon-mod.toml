@@ -1,6 +1,6 @@
 id = "metaae2"
 name = "MetaAE2"
-version = "1.0.0"
+version = "1.0.1"
 description = "Vaults, automatic machines and the endless Creative Items block, made to sit beside an AE2 network."
 authors = ["Aero-Apex"]
 license = "MIT"
@@ -9,5 +9,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "ed1b186e1179077545b3401857ae500f45a967568a3302a9fb326bc1270ec17100456e5dc6aa9d9043bff3b201c78eec9457ab1d56c78b53894ab8edaf8a42d5"
+sha512 = "84a5de406cd93063180981d40ae21f0a2d5c7c45df8551375d80988ec71f3d71767aae3e5a8ce84cd3887402c4ec10469e92211eea1480d5239b8f302aa565e3"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

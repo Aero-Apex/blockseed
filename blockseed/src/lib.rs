@@ -33,6 +33,10 @@ struct Client {
     next: Option<u16>,
     mods: Vec<String>,
     acts: Vec<Act>,
+    /// Ticks since the key for the game's own goals went down on a keyboard, counting down.
+    typed: u8,
+    /// A controller asked for the book.
+    asked: bool,
 }
 static CLIENT: LazyLock<Mutex<Client>> = LazyLock::new(Default::default);
 fn client() -> MutexGuard<'static, Client> {
@@ -109,7 +113,9 @@ impl Hooks for Blockseed {
             c.next = None;
             c.state = new;
         }
-        if host.consume_click(ID, KEY) && host.mod_screen().is_none() {
+        c.typed = c.typed.saturating_sub(1);
+        let asked = std::mem::take(&mut c.asked);
+        if (host.consume_click(ID, KEY) || asked) && host.mod_screen().is_none() {
             let Client { book, state, .. } = &mut *c;
             let new = book.is_none();
             let b = book.get_or_insert_with(|| Book::new(host));
@@ -132,6 +138,20 @@ impl Hooks for Blockseed {
         if let Some(ask) = ASK.get() {
             for act in acts { let _ = ask.send(host, &act); }
         }
+    }
+
+    /// A controller has no button for a mod's key. Its button or radial menu for the game's own goals opens the book
+    /// here instead; the key on a keyboard and the pause menu still show those goals.
+    fn key_mapping_pre(&self, _: &mut dyn ClientHost, event: &mut KeyMappingPreEvent) -> Flow {
+        if event.pressed && event.mapping == "key.advancements" { client().typed = 4; }
+        Flow::Continue
+    }
+    fn screen_opening(&self, host: &dyn ClientHost, event: &mut ScreenOpeningEvent<'_>) -> Option<ScreenOpening> {
+        if event.current.id != "playing" || event.new.id != "advancements" { return None; }
+        let mut c = client();
+        if c.typed > 0 || host.is_key_down("key.keyboard.l") || !c.known || !c.state.world { return None; }
+        c.asked = true;
+        Some(ScreenOpening::Cancel)
     }
 
     /// Every new block unlocks recipes, and the game's own goals come by the dozen up here: their pop-ups would
@@ -180,8 +200,12 @@ impl Hooks for Blockseed {
         self.with(host, |book, _| book.typed(host, c))
     }
 
+    /// Jade's panel and the quests make room for the debug screen (F3), which fills both sides with text.
+    fn gui_layer_pre(&self, host: &dyn ClientHost, event: &mut GuiLayerPreEvent<'_>) -> Flow {
+        if event.layer.starts_with("jade_horizon:") && !host.native_corner_shown(Corner::TopLeft) { Flow::Cancel } else { Flow::Continue }
+    }
     fn render_gui_post(&self, host: &dyn ClientHost, event: &mut RenderGuiPostEvent<'_>) {
-        if !host.on(ID) || host.hud_mode() != HudMode::AllVisible { return; }
+        if !host.on(ID) || host.hud_mode() != HudMode::AllVisible || !host.native_corner_shown(Corner::TopLeft) { return; }
         let mut c = client();
         if !c.known || !c.state.world || host.mod_screen().is_some() { return; }
         c.time += event.draw.game_time_delta_ticks() / 20.0;

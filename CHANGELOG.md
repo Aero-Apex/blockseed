@@ -1,5 +1,16 @@
 # Changes
 
+## 1.0.2
+
+**Made for Horizon's 2026-12-28 nightly.** Works from the 2026-12-25 nightly on.
+
+- All blocks and items of MetaAE2, MetaPower and MetaGear are redrawn at 16 by 16 pixels, so they fit beside Minecraft's own blocks. Every machine has a colour of its own.
+- With a controller, the button or radial menu entry for Advancements opens the quest book.
+- The quests and Jade's panel make room for the debug screen (F3).
+- The pack brings the shader Pixel Dusk 1.0.2. It starts switched off.
+- New pictures in the README.
+
+
 ## 1.0.1
 
 **Needs Horizon's 2026-12-25 nightly or newer.**

@@ -1,6 +1,6 @@
 id = "blockseed"
 name = "Blockseed"
-version = "1.0.1"
+version = "1.0.2"
 description = "A one-block world type: a single block in an empty sky that grows back as something new, with 18 phases, a quest book, a shop, upgrades and boss trials."
 authors = ["Aero-Apex"]
 license = "MIT"
@@ -9,5 +9,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "09d2142acb52371d630a0b9b8e8dfda92dafed3a8414157ef701a1bfdb2839a61181224cadf78f365cbe443dd3fbbee16a60c6a85b33ff8d97530145cee0c798"
+sha512 = "7011ad63ebcc718482d91d32bec41ee787834f8d3b293bb942fe1036c5736433bb6fe370e5eaf0c242e925d407f78a4aaa33c977e12be794799242cd147902f0"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
